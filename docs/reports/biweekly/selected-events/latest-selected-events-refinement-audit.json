@@ -1,63 +1,14 @@
 {
-  "generated_at": "2026-11-23T15:58:36.391205Z",
+  "generated_at": "2026-11-30T16:55:27.909525Z",
   "input_file": "docs/reports/biweekly/selected-events/latest-selected-events.json",
   "output_file": "docs/reports/biweekly/selected-events/latest-selected-events-refined.json",
   "method": "Fast parallel check of source URLs for selected biweekly Top events only. It does not scan the full live database.",
-  "event_count": 5,
-  "unique_sources_checked": 18,
+  "event_count": 6,
+  "unique_sources_checked": 24,
   "max_sources_per_event": 4,
   "http_timeout_seconds": 4,
   "max_workers": 8,
   "items": [
-    {
-      "region": "Ukrajna",
-      "rank": 1,
-      "title": "Robbantás / IED – Azov, Zaporiz'ka Oblast', Ukraine",
-      "date": "2026-11-03",
-      "country": "Ukraine",
-      "location": "Azov, Zaporiz'ka Oblast', Ukraine",
-      "event_type": "Robbantás / IED",
-      "original_sources_count": 2,
-      "checked_sources_count": 2,
-      "valid_sources_count": 0,
-      "confidence": "Rejected",
-      "inspected_sources": [
-        {
-          "url": "https://www.investmentwatchblog.com/crowds-clash-with-ukraines-national-guard-after-allegations-of-beatings-at-an-azov-run-detention-site-near-kyiv/",
-          "domain": "www.investmentwatchblog.com",
-          "status": "ok",
-          "error": null,
-          "title": "Crowds clash with Ukraine’s National Guard after allegations of beatings at an Azov-run detention site near Kyiv - Investment Watch Blog",
-          "description": "Around 40 mobilized men were reportedly being held inside a private house in Petropavlivska Borshchahivka, near Kyiv. On November 2, crowds gathered",
-          "accepted": false,
-          "reason": "no concrete security incident detected",
-          "security_hits": [
-            "clash"
-          ],
-          "weak_hits": [],
-          "noise_hits": [
-            "row"
-          ]
-        },
-        {
-          "url": "http://www.bignewsnetwork.com/news/279410149/azov-injured-soldiers-and-secret-prisons-ukraine-torture-chamber-scandal-explained",
-          "domain": "www.bignewsnetwork.com",
-          "status": "ok",
-          "error": null,
-          "title": "Azov, injured soldiers and secret prisons: Ukraine's 'torture chamber' scandal explained",
-          "description": "Azov-linked detention near Kiev has sparked torture allegations and protests as Ukrainian officials target the woman who raised the alarm Read Full Article at RT.com",
-          "accepted": false,
-          "reason": "no concrete security incident detected",
-          "security_hits": [
-            "injured"
-          ],
-          "weak_hits": [],
-          "noise_hits": [
-            "art"
-          ]
-        }
-      ]
-    },
     {
       "region": "Balkán",
       "rank": 1,
@@ -66,26 +17,21 @@
       "country": "Turkey",
       "location": "Izmir, Turkey",
       "event_type": "Fegyveres összecsapás",
-      "original_sources_count": 12,
+      "original_sources_count": 11,
       "checked_sources_count": 4,
-      "valid_sources_count": 4,
-      "confidence": "High",
+      "valid_sources_count": 3,
+      "confidence": "Medium",
       "inspected_sources": [
         {
           "url": "https://www.arabnews.com/world/at-least-nine-detained-protesting-at-blast-hit-turkiye-steel-plant-3011660",
           "domain": "www.arabnews.com",
-          "status": "ok",
-          "error": null,
-          "title": "Arab News | At least nine detained protesting at blast-hit Turkiye steel plant",
-          "description": "Nine people were detained by Turkish security forces for protesting a ban on mobile phones at a steel plant following a deadly explosion. The workers gathered at the plant’s entrance to express their discontent.",
-          "accepted": true,
-          "reason": "contains multiple concrete security-incident terms",
-          "security_hits": [
-            "explosion",
-            "blast",
-            "security forces",
-            "detained"
-          ],
+          "status": "error",
+          "error": "HTTP Error 403: Forbidden",
+          "title": "",
+          "description": "",
+          "accepted": false,
+          "reason": "source not readable",
+          "security_hits": [],
           "weak_hits": [],
           "noise_hits": []
         },
@@ -147,10 +93,10 @@
     {
       "region": "Közel-Kelet",
       "rank": 1,
-      "title": "Fegyveres összecsapás – Eastern Province, Ash Sharqiyah, Saudi Arabia",
-      "date": "2026-11-15",
-      "country": "Saudi Arabia",
-      "location": "Eastern Province, Ash Sharqiyah, Saudi Arabia",
+      "title": "Fegyveres összecsapás – Gaza, Israel, Israel",
+      "date": "2026-11-22",
+      "country": "Israel",
+      "location": "Gaza, Israel, Israel",
       "event_type": "Fegyveres összecsapás",
       "original_sources_count": 20,
       "checked_sources_count": 4,
@@ -158,18 +104,18 @@
       "confidence": "Medium",
       "inspected_sources": [
         {
-          "url": "https://economictimes.indiatimes.com/news/defence/saudi-led-coalition-intercepts-missiles-towards-riyadh-drones-in-eastern-province/articleshow/135846184.cms",
-          "domain": "economictimes.indiatimes.com",
+          "url": "https://jowhar.com/israeli-gunfire-kills-four-in-gaza-says-civil-defence-officials/",
+          "domain": "jowhar.com",
           "status": "ok",
           "error": null,
-          "title": "Saudi-led coalition intercepts missiles towards Riyadh, drones in Eastern Province - The Economic Times",
-          "description": "text/html; charset=UTF-8\"> Saudi-led coalition intercepts missiles towards Riyadh, drones in Eastern Province - The Economic Times <meta content=",
+          "title": "Israeli gunfire kills four in Gaza, says civil defence officials - Jowhar News Leader | Somali News",
+          "description": "Gaza's civil defence has said that Israeli fire killed four people, three of whom were killed in a strike on a vehicle carrying food aid in the war-ravaged territory.",
           "accepted": true,
           "reason": "contains multiple concrete security-incident terms",
           "security_hits": [
-            "drone",
-            "drones",
-            "missile"
+            "strike",
+            "killed",
+            "kill"
           ],
           "weak_hits": [
             "war"
@@ -177,54 +123,49 @@
           "noise_hits": []
         },
         {
-          "url": "https://www.dailyadvertiser.com.au/story/9391847/saudi-led-coalition-intercepts-missiles-towards-riyadh/",
-          "domain": "www.dailyadvertiser.com.au",
+          "url": "https://www.gdnonline.com:443/Details/1413530",
+          "domain": "www.gdnonline.com:443",
           "status": "ok",
           "error": null,
-          "title": "Houthis control chokepoint after Yemeni forces withdraw | The Daily Advertiser | Wagga Wagga, NSW",
-          "description": "Iran-aligned Houthis are in control of the Bab el-Mandeb Strait - one of the world's most important routes...",
-          "accepted": false,
-          "reason": "no concrete security incident detected",
-          "security_hits": [],
+          "title": "World News: Israeli strike kills three in Gaza",
+          "description": "",
+          "accepted": true,
+          "reason": "contains multiple concrete security-incident terms",
+          "security_hits": [
+            "strike",
+            "kill"
+          ],
           "weak_hits": [],
           "noise_hits": []
         },
         {
-          "url": "https://english.aawsat.com/gulf/5341308-arab-coalition-intercepts-missiles-towards-riyadh-drones-eastern-province",
-          "domain": "english.aawsat.com",
+          "url": "https://www.aljazeera.com/news/2026/11/21/lebanese-president-demands-israel-withdrawal-decries-irans-interference",
+          "domain": "www.aljazeera.com",
           "status": "ok",
           "error": null,
-          "title": "Arab Coalition Intercepts Missiles Towards Riyadh, Drones in Eastern Province",
-          "description": "The Coalition to Restore Legitimacy in Yemen said on Sunday it had intercepted two Houthi ballistic missiles launched towards the Saudi capital Riyadh and three drones in the Kingdom's Eastern Province. \"Air defenses intercepted and destroyed two ballistic missiles launched by the Houthi terrorist militia toward Riyadh,\" Official Spokesperson of the Coalition to Restore Legitimacy in Yemen Major General Turki Al-Malki said. He earlier said in separate statements that Saudi air defenses had destroyed three drones in the country's Eastern region.",
-          "accepted": true,
-          "reason": "contains multiple concrete security-incident terms",
-          "security_hits": [
-            "drone",
-            "drones",
-            "missile",
-            "terror",
-            "terrorist",
-            "intercepted"
-          ],
-          "weak_hits": [
-            "war"
-          ],
-          "noise_hits": []
-        },
-        {
-          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/15/bahrain-s-interior-ministry-issues-alerts-of-potential-threats",
-          "domain": "www.internazionale.it",
-          "status": "ok",
-          "error": null,
-          "title": "Bahrain intercepts Iranian aerial attacks as Tehran says it attacked US base - Internazionale",
-          "description": "By Jana Choukeir and Yomna EhabNov 15 (Reuters) - Bahrain intercepted and destroyed several Iranian aerial attacks, it said on Sunday, while Tehran said it had struck a U… Leggi",
+          "title": "Lebanese president demands Israel withdrawal, decries Iran’s interference | Israel attacks Lebanon News | Al Jazeera",
+          "description": "Joseph Aoun says ‘two fundamental obstacles, inseparably linked’ mean Lebanon cannot fully celebrate its independence.",
           "accepted": true,
           "reason": "contains multiple concrete security-incident terms",
           "security_hits": [
             "attack",
-            "attacks",
-            "intercepted"
+            "attacks"
           ],
+          "weak_hits": [
+            "president"
+          ],
+          "noise_hits": []
+        },
+        {
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/gaza-death-toll-rises-1671",
+          "domain": "www.middleeasteye.net",
+          "status": "ok",
+          "error": null,
+          "title": "Gaza death toll rises to 1,671 | Middle East Eye",
+          "description": "",
+          "accepted": false,
+          "reason": "no concrete security incident detected",
+          "security_hits": [],
           "weak_hits": [],
           "noise_hits": []
         }
@@ -233,58 +174,56 @@
     {
       "region": "Közel-Kelet",
       "rank": 2,
-      "title": "Fegyveres összecsapás – Mecca, Makkah, Saudi Arabia",
-      "date": "2026-11-15",
-      "country": "Saudi Arabia",
-      "location": "Mecca, Makkah, Saudi Arabia",
+      "title": "Fegyveres összecsapás – Khan Yunis, Gaza Strip, Gaza Strip",
+      "date": "2026-11-21",
+      "country": "Gaza Strip",
+      "location": "Khan Yunis, Gaza Strip, Gaza Strip",
       "event_type": "Fegyveres összecsapás",
-      "original_sources_count": 20,
+      "original_sources_count": 17,
       "checked_sources_count": 4,
       "valid_sources_count": 3,
       "confidence": "Medium",
       "inspected_sources": [
         {
-          "url": "https://news.webindia123.com/news/Articles/World/20261116/4520115.html",
-          "domain": "news.webindia123.com",
+          "url": "https://www.malaysiakini.com/news/889519-bankrolling-attacks-in-gaza-how-a-global-bank-arms-israel",
+          "domain": "www.malaysiakini.com",
           "status": "ok",
           "error": null,
-          "title": "Houthis claim missile strikes on King Khalid Airport, financial centre in Saudi's Riyadh",
-          "description": "",
+          "title": "Bankrolling attacks in Gaza: How a global bank arms Israel | Malaysiakini",
+          "description": "Leaks reveal Deutsche Bank",
           "accepted": true,
           "reason": "contains multiple concrete security-incident terms",
           "security_hits": [
-            "strike",
-            "strikes",
-            "missile"
+            "attack",
+            "attacks"
           ],
           "weak_hits": [],
           "noise_hits": []
         },
         {
-          "url": "https://www.thehindubusinessline.com/news/world/yemens-houthis-claim-missile-strikes-on-riyadh-airport-and-financial-centre/article71705956.ece",
-          "domain": "www.thehindubusinessline.com",
+          "url": "http://thepeninsulaqatar.com/article/20/11/2026/palestinian-killed-several-wounded-in-israeli-occupation-attacks-across-gaza",
+          "domain": "thepeninsulaqatar.com",
           "status": "ok",
           "error": null,
-          "title": "Yemen's Houthis claim missile attacks on Riyadh airport and financial centre - The HinduBusinessLine",
-          "description": "Yemen's Houthis claim missile strikes on Riyadh airport and a financial centre, and allege 75 Saudi airstrikes and missile attacks in 24 hours.",
+          "title": "Palestinian killed, several wounded in Israeli occupation attacks across Gaza | The Peninsula Qatar",
+          "description": "Gaza: A Palestinian man was killed and several others wounded Thursday by Israeli occupation forces in multiple attacks across the Gaza Strip, accordi...",
           "accepted": true,
           "reason": "contains multiple concrete security-incident terms",
           "security_hits": [
             "attack",
             "attacks",
-            "strike",
-            "strikes",
-            "missile",
-            "airstrike"
+            "killed",
+            "kill",
+            "wounded"
           ],
           "weak_hits": [],
           "noise_hits": []
         },
         {
-          "url": "https://www.samaa.tv/2087360173-houthis-claim-attacks-on-saudi-oil-facilities-as-tensions-escalate",
-          "domain": "www.samaa.tv",
+          "url": "https://www.clevelandjewishnews.com/jns/idf-shin-bet-operate-against-hamas-tunnel-west-of-gazas-yellow-line/article_ff58d3b6-17e9-5157-b92c-a36c3a4e486d.html",
+          "domain": "www.clevelandjewishnews.com",
           "status": "error",
-          "error": "HTTP Error 405: Not Allowed",
+          "error": "HTTP Error 429: Too Many Requests",
           "title": "",
           "description": "",
           "accepted": false,
@@ -294,17 +233,19 @@
           "noise_hits": []
         },
         {
-          "url": "https://aa.com.tr/en/middle-east/debris-from-intercepted-houthi-missiles-falls-in-saudi-arabia-s-mecca-region/4121557",
-          "domain": "aa.com.tr",
+          "url": "https://www.newslaundry.com/2026/11/18/palestinians-killed-hospitals-shelled-how-deutsche-bank-arms-israel",
+          "domain": "www.newslaundry.com",
           "status": "ok",
           "error": null,
-          "title": "Debris from intercepted Houthi missiles falls in Saudi Arabia’s Mecca region",
-          "description": "Civil Defense says fragments landed in Sabuhah village | Anadolu",
+          "title": "Palestinians killed, hospitals shelled: How Deutsche Bank arms Israel",
+          "description": "From the killing of Hind Rajab to the siege of Gaza’s Al Shifa Hospital to shelling in aid camps, the IDF's deadly Merkava 4 – the mainstay of Israel’s tank fleet – have been involved. Yet, global giant Deutsche Bank bankrolled German defence manufacturer Renk GmbH's contract with Israel to supply gearboxes for the Merkava 4 until 2027.",
           "accepted": true,
           "reason": "contains multiple concrete security-incident terms",
           "security_hits": [
-            "missile",
-            "intercepted"
+            "shelling",
+            "killed",
+            "kill",
+            "idf"
           ],
           "weak_hits": [],
           "noise_hits": []
@@ -314,54 +255,110 @@
     {
       "region": "Közel-Kelet",
       "rank": 3,
-      "title": "Fegyveres összecsapás – Jenin, West Bank, West Bank",
-      "date": "2026-11-15",
-      "country": "West Bank",
-      "location": "Jenin, West Bank, West Bank",
+      "title": "Fegyveres összecsapás – Mecca, Makkah, Saudi Arabia",
+      "date": "2026-11-20",
+      "country": "Saudi Arabia",
+      "location": "Mecca, Makkah, Saudi Arabia",
       "event_type": "Fegyveres összecsapás",
-      "original_sources_count": 13,
+      "original_sources_count": 20,
+      "checked_sources_count": 4,
+      "valid_sources_count": 2,
+      "confidence": "Medium",
+      "inspected_sources": [
+        {
+          "url": "https://www.greanvillepost.com/shenzhen-hypocritical-nonsense-war-escalation-in-ukraine-and-asia/",
+          "domain": "www.greanvillepost.com",
+          "status": "ok",
+          "error": null,
+          "title": "Shenzhen Hypocritical Nonsense, War Escalation in Ukraine and Asia – The Greanville Post",
+          "description": "OBB—The full structural extent of damage to Dnieper River bridges, particularly in Kiev, where strikes began in early October 2026 and escalated heavily through mid-November, is not yet fully established. Following overnight ballistic missile and drone strikes on November 20, 2026, Kiev Mayor Vitali Klitschko stated that specialists still needed to assess the full extent of structural damage once air raid alerts ended. Pro-Ukrainian sources report that strikes have damaged roadways, supports, guardrails, overhead cables, and protective concrete structures around metro lines, while leaving major spans standing. On November 20, 2026, strikes have damaged Kiev’s Podilsko-Voskresenskyi, Darnytskyi, and Pivdennyi (Southern) bridges. Traffic from the right bank to the left bank was halted on the Podilsko-Voskresenskyi bridge while the Pivdennyi bridge operated with one-way and weight restrictions (10 tons for standard vehicles, 18 tons for public transport). Earlier attacks (such as in October and on November 17) also struck the Pivnichnyi (Northern) bridge and damaged nearby utilities, heating mains, and power infrastructure. Large bridges have safety margins that make full collapse from localized damage unlikely, though they were not engineered to withstand modern combat impacts like ballistic missiles. Work on temporary embankments for alternative crossings has faced erosion from river currents. Nonethelss the length of time it has taken Russia to deal full, knock-out blows on these bridges puts a shine on the Ukrainian success, on this occasion, to close the road branch of the Kerch bridge - presumably under the guidance of Ukraine’s Western intelligence and military sponsors and using sophisticated targeting assissance either from StarShield or its civilian counterpart Starlink, even raising the question as to how far Starlink’s owner, Elon Musk - who yesterday blamed the war on Western provocation - actually controls his own system.",
+          "accepted": true,
+          "reason": "contains multiple concrete security-incident terms",
+          "security_hits": [
+            "attack",
+            "attacks",
+            "strike",
+            "strikes",
+            "drone",
+            "missile",
+            "raid"
+          ],
+          "weak_hits": [
+            "war",
+            "military"
+          ],
+          "noise_hits": [
+            "art"
+          ]
+        },
+        {
+          "url": "https://www.presstv.co.uk/Detail/2026/11/20/781197/yemen-condemns-saudi-attack-on-hudaydah-port",
+          "domain": "www.presstv.co.uk",
+          "status": "ok",
+          "error": null,
+          "title": "Yemen condemns ‘criminal’ Saudi attack on Hudaydah as 41 civilians killed in 24 hours",
+          "description": "",
+          "accepted": true,
+          "reason": "contains multiple concrete security-incident terms",
+          "security_hits": [
+            "attack",
+            "killed",
+            "kill"
+          ],
+          "weak_hits": [],
+          "noise_hits": []
+        },
+        {
+          "url": "https://www.therecord.com/news/waterloo-region/waterloo-region-record-morning-update/article_1e41d2f9-d566-569d-b8d5-db53bb81e508.html",
+          "domain": "www.therecord.com",
+          "status": "error",
+          "error": "HTTP Error 429: Too Many Requests",
+          "title": "",
+          "description": "",
+          "accepted": false,
+          "reason": "source not readable",
+          "security_hits": [],
+          "weak_hits": [],
+          "noise_hits": []
+        },
+        {
+          "url": "https://www.dailysabah.com/opinion/op-ed/making-of-regional-security-network-turkiye-qatar-and-beyond",
+          "domain": "www.dailysabah.com",
+          "status": "ok",
+          "error": null,
+          "title": "Making of regional security network: Türkiye-Qatar and beyond | Opinion",
+          "description": "Türkiye and Qatar’s institutionalization of their strategic partnership marks a new step in the evolving regional security alignment",
+          "accepted": false,
+          "reason": "no concrete security incident detected",
+          "security_hits": [],
+          "weak_hits": [],
+          "noise_hits": [
+            "opinion",
+            "art"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Közel-Kelet",
+      "rank": 4,
+      "title": "Fegyveres összecsapás – King Khalid International, Ar Riya?, Saudi Arabia",
+      "date": "2026-11-22",
+      "country": "Saudi Arabia",
+      "location": "King Khalid International, Ar Riya?, Saudi Arabia",
+      "event_type": "Fegyveres összecsapás",
+      "original_sources_count": 20,
       "checked_sources_count": 4,
       "valid_sources_count": 3,
       "confidence": "Medium",
       "inspected_sources": [
         {
-          "url": "https://www.journalismpakistan.com/israeli-forces-detain-journalist-mohammed-atiq-in-burqin",
-          "domain": "www.journalismpakistan.com",
+          "url": "https://tribune.com.pk/story/2641689/dar-saudi-fm-discuss-possible-r4-meeting-on-regional-developments",
+          "domain": "tribune.com.pk",
           "status": "ok",
           "error": null,
-          "title": "Israeli forces detain journalist Mohammed Atiq in Burqin | Journalism Pakistan",
-          "description": "Israeli forces detained journalist Mohammed Ali Atiq at his home in Burqin in the occupied West Bank, WAFA reported.",
-          "accepted": true,
-          "reason": "contains multiple concrete security-incident terms",
-          "security_hits": [
-            "ied",
-            "detained"
-          ],
-          "weak_hits": [],
-          "noise_hits": []
-        },
-        {
-          "url": "https://www.arabnews.com/middle-east/settlers-attack-palestinian-olive-harvesters-in-jenin-3011740",
-          "domain": "www.arabnews.com",
-          "status": "ok",
-          "error": null,
-          "title": "Arab News | Settlers attack Palestinian olive harvesters in Jenin",
-          "description": "Settlers attack Palestinian olive harvesters in Jenin",
-          "accepted": true,
-          "reason": "high-value source with concrete security-incident term",
-          "security_hits": [
-            "attack"
-          ],
-          "weak_hits": [],
-          "noise_hits": []
-        },
-        {
-          "url": "https://english.wafa.ps/Pages/Details/176908",
-          "domain": "english.wafa.ps",
-          "status": "ok",
-          "error": null,
-          "title": "Israeli forces shoot, injure Palestinian south of Jenin",
-          "description": "",
+          "title": "Dar, Saudi FM discuss possible R4 meeting on regional developments",
+          "description": "Both sides agree to remain in close contact to sustain the momentum of diplomatic engagements",
           "accepted": false,
           "reason": "no concrete security incident detected",
           "security_hits": [],
@@ -369,22 +366,144 @@
           "noise_hits": []
         },
         {
-          "url": "https://www.inquirer.com/opinion/commentary/bike-boycott-prayers-for-peace-alliance-palestinian-jewish-philadelphia-20261112.html",
-          "domain": "www.inquirer.com",
+          "url": "https://tribune.com.pk/story/2641500/pm-shehbaz-condemns-houthi-attack-on-riyadhs-king-abdullah-financial-district",
+          "domain": "tribune.com.pk",
           "status": "ok",
           "error": null,
-          "title": "The Philly Boycott Ride: A Jewish and Palestinian movement navigates a moment of tension | Opinion",
-          "description": "Palestinians were being killed and displaced while the movement that is supposed to center Palestinian freedom was divided over its response to a bicycle boycott ride.",
+          "title": "PM Shehbaz condemns Houthi attack on Riyadh’s King Abdullah Financial District",
+          "description": "Says Pakistan will continue to support all efforts for lasting peace and stability in the region",
+          "accepted": true,
+          "reason": "contains concrete security-incident term and no obvious topic noise",
+          "security_hits": [
+            "attack"
+          ],
+          "weak_hits": [],
+          "noise_hits": []
+        },
+        {
+          "url": "https://tribune.com.pk/story/2641330/pakistan-calls-houthi-attack-on-riyadh-tower-grave-violation-of-saudi-sovereignty",
+          "domain": "tribune.com.pk",
+          "status": "ok",
+          "error": null,
+          "title": "Pakistan calls Houthi attack on Riyadh tower ‘grave violation’ of Saudi sovereignty",
+          "description": "FO warns that attacks on civilian, economic infrastructure endanger lives and threaten regional peace and security",
           "accepted": true,
           "reason": "contains multiple concrete security-incident terms",
           "security_hits": [
-            "killed",
-            "kill"
+            "attack",
+            "attacks"
+          ],
+          "weak_hits": [
+            "war"
+          ],
+          "noise_hits": []
+        },
+        {
+          "url": "https://www.surinametimes.com/artikel/explosion-heard-in-north-of-saudi-capital",
+          "domain": "www.surinametimes.com",
+          "status": "ok",
+          "error": null,
+          "title": "Explosion heard in north of Saudi capital",
+          "description": "SAUDI-ARABIË - A powerful explosion was heard in Riyadh on Wednesday, AFP journalists and residents reported,...",
+          "accepted": true,
+          "reason": "contains concrete security-incident term and no obvious topic noise",
+          "security_hits": [
+            "explosion"
           ],
           "weak_hits": [],
-          "noise_hits": [
-            "opinion"
-          ]
+          "noise_hits": []
+        }
+      ]
+    },
+    {
+      "region": "Közel-Kelet",
+      "rank": 5,
+      "title": "Fegyveres összecsapás – Khamis Mushait, Saudi Arabia, Saudi Arabia",
+      "date": "2026-11-21",
+      "country": "Saudi Arabia",
+      "location": "Khamis Mushait, Saudi Arabia, Saudi Arabia",
+      "event_type": "Fegyveres összecsapás",
+      "original_sources_count": 17,
+      "checked_sources_count": 4,
+      "valid_sources_count": 4,
+      "confidence": "High",
+      "inspected_sources": [
+        {
+          "url": "https://www.surinametimes.com/artikel/saudi-coalition-says-intercepted-houthi-missile-drones",
+          "domain": "www.surinametimes.com",
+          "status": "ok",
+          "error": null,
+          "title": "Saudi coalition says intercepted Houthi missile, drones",
+          "description": "SAUDI ARABIA - The military coalition led by Saudi Arabia fighting Yemen's Houthis said on Friday it had...",
+          "accepted": true,
+          "reason": "contains multiple concrete security-incident terms",
+          "security_hits": [
+            "drone",
+            "drones",
+            "missile",
+            "intercepted"
+          ],
+          "weak_hits": [
+            "military"
+          ],
+          "noise_hits": []
+        },
+        {
+          "url": "https://whbl.com/2026/11/19/saudi-led-coalition-says-it-intercepted-houthi-missile-targeting-southern-region/",
+          "domain": "whbl.com",
+          "status": "ok",
+          "error": null,
+          "title": "Saudi-led coalition says it intercepted Houthi missile targeting southern region | 1330 & 101.5 WHBL",
+          "description": "Nov 20 (Reuters) - Saudi air defences intercepted and destroyed a ballistic missile launched by Yemen's Iran-aligned Houthi movement towards the kingdom's southern region, the Saudi-led coalition said on ​Friday, as cross-border attacks between the two...",
+          "accepted": true,
+          "reason": "contains multiple concrete security-incident terms",
+          "security_hits": [
+            "attack",
+            "attacks",
+            "missile",
+            "intercepted"
+          ],
+          "weak_hits": [
+            "war"
+          ],
+          "noise_hits": []
+        },
+        {
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/11/20/saudi-coalition-says-intercepted-houthi-missile-drones",
+          "domain": "www.freemalaysiatoday.com",
+          "status": "ok",
+          "error": null,
+          "title": "Saudi coalition says intercepted Houthi missile, drones | FMT",
+          "description": "Coalition spokesperson Turki al-Malki said the ballistic missile was launched toward the southern region of the kingdom.",
+          "accepted": true,
+          "reason": "contains multiple concrete security-incident terms",
+          "security_hits": [
+            "drone",
+            "drones",
+            "missile",
+            "intercepted"
+          ],
+          "weak_hits": [
+            "war"
+          ],
+          "noise_hits": []
+        },
+        {
+          "url": "https://kenya-today.com/report-houthi-missile-strikes-saudi-arabias-80storey-pif-tower-causing-structural-damage-30396/",
+          "domain": "kenya-today.com",
+          "status": "ok",
+          "error": null,
+          "title": "Houthi missile strikes Saudi Arabia’s 80‑storey PIF Tower, causing structural damage",
+          "description": "A Houthi missile hit the PIF Tower in Riyadh’s financial district, shattering windows on several floors and bending the façade, but no injuries were reported.",
+          "accepted": true,
+          "reason": "contains multiple concrete security-incident terms",
+          "security_hits": [
+            "strike",
+            "strikes",
+            "missile"
+          ],
+          "weak_hits": [],
+          "noise_hits": []
         }
       ]
     }
