@@ -1,29 +1,226 @@
 {
-  "generated_at": "2026-11-30T16:55:27.909525Z",
+  "generated_at": "2026-12-07T16:59:53.988145Z",
   "input_file": "docs/reports/biweekly/selected-events/latest-selected-events.json",
   "output_file": "docs/reports/biweekly/selected-events/latest-selected-events-refined.json",
   "method": "Fast parallel check of source URLs for selected biweekly Top events only. It does not scan the full live database.",
-  "event_count": 6,
-  "unique_sources_checked": 24,
+  "event_count": 5,
+  "unique_sources_checked": 20,
   "max_sources_per_event": 4,
   "http_timeout_seconds": 4,
   "max_workers": 8,
   "items": [
     {
-      "region": "Balkán",
+      "region": "Közel-Kelet",
       "rank": 1,
-      "title": "Fegyveres összecsapás – Izmir, Turkey",
-      "date": "2026-11-13",
-      "country": "Turkey",
-      "location": "Izmir, Turkey",
+      "title": "Fegyveres összecsapás – Khan Yunis, Gaza Strip, Gaza Strip",
+      "date": "2026-11-29",
+      "country": "Gaza Strip",
+      "location": "Khan Yunis, Gaza Strip, Gaza Strip",
       "event_type": "Fegyveres összecsapás",
-      "original_sources_count": 11,
+      "original_sources_count": 15,
+      "checked_sources_count": 4,
+      "valid_sources_count": 4,
+      "confidence": "High",
+      "inspected_sources": [
+        {
+          "url": "https://www.jpost.com/international/article-916405",
+          "domain": "www.jpost.com",
+          "status": "ok",
+          "error": null,
+          "title": "Russian-Palestinian surgeon killed in Nasser Hospital strike, TASS reports | The Jerusalem Post",
+          "description": "The airstrike at Nasser Hospital in Khan Yunis was carried out primarily against the Khan Yunis Brigade commander Muhammed Abu Ismail, but killed and wounded several others.",
+          "accepted": true,
+          "reason": "contains multiple concrete security-incident terms",
+          "security_hits": [
+            "strike",
+            "airstrike",
+            "ied",
+            "killed",
+            "kill",
+            "wounded"
+          ],
+          "weak_hits": [],
+          "noise_hits": []
+        },
+        {
+          "url": "https://www.jpost.com/israel-news/defense-news/article-916350",
+          "domain": "www.jpost.com",
+          "status": "ok",
+          "error": null,
+          "title": "IDF kills two Hamas terrorists linked to Doctors Without Borders clinic | The Jerusalem Post",
+          "description": "Doctors Without Borders condemns the IDF strike that killed Hamas terrorists working at an MSF clinic, calling for accountability, claiming it was a \"direct attack on MSF.\"",
+          "accepted": true,
+          "reason": "contains multiple concrete security-incident terms",
+          "security_hits": [
+            "attack",
+            "strike",
+            "killed",
+            "kill",
+            "terror",
+            "terrorist",
+            "hamas",
+            "idf"
+          ],
+          "weak_hits": [],
+          "noise_hits": []
+        },
+        {
+          "url": "https://english.wafa.ps/Pages/Details/177251",
+          "domain": "english.wafa.ps",
+          "status": "ok",
+          "error": null,
+          "title": "Injuries reported in Israeli airstrike near the Netzarim junction, southeast of Gaza",
+          "description": "",
+          "accepted": true,
+          "reason": "contains multiple concrete security-incident terms",
+          "security_hits": [
+            "strike",
+            "airstrike"
+          ],
+          "weak_hits": [],
+          "noise_hits": []
+        },
+        {
+          "url": "https://english.news.cn/20261124/450fb672153a44e5925ab54c486d9222/c.html",
+          "domain": "english.news.cn",
+          "status": "ok",
+          "error": null,
+          "title": "Hamas internal security head killed in Israeli strike on Gaza: source-Xinhua",
+          "description": "Hamas internal security head killed in Israeli strike on Gaza: source-",
+          "accepted": true,
+          "reason": "contains multiple concrete security-incident terms",
+          "security_hits": [
+            "strike",
+            "killed",
+            "kill",
+            "hamas"
+          ],
+          "weak_hits": [],
+          "noise_hits": []
+        }
+      ]
+    },
+    {
+      "region": "Közel-Kelet",
+      "rank": 2,
+      "title": "Fegyveres összecsapás – Nablus, West Bank, West Bank",
+      "date": "2026-11-29",
+      "country": "West Bank",
+      "location": "Nablus, West Bank, West Bank",
+      "event_type": "Fegyveres összecsapás",
+      "original_sources_count": 20,
       "checked_sources_count": 4,
       "valid_sources_count": 3,
       "confidence": "Medium",
       "inspected_sources": [
         {
-          "url": "https://www.arabnews.com/world/at-least-nine-detained-protesting-at-blast-hit-turkiye-steel-plant-3011660",
+          "url": "https://www.ynetnews.com/article/hk00toqtymx",
+          "domain": "www.ynetnews.com",
+          "status": "ok",
+          "error": null,
+          "title": "From West Bank raids to a possible return to Lebanon: IDF’s Nahal Brigade prepares fo",
+          "description": "After hundreds of counterterrorism operations in the West Bank, Nahal Brigade commanders are preparing for a possible return to Lebanon, confronting Hezbollah’s explosive drones, gaps in readiness and the challenge of maintaining ethical discipline",
+          "accepted": true,
+          "reason": "contains multiple concrete security-incident terms",
+          "security_hits": [
+            "drone",
+            "drones",
+            "raid",
+            "raids",
+            "terror",
+            "hezbollah",
+            "idf",
+            "explosive"
+          ],
+          "weak_hits": [],
+          "noise_hits": []
+        },
+        {
+          "url": "https://www.presstv.co.uk/Detail/2026/11/29/781863/israeli-settlers-shoot-3-palestinians-and-seize-homes-during-raids-across-west-bank",
+          "domain": "www.presstv.co.uk",
+          "status": "ok",
+          "error": null,
+          "title": "Israeli forces kill elderly Palestinian, seize homes during raids across West Bank",
+          "description": "",
+          "accepted": true,
+          "reason": "contains multiple concrete security-incident terms",
+          "security_hits": [
+            "raid",
+            "raids",
+            "kill"
+          ],
+          "weak_hits": [],
+          "noise_hits": []
+        },
+        {
+          "url": "https://krmg.com/2026/11/29/israel-shoots-and-kills-palestinian-man-in-the-occupied-west-bank-and-other-mideast-news/",
+          "domain": "krmg.com",
+          "status": "ok",
+          "error": null,
+          "title": "Iran's currency hits another record low, and other Mideast news - 96.5 KRMG",
+          "description": "Iran’s currency has hit a new low as the country continues to feel the economic pain of war and related sanctions. Israeli Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot met Sunday after Netanyahu offered a power-sharing deal. No progress was announced. The Iran-backed Houthi rebels in Yemen accused Saudi Arabia of an airstrike on a key Red Sea port. The Revolutionary Guard in Iran reported two oil tankers hit mines in the Strait of Hormuz. Palestinian health officials said that Israeli strikes in Gaza have killed one Palestinian.",
+          "accepted": true,
+          "reason": "contains multiple concrete security-incident terms",
+          "security_hits": [
+            "strike",
+            "strikes",
+            "airstrike",
+            "killed",
+            "kill"
+          ],
+          "weak_hits": [
+            "war",
+            "minister",
+            "sanctions"
+          ],
+          "noise_hits": []
+        },
+        {
+          "url": "https://isp.netscape.com:443/news/world/story/0001/20261129/3c8ad3d80773d80de6ed5968ae912c75",
+          "domain": "isp.netscape.com:443",
+          "status": "ok",
+          "error": null,
+          "title": "Iran's currency hits another record low, and other Mideast news - Netscape News",
+          "description": "",
+          "accepted": false,
+          "reason": "no concrete security incident detected",
+          "security_hits": [],
+          "weak_hits": [],
+          "noise_hits": []
+        }
+      ]
+    },
+    {
+      "region": "Közel-Kelet",
+      "rank": 3,
+      "title": "Fegyveres összecsapás – Khamis Mushait, Saudi Arabia, Saudi Arabia",
+      "date": "2026-11-28",
+      "country": "Saudi Arabia",
+      "location": "Khamis Mushait, Saudi Arabia, Saudi Arabia",
+      "event_type": "Fegyveres összecsapás",
+      "original_sources_count": 17,
+      "checked_sources_count": 4,
+      "valid_sources_count": 3,
+      "confidence": "Medium",
+      "inspected_sources": [
+        {
+          "url": "https://aa.com.tr/en/middle-east/saudi-led-coalition-says-it-destroyed-houthi-ballistic-missile-targeting-southern-region/4141283",
+          "domain": "aa.com.tr",
+          "status": "ok",
+          "error": null,
+          "title": "Saudi-led coalition says it destroyed 3 Houthi ballistic missiles targeting southern Saudi Arabia",
+          "description": "Coalition spokesman says air defenses intercepted and destroyed missiles | Anadolu",
+          "accepted": true,
+          "reason": "contains multiple concrete security-incident terms",
+          "security_hits": [
+            "missile",
+            "intercepted"
+          ],
+          "weak_hits": [],
+          "noise_hits": []
+        },
+        {
+          "url": "https://www.arabnews.com/saudi-arabia/saudi-air-defenses-down-four-houthi-missiles-coalition-says-3014357",
           "domain": "www.arabnews.com",
           "status": "error",
           "error": "HTTP Error 403: Forbidden",
@@ -36,177 +233,29 @@
           "noise_hits": []
         },
         {
-          "url": "https://www.wsws.org/en/articles/2026/11/12/lves-n12.html",
-          "domain": "www.wsws.org",
+          "url": "https://news.webindia123.com/news/Articles/World/20261127/4525055.html",
+          "domain": "news.webindia123.com",
           "status": "ok",
           "error": null,
-          "title": "Death toll in HABAŞ steel plant blast in Türkiye rises to 19, one still missing - World Socialist Web Site",
-          "description": "Relatives of the HABAŞ victims describe workers trapped in deadly jobs by debt and low wages. Meanwhile, the government has imposed a publication ban, and the Türk Metal union has done nothing.",
-          "accepted": true,
-          "reason": "contains concrete security-incident term and no obvious topic noise",
-          "security_hits": [
-            "blast"
-          ],
-          "weak_hits": [
-            "government"
-          ],
-          "noise_hits": []
-        },
-        {
-          "url": "https://aa.com.tr/en/turkiye/azerbaijan-ukraine-extend-condolences-to-turkiye-after-deadly-factory-explosion/4117864",
-          "domain": "aa.com.tr",
-          "status": "ok",
-          "error": null,
-          "title": "Azerbaijan, Ukraine extend condolences to Türkiye after deadly factory explosion",
-          "description": "16 killed, 13 injured in explosion at a steel factory in Aegean city of Izmir | Anadolu",
-          "accepted": true,
-          "reason": "contains multiple concrete security-incident terms",
-          "security_hits": [
-            "explosion",
-            "killed",
-            "kill",
-            "injured"
-          ],
-          "weak_hits": [],
-          "noise_hits": []
-        },
-        {
-          "url": "https://www.investmentwatchblog.com/17-workers-killed-in-turkey-steel-factory-explosion-safety-complaints-at-the-plant-go-back-years/",
-          "domain": "www.investmentwatchblog.com",
-          "status": "ok",
-          "error": null,
-          "title": "17 workers killed in Turkey steel factory explosion. Safety complaints at the plant go back years. - Investment Watch Blog",
-          "description": "https://twitter.com/MissJezzabelle1/status/2119858673401119013 The blast ripped through the HABAS iron and steel plant in Aliağa, near Izmir, on Monday.",
-          "accepted": true,
-          "reason": "contains multiple concrete security-incident terms",
-          "security_hits": [
-            "explosion",
-            "blast",
-            "killed",
-            "kill"
-          ],
-          "weak_hits": [],
-          "noise_hits": []
-        }
-      ]
-    },
-    {
-      "region": "Közel-Kelet",
-      "rank": 1,
-      "title": "Fegyveres összecsapás – Gaza, Israel, Israel",
-      "date": "2026-11-22",
-      "country": "Israel",
-      "location": "Gaza, Israel, Israel",
-      "event_type": "Fegyveres összecsapás",
-      "original_sources_count": 20,
-      "checked_sources_count": 4,
-      "valid_sources_count": 3,
-      "confidence": "Medium",
-      "inspected_sources": [
-        {
-          "url": "https://jowhar.com/israeli-gunfire-kills-four-in-gaza-says-civil-defence-officials/",
-          "domain": "jowhar.com",
-          "status": "ok",
-          "error": null,
-          "title": "Israeli gunfire kills four in Gaza, says civil defence officials - Jowhar News Leader | Somali News",
-          "description": "Gaza's civil defence has said that Israeli fire killed four people, three of whom were killed in a strike on a vehicle carrying food aid in the war-ravaged territory.",
-          "accepted": true,
-          "reason": "contains multiple concrete security-incident terms",
-          "security_hits": [
-            "strike",
-            "killed",
-            "kill"
-          ],
-          "weak_hits": [
-            "war"
-          ],
-          "noise_hits": []
-        },
-        {
-          "url": "https://www.gdnonline.com:443/Details/1413530",
-          "domain": "www.gdnonline.com:443",
-          "status": "ok",
-          "error": null,
-          "title": "World News: Israeli strike kills three in Gaza",
+          "title": "Nepal condoles death of citizen killed in Houthi attack on Saudi oil refinery, urges restraint",
           "description": "",
           "accepted": true,
           "reason": "contains multiple concrete security-incident terms",
           "security_hits": [
-            "strike",
+            "attack",
+            "killed",
             "kill"
           ],
           "weak_hits": [],
           "noise_hits": []
         },
         {
-          "url": "https://www.aljazeera.com/news/2026/11/21/lebanese-president-demands-israel-withdrawal-decries-irans-interference",
-          "domain": "www.aljazeera.com",
+          "url": "https://www.deccanchronicle.com/world/nepal-condoles-death-of-citizen-killed-in-houthi-attack-on-saudi-oil-refinery-urges-restraint-2008388",
+          "domain": "www.deccanchronicle.com",
           "status": "ok",
           "error": null,
-          "title": "Lebanese president demands Israel withdrawal, decries Iran’s interference | Israel attacks Lebanon News | Al Jazeera",
-          "description": "Joseph Aoun says ‘two fundamental obstacles, inseparably linked’ mean Lebanon cannot fully celebrate its independence.",
-          "accepted": true,
-          "reason": "contains multiple concrete security-incident terms",
-          "security_hits": [
-            "attack",
-            "attacks"
-          ],
-          "weak_hits": [
-            "president"
-          ],
-          "noise_hits": []
-        },
-        {
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/gaza-death-toll-rises-1671",
-          "domain": "www.middleeasteye.net",
-          "status": "ok",
-          "error": null,
-          "title": "Gaza death toll rises to 1,671 | Middle East Eye",
-          "description": "",
-          "accepted": false,
-          "reason": "no concrete security incident detected",
-          "security_hits": [],
-          "weak_hits": [],
-          "noise_hits": []
-        }
-      ]
-    },
-    {
-      "region": "Közel-Kelet",
-      "rank": 2,
-      "title": "Fegyveres összecsapás – Khan Yunis, Gaza Strip, Gaza Strip",
-      "date": "2026-11-21",
-      "country": "Gaza Strip",
-      "location": "Khan Yunis, Gaza Strip, Gaza Strip",
-      "event_type": "Fegyveres összecsapás",
-      "original_sources_count": 17,
-      "checked_sources_count": 4,
-      "valid_sources_count": 3,
-      "confidence": "Medium",
-      "inspected_sources": [
-        {
-          "url": "https://www.malaysiakini.com/news/889519-bankrolling-attacks-in-gaza-how-a-global-bank-arms-israel",
-          "domain": "www.malaysiakini.com",
-          "status": "ok",
-          "error": null,
-          "title": "Bankrolling attacks in Gaza: How a global bank arms Israel | Malaysiakini",
-          "description": "Leaks reveal Deutsche Bank",
-          "accepted": true,
-          "reason": "contains multiple concrete security-incident terms",
-          "security_hits": [
-            "attack",
-            "attacks"
-          ],
-          "weak_hits": [],
-          "noise_hits": []
-        },
-        {
-          "url": "http://thepeninsulaqatar.com/article/20/11/2026/palestinian-killed-several-wounded-in-israeli-occupation-attacks-across-gaza",
-          "domain": "thepeninsulaqatar.com",
-          "status": "ok",
-          "error": null,
-          "title": "Palestinian killed, several wounded in Israeli occupation attacks across Gaza | The Peninsula Qatar",
-          "description": "Gaza: A Palestinian man was killed and several others wounded Thursday by Israeli occupation forces in multiple attacks across the Gaza Strip, accordi...",
+          "title": "Nepal Condoles Death Of Citizen Killed In Houthi Attack On Saudi Oil Refinery, Urges Restraint",
+          "description": "In a post on X on Thursday, the ministry said, \\\"We are deeply saddened by the tragic loss of a Nepali citizen in the recent attacks in the Kingdom of Saudi Arabia and remain concerned for the three other Nepali nationals injured in the attacks.\\\"",
           "accepted": true,
           "reason": "contains multiple concrete security-incident terms",
           "security_hits": [
@@ -214,38 +263,7 @@
             "attacks",
             "killed",
             "kill",
-            "wounded"
-          ],
-          "weak_hits": [],
-          "noise_hits": []
-        },
-        {
-          "url": "https://www.clevelandjewishnews.com/jns/idf-shin-bet-operate-against-hamas-tunnel-west-of-gazas-yellow-line/article_ff58d3b6-17e9-5157-b92c-a36c3a4e486d.html",
-          "domain": "www.clevelandjewishnews.com",
-          "status": "error",
-          "error": "HTTP Error 429: Too Many Requests",
-          "title": "",
-          "description": "",
-          "accepted": false,
-          "reason": "source not readable",
-          "security_hits": [],
-          "weak_hits": [],
-          "noise_hits": []
-        },
-        {
-          "url": "https://www.newslaundry.com/2026/11/18/palestinians-killed-hospitals-shelled-how-deutsche-bank-arms-israel",
-          "domain": "www.newslaundry.com",
-          "status": "ok",
-          "error": null,
-          "title": "Palestinians killed, hospitals shelled: How Deutsche Bank arms Israel",
-          "description": "From the killing of Hind Rajab to the siege of Gaza’s Al Shifa Hospital to shelling in aid camps, the IDF's deadly Merkava 4 – the mainstay of Israel’s tank fleet – have been involved. Yet, global giant Deutsche Bank bankrolled German defence manufacturer Renk GmbH's contract with Israel to supply gearboxes for the Merkava 4 until 2027.",
-          "accepted": true,
-          "reason": "contains multiple concrete security-incident terms",
-          "security_hits": [
-            "shelling",
-            "killed",
-            "kill",
-            "idf"
+            "injured"
           ],
           "weak_hits": [],
           "noise_hits": []
@@ -254,24 +272,54 @@
     },
     {
       "region": "Közel-Kelet",
-      "rank": 3,
-      "title": "Fegyveres összecsapás – Mecca, Makkah, Saudi Arabia",
-      "date": "2026-11-20",
-      "country": "Saudi Arabia",
-      "location": "Mecca, Makkah, Saudi Arabia",
-      "event_type": "Fegyveres összecsapás",
-      "original_sources_count": 20,
+      "rank": 4,
+      "title": "Rajtaütés / fegyveres támadás – Cairo, Al Qahirah, Egypt",
+      "date": "2026-11-26",
+      "country": "Egypt",
+      "location": "Cairo, Al Qahirah, Egypt",
+      "event_type": "Rajtaütés / fegyveres támadás",
+      "original_sources_count": 16,
       "checked_sources_count": 4,
-      "valid_sources_count": 2,
+      "valid_sources_count": 3,
       "confidence": "Medium",
       "inspected_sources": [
         {
-          "url": "https://www.greanvillepost.com/shenzhen-hypocritical-nonsense-war-escalation-in-ukraine-and-asia/",
-          "domain": "www.greanvillepost.com",
+          "url": "https://www.wxow.com/news/international/a-fire-on-a-major-highway-surrounding-cairo-kills-at-least-30-people-egypt-s/article_0ee16c7f-8ba0-54fa-b8a2-b6b5526477d1.html",
+          "domain": "www.wxow.com",
           "status": "ok",
           "error": null,
-          "title": "Shenzhen Hypocritical Nonsense, War Escalation in Ukraine and Asia – The Greanville Post",
-          "description": "OBB—The full structural extent of damage to Dnieper River bridges, particularly in Kiev, where strikes began in early October 2026 and escalated heavily through mid-November, is not yet fully established. Following overnight ballistic missile and drone strikes on November 20, 2026, Kiev Mayor Vitali Klitschko stated that specialists still needed to assess the full extent of structural damage once air raid alerts ended. Pro-Ukrainian sources report that strikes have damaged roadways, supports, guardrails, overhead cables, and protective concrete structures around metro lines, while leaving major spans standing. On November 20, 2026, strikes have damaged Kiev’s Podilsko-Voskresenskyi, Darnytskyi, and Pivdennyi (Southern) bridges. Traffic from the right bank to the left bank was halted on the Podilsko-Voskresenskyi bridge while the Pivdennyi bridge operated with one-way and weight restrictions (10 tons for standard vehicles, 18 tons for public transport). Earlier attacks (such as in October and on November 17) also struck the Pivnichnyi (Northern) bridge and damaged nearby utilities, heating mains, and power infrastructure. Large bridges have safety margins that make full collapse from localized damage unlikely, though they were not engineered to withstand modern combat impacts like ballistic missiles. Work on temporary embankments for alternative crossings has faced erosion from river currents. Nonethelss the length of time it has taken Russia to deal full, knock-out blows on these bridges puts a shine on the Ukrainian success, on this occasion, to close the road branch of the Kerch bridge - presumably under the guidance of Ukraine’s Western intelligence and military sponsors and using sophisticated targeting assissance either from StarShield or its civilian counterpart Starlink, even raising the question as to how far Starlink’s owner, Elon Musk - who yesterday blamed the war on Western provocation - actually controls his own system.",
+          "title": "A fire on a major highway surrounding Cairo kills at least 30 people, Egypt’s Health Ministry says | International News | wxow.com",
+          "description": "Egypt’s Health Ministry says a fire broke out on a major highway surrounding Cairo, leaving at least 30 people dead. The cause of the blaze on Wednesday was not immediately",
+          "accepted": true,
+          "reason": "contains concrete security-incident term and no obvious topic noise",
+          "security_hits": [
+            "kill"
+          ],
+          "weak_hits": [],
+          "noise_hits": []
+        },
+        {
+          "url": "http://thepeninsulaqatar.com/article/26/11/2026/prime-minister-extends-condolences-to-families-of-egypt-traffic-accident-victims",
+          "domain": "thepeninsulaqatar.com",
+          "status": "ok",
+          "error": null,
+          "title": "Prime Minister extends condolences to families of Egypt traffic accident victims | The Peninsula Qatar",
+          "description": "Doha, Qatar: The Prime Minister and Minister of Foreign Affairs, HE Sheikh Mohammed bin Abdulrahman bin Jassim Al Thani, extended his condolences to t...",
+          "accepted": false,
+          "reason": "no concrete security incident detected",
+          "security_hits": [],
+          "weak_hits": [
+            "minister"
+          ],
+          "noise_hits": []
+        },
+        {
+          "url": "https://www.al-monitor.com/originals/2026/11/hamas-weighs-response-after-israel-kills-10-people-gaza",
+          "domain": "www.al-monitor.com",
+          "status": "ok",
+          "error": null,
+          "title": "Hamas weighs response after Israel kills 10 people in Gaza - AL-MONITOR: The Middle Eastʼs leading independent news source since 2012",
+          "description": "By Nidal al-MughrabiCAIRO, Nov 26 (Reuters) - Hamas chief Khalil Al-Hayya said on Thursday the group was not prepared to withstand continued Israeli attacks, after local medics said Israeli strikes killed at least 10 people in Gaza, including the Hamas-appointed deputy minister of education.Hayya's statement was a rare sign of possible retaliation since Israel has stepped up attacks against the group in recent months, killing dozens of leaders and members.",
           "accepted": true,
           "reason": "contains multiple concrete security-incident terms",
           "security_hits": [
@@ -279,138 +327,30 @@
             "attacks",
             "strike",
             "strikes",
-            "drone",
-            "missile",
-            "raid"
+            "killed",
+            "kill",
+            "hamas"
           ],
           "weak_hits": [
-            "war",
-            "military"
+            "minister"
           ],
-          "noise_hits": [
-            "art"
-          ]
-        },
-        {
-          "url": "https://www.presstv.co.uk/Detail/2026/11/20/781197/yemen-condemns-saudi-attack-on-hudaydah-port",
-          "domain": "www.presstv.co.uk",
-          "status": "ok",
-          "error": null,
-          "title": "Yemen condemns ‘criminal’ Saudi attack on Hudaydah as 41 civilians killed in 24 hours",
-          "description": "",
-          "accepted": true,
-          "reason": "contains multiple concrete security-incident terms",
-          "security_hits": [
-            "attack",
-            "killed",
-            "kill"
-          ],
-          "weak_hits": [],
           "noise_hits": []
         },
         {
-          "url": "https://www.therecord.com/news/waterloo-region/waterloo-region-record-morning-update/article_1e41d2f9-d566-569d-b8d5-db53bb81e508.html",
-          "domain": "www.therecord.com",
-          "status": "error",
-          "error": "HTTP Error 429: Too Many Requests",
-          "title": "",
-          "description": "",
-          "accepted": false,
-          "reason": "source not readable",
-          "security_hits": [],
-          "weak_hits": [],
-          "noise_hits": []
-        },
-        {
-          "url": "https://www.dailysabah.com/opinion/op-ed/making-of-regional-security-network-turkiye-qatar-and-beyond",
-          "domain": "www.dailysabah.com",
+          "url": "https://www.newsbusters.org/blogs/nb/noel-sheppard/2011/02/21/daily-mail-lara-logan-stripped-punched-and-whipped-flag-poles",
+          "domain": "www.newsbusters.org",
           "status": "ok",
           "error": null,
-          "title": "Making of regional security network: Türkiye-Qatar and beyond | Opinion",
-          "description": "Türkiye and Qatar’s institutionalization of their strategic partnership marks a new step in the evolving regional security alignment",
-          "accepted": false,
-          "reason": "no concrete security incident detected",
-          "security_hits": [],
-          "weak_hits": [],
-          "noise_hits": [
-            "opinion",
-            "art"
-          ]
-        }
-      ]
-    },
-    {
-      "region": "Közel-Kelet",
-      "rank": 4,
-      "title": "Fegyveres összecsapás – King Khalid International, Ar Riya?, Saudi Arabia",
-      "date": "2026-11-22",
-      "country": "Saudi Arabia",
-      "location": "King Khalid International, Ar Riya?, Saudi Arabia",
-      "event_type": "Fegyveres összecsapás",
-      "original_sources_count": 20,
-      "checked_sources_count": 4,
-      "valid_sources_count": 3,
-      "confidence": "Medium",
-      "inspected_sources": [
-        {
-          "url": "https://tribune.com.pk/story/2641689/dar-saudi-fm-discuss-possible-r4-meeting-on-regional-developments",
-          "domain": "tribune.com.pk",
-          "status": "ok",
-          "error": null,
-          "title": "Dar, Saudi FM discuss possible R4 meeting on regional developments",
-          "description": "Both sides agree to remain in close contact to sustain the momentum of diplomatic engagements",
-          "accepted": false,
-          "reason": "no concrete security incident detected",
-          "security_hits": [],
-          "weak_hits": [],
-          "noise_hits": []
-        },
-        {
-          "url": "https://tribune.com.pk/story/2641500/pm-shehbaz-condemns-houthi-attack-on-riyadhs-king-abdullah-financial-district",
-          "domain": "tribune.com.pk",
-          "status": "ok",
-          "error": null,
-          "title": "PM Shehbaz condemns Houthi attack on Riyadh’s King Abdullah Financial District",
-          "description": "Says Pakistan will continue to support all efforts for lasting peace and stability in the region",
+          "title": "Daily Mail: Lara Logan Stripped, Punched and Whipped With Flag Poles‎ | NewsBusters",
+          "description": "British newspapers are reporting some truly shocking details about what happened to CBS's Lara Logan when she was attacked in Egypt after President Hosni Mubarak resigned. Originally revealed by the Sunday Times (subscription required), the following appeared in Monday's Daily Mail:",
           "accepted": true,
           "reason": "contains concrete security-incident term and no obvious topic noise",
           "security_hits": [
             "attack"
           ],
-          "weak_hits": [],
-          "noise_hits": []
-        },
-        {
-          "url": "https://tribune.com.pk/story/2641330/pakistan-calls-houthi-attack-on-riyadh-tower-grave-violation-of-saudi-sovereignty",
-          "domain": "tribune.com.pk",
-          "status": "ok",
-          "error": null,
-          "title": "Pakistan calls Houthi attack on Riyadh tower ‘grave violation’ of Saudi sovereignty",
-          "description": "FO warns that attacks on civilian, economic infrastructure endanger lives and threaten regional peace and security",
-          "accepted": true,
-          "reason": "contains multiple concrete security-incident terms",
-          "security_hits": [
-            "attack",
-            "attacks"
-          ],
           "weak_hits": [
-            "war"
+            "president"
           ],
-          "noise_hits": []
-        },
-        {
-          "url": "https://www.surinametimes.com/artikel/explosion-heard-in-north-of-saudi-capital",
-          "domain": "www.surinametimes.com",
-          "status": "ok",
-          "error": null,
-          "title": "Explosion heard in north of Saudi capital",
-          "description": "SAUDI-ARABIË - A powerful explosion was heard in Riyadh on Wednesday, AFP journalists and residents reported,...",
-          "accepted": true,
-          "reason": "contains concrete security-incident term and no obvious topic noise",
-          "security_hits": [
-            "explosion"
-          ],
-          "weak_hits": [],
           "noise_hits": []
         }
       ]
@@ -418,89 +358,70 @@
     {
       "region": "Közel-Kelet",
       "rank": 5,
-      "title": "Fegyveres összecsapás – Khamis Mushait, Saudi Arabia, Saudi Arabia",
-      "date": "2026-11-21",
-      "country": "Saudi Arabia",
-      "location": "Khamis Mushait, Saudi Arabia, Saudi Arabia",
+      "title": "Fegyveres összecsapás – Awali, Al Janubiyah, Bahrain",
+      "date": "2026-11-26",
+      "country": "Bahrain",
+      "location": "Awali, Al Janubiyah, Bahrain",
       "event_type": "Fegyveres összecsapás",
-      "original_sources_count": 17,
+      "original_sources_count": 13,
       "checked_sources_count": 4,
-      "valid_sources_count": 4,
-      "confidence": "High",
+      "valid_sources_count": 1,
+      "confidence": "Low",
       "inspected_sources": [
         {
-          "url": "https://www.surinametimes.com/artikel/saudi-coalition-says-intercepted-houthi-missile-drones",
-          "domain": "www.surinametimes.com",
+          "url": "https://www.thenationalnews.com/news/mena/2026/11/26/arab-nations-fear-renewed-iran-war-as-officials-warn-of-far-reaching-impact/",
+          "domain": "www.thenationalnews.com",
           "status": "ok",
           "error": null,
-          "title": "Saudi coalition says intercepted Houthi missile, drones",
-          "description": "SAUDI ARABIA - The military coalition led by Saudi Arabia fighting Yemen's Houthis said on Friday it had...",
-          "accepted": true,
-          "reason": "contains multiple concrete security-incident terms",
-          "security_hits": [
-            "drone",
-            "drones",
-            "missile",
-            "intercepted"
-          ],
+          "title": "Arab officials fear return to ‘full-scale’ war between US and Iran | The National",
+          "description": "Conflicts, Red Sea security threats and Africa instability underscore interconnected regional crises, Aswan Forum hears",
+          "accepted": false,
+          "reason": "only broad security context, no concrete incident",
+          "security_hits": [],
           "weak_hits": [
-            "military"
+            "war",
+            "conflict"
           ],
           "noise_hits": []
         },
         {
-          "url": "https://whbl.com/2026/11/19/saudi-led-coalition-says-it-intercepted-houthi-missile-targeting-southern-region/",
-          "domain": "whbl.com",
-          "status": "ok",
-          "error": null,
-          "title": "Saudi-led coalition says it intercepted Houthi missile targeting southern region | 1330 & 101.5 WHBL",
-          "description": "Nov 20 (Reuters) - Saudi air defences intercepted and destroyed a ballistic missile launched by Yemen's Iran-aligned Houthi movement towards the kingdom's southern region, the Saudi-led coalition said on ​Friday, as cross-border attacks between the two...",
-          "accepted": true,
-          "reason": "contains multiple concrete security-incident terms",
-          "security_hits": [
-            "attack",
-            "attacks",
-            "missile",
-            "intercepted"
-          ],
-          "weak_hits": [
-            "war"
-          ],
+          "url": "https://www.thevermilion.com/iran-attacks-american-bases-in-bahrain-with-missiles-and-drones-an-industrial-plant-also-hit/article_23187/",
+          "domain": "www.thevermilion.com",
+          "status": "error",
+          "error": "The read operation timed out",
+          "title": "",
+          "description": "",
+          "accepted": false,
+          "reason": "source not readable",
+          "security_hits": [],
+          "weak_hits": [],
           "noise_hits": []
         },
         {
-          "url": "https://www.freemalaysiatoday.com/category/world/2026/11/20/saudi-coalition-says-intercepted-houthi-missile-drones",
-          "domain": "www.freemalaysiatoday.com",
-          "status": "ok",
-          "error": null,
-          "title": "Saudi coalition says intercepted Houthi missile, drones | FMT",
-          "description": "Coalition spokesperson Turki al-Malki said the ballistic missile was launched toward the southern region of the kingdom.",
-          "accepted": true,
-          "reason": "contains multiple concrete security-incident terms",
-          "security_hits": [
-            "drone",
-            "drones",
-            "missile",
-            "intercepted"
-          ],
-          "weak_hits": [
-            "war"
-          ],
+          "url": "https://www.business-standard.com/world-news/iran-attack-hits-civilian-industrial-facility-in-bahrain-sparks-fire-126112300106_1.html",
+          "domain": "www.business-standard.com",
+          "status": "error",
+          "error": "HTTP Error 403: Forbidden",
+          "title": "",
+          "description": "",
+          "accepted": false,
+          "reason": "source not readable",
+          "security_hits": [],
+          "weak_hits": [],
           "noise_hits": []
         },
         {
-          "url": "https://kenya-today.com/report-houthi-missile-strikes-saudi-arabias-80storey-pif-tower-causing-structural-damage-30396/",
-          "domain": "kenya-today.com",
+          "url": "https://www.hellenicshippingnews.com/iran-asserts-control-over-hormuz-as-strikes-on-bahrain-saudi-arabia-escalate/",
+          "domain": "www.hellenicshippingnews.com",
           "status": "ok",
           "error": null,
-          "title": "Houthi missile strikes Saudi Arabia’s 80‑storey PIF Tower, causing structural damage",
-          "description": "A Houthi missile hit the PIF Tower in Riyadh’s financial district, shattering windows on several floors and bending the façade, but no injuries were reported.",
+          "title": "Iran asserts control over Hormuz as strikes on Bahrain, Saudi Arabia escalate | Hellenic Shipping News Worldwide",
+          "description": "",
           "accepted": true,
           "reason": "contains multiple concrete security-incident terms",
           "security_hits": [
             "strike",
-            "strikes",
-            "missile"
+            "strikes"
           ],
           "weak_hits": [],
           "noise_hits": []
