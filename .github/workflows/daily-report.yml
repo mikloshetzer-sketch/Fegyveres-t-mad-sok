@@ -1,3 +1,4 @@
+
 name: Daily Attack Report
 
 on:
@@ -25,16 +26,33 @@ jobs:
         run: |
           python scripts/generate_daily_report.py
 
-      - name: Commit daily report
+      - name: Generate dashboard summary
+        id: dashboard
+        continue-on-error: true
+        run: |
+          python scripts/generate_dashboard_summary.py
+
+      - name: Commit daily report and dashboard summary
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@github.com"
 
           git add docs/reports/
 
+          if [ "${{ steps.dashboard.outcome }}" = "success" ]; then
+            git add docs/data/dashboard-summary.json
+          fi
+
           if git diff --cached --quiet; then
-            echo "No report changes to commit."
+            echo "No report or dashboard changes to commit."
           else
-            git commit -m "Add daily attack report"
+            git commit -m "Update daily attack report and dashboard summary"
             git push
           fi
+
+      - name: Check dashboard generation
+        if: steps.dashboard.outcome == 'failure'
+        run: |
+          echo "Dashboard summary generation failed."
+          exit 1
+
