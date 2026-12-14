@@ -1,341 +1,113 @@
 {
-  "generated_at": "2026-12-07T17:05:36.513910Z",
+  "generated_at": "2026-12-14T22:44:16.814226Z",
   "source_file": "docs/reports/biweekly/selected-events/latest-selected-events.json",
   "period": {
-    "start": "2026-11-23",
-    "end": "2026-12-06"
+    "start": "2026-11-30",
+    "end": "2026-12-13"
   },
   "method": "Source-first local media enrichment. Original source URLs are inspected for title and metadata. An event fingerprint is built from source titles, descriptions and raw titles. Supplementary search is filtered by heuristic match score.",
   "enriched_events": [
     {
       "record_type": "event_cluster",
-      "region": "Ukrajna",
+      "region": "Közel-Kelet",
       "rank": 1,
-      "score": 77,
-      "title": "Fegyveres összecsapás – Kyiv, Ukraine, Ukraine",
-      "date": "2026-12-05",
-      "country": "Ukraine",
-      "location": "Kyiv, Ukraine",
+      "score": 69,
+      "title": "Fegyveres összecsapás – Doha, Ad Daw?ah, Qatar",
+      "date": "2026-12-11",
+      "country": "Qatar",
+      "location": "Doha, Ad Daw?ah, Qatar",
       "event_type": "Fegyveres összecsapás",
       "event_nature": "Egyéb biztonsági esemény",
       "feature_count": 1,
-      "source_count": 44,
-      "source_domain_count": 25,
+      "source_count": 37,
+      "source_domain_count": 31,
       "source_domains": [
-        "asianews.network",
-        "english.news.cn",
-        "morningstaronline.co.uk",
-        "sputnikglobe.com",
-        "www.africaleader.com",
-        "www.batonrougepost.com",
-        "www.bignewsnetwork.com",
-        "www.eurasiareview.com",
-        "www.europesun.com",
-        "www.heraldglobe.com",
-        "www.hurriyetdailynews.com",
-        "www.kenyastar.com",
-        "www.newyorker.com",
-        "www.novinite.com",
-        "www.odnako.org",
-        "www.presstv.co.uk",
-        "www.recorderonline.com",
-        "www.russiaherald.com",
-        "www.sb.by",
-        "www.theamericanconservative.com"
-      ],
-      "original_sources": [
-        "http://www.bignewsnetwork.com/news/279484468/at-least-1-killed-in-ballistic-missile-strikes-on-ukrainian-capital-mayor",
-        "https://www.novinite.com/view_news.php?id=241922",
-        "https://sputnikglobe.com/20261205/russian-forces-strike-industrial-facility-in-kiev---defense-ministry-1125191966.html",
-        "https://www.hurriyetdailynews.com/russia-attacks-kiev-as-diplomatic-hostilities-intensify-230139",
-        "https://www.thevermilion.com/european-plan-to-isolate-and-annex-kaliningrad-russia-also-accuses-italy-without-evidence-and-threatens-a-military-response/article_23536/",
-        "https://morningstaronline.co.uk/article/blast-russias-main-nuclear-arms-research-centre-kills",
-        "https://english.news.cn/20261203/2ce047d7b9f34c68bf8b20507fe76e8e/c.html",
-        "https://www.hurriyetdailynews.com/ukraine-hits-russia-with-hundreds-of-drones-230102",
-        "https://morningstaronline.co.uk/article/more-russian-attacks-ukraine-kill-least-kiev",
-        "http://www.bignewsnetwork.com/news/279478329/daily-world-briefing-dec-2",
-        "https://asianews.network/russian-eu-diplomats-trade-accusations-over-recruitment-of-cambodians-to-fight-in-ukraine/",
-        "https://www.theamericanconservative.com/ukraines-libya-attack-exposes-dangers-of-western-backing/",
-        "http://www.russiaherald.com/news/279479202/ukrainian-drone-strike-on-car-kills-three-in-russia-governor",
-        "https://www.odnako.org/tension-in-the-mediterranean-the-libyan-army-threatens-kiev-with-revenge-a-response-will-arrive-at-the-right-time-and-place/",
-        "http://www.kenyastar.com/news/279472698/italian-pm-fed-up-with-zelensky-after-libya-attack-media",
-        "https://english.news.cn/20261201/b74f959f191946abae39a2c0e49e10da/c.html",
-        "http://www.europesun.com/news/279475100/ukraine-facing-rise-of-zombie-cities-ft",
-        "http://www.bignewsnetwork.com/news/279471969/iran-used-musk-starlink-to-attack-us-forces-wapo",
-        "https://sputnikglobe.com/20261129/libya-files-complaints-with-un-over-ukrainian-attack-on-benghazi-port---foreign-ministry-1125158370.html",
-        "http://www.africaleader.com/news/279472698/italian-pm-fed-up-with-zelensky-after-libya-attack-media"
-      ],
-      "raw_titles": [
-        "fight – Kiev, Ukraine (general), Ukraine"
-      ],
-      "inspected_sources": [
-        {
-          "url": "http://www.bignewsnetwork.com/news/279484468/at-least-1-killed-in-ballistic-missile-strikes-on-ukrainian-capital-mayor",
-          "domain": "www.bignewsnetwork.com",
-          "status": "ok",
-          "error": null,
-          "title": "At least 1 killed in ballistic missile strikes on Ukrainian capital: mayor",
-          "description": "KIEV, Dec. 4 (Xinhua) -- At least one person was killed and 12 others injured late Friday in Russian ballistic missile strikes on Kiev, Mayor Vitali K.....",
-          "published": ""
-        },
-        {
-          "url": "https://www.novinite.com/view_news.php?id=241922",
-          "domain": "www.novinite.com",
-          "status": "ok",
-          "error": null,
-          "title": "Black Sea Drone Attacks Cost Varna Shipyards €15 Million in Canceled Contracts - Novinite.com - Sofia News Agency",
-          "description": "Drone attacks on commercial shipping in the Black Sea have driven up war-risk insurance costs and led to the cancellation of 20 contracts worth about €15 million at shipyards in Varna over the past two months, Politico reported from the Bulgarian port city. Insurance for vessels using the Black Sea",
-          "published": ""
-        },
-        {
-          "url": "https://sputnikglobe.com/20261205/russian-forces-strike-industrial-facility-in-kiev---defense-ministry-1125191966.html",
-          "domain": "sputnikglobe.com",
-          "status": "ok",
-          "error": null,
-          "title": "Russian Forces Hammer Ukraine's Drone Robotic Weapons Production - Defense Ministry",
-          "description": "Russian forces hit an industrial facility manufacturing components for drones and ground-based robotic systems in Kiev, the Russian Defense Ministry said on Saturday.",
-          "published": "20261205T0715+0000"
-        },
-        {
-          "url": "https://www.hurriyetdailynews.com/russia-attacks-kiev-as-diplomatic-hostilities-intensify-230139",
-          "domain": "www.hurriyetdailynews.com",
-          "status": "ok",
-          "error": null,
-          "title": "European, US officials hold talks on Ukraine - World News",
-          "description": "National security advisers from France, Britain and Germany held “productive” discussions with U.S. representatives on ending the Russia-Ukraine war, Washington’s envoys Steve Witkoff and Jared Kushner said on Dec. 3.",
-          "published": "2026-12-04T17:21:47+03:00"
-        },
-        {
-          "url": "https://www.thevermilion.com/european-plan-to-isolate-and-annex-kaliningrad-russia-also-accuses-italy-without-evidence-and-threatens-a-military-response/article_23536/",
-          "domain": "www.thevermilion.com",
-          "status": "error",
-          "error": "HTTP Error 508: Loop Detected",
-          "title": "",
-          "description": "",
-          "published": ""
-        },
-        {
-          "url": "https://morningstaronline.co.uk/article/blast-russias-main-nuclear-arms-research-centre-kills",
-          "domain": "morningstaronline.co.uk",
-          "status": "ok",
-          "error": null,
-          "title": "Blast at Russia’s main nuclear arms research centre kills 5 | Morning Star",
-          "description": "FIVE people have been killed after an emergency triggered a fire at Russia’s main nuclear research centre in Sarov, the country’s Emergency Ministry said today.The emergency occurred at an industrial site unrelated to the nuclear cycle and “there was no threat to people and the environment,” the research centre said.It blamed a “self-detonation of a powder charger … at a production facility for conventional munitions” on Thursday evening.It said in a statement that its operation remained unhindered by the incident and the emergency was over.",
-          "published": ""
-        },
-        {
-          "url": "https://english.news.cn/20261203/2ce047d7b9f34c68bf8b20507fe76e8e/c.html",
-          "domain": "english.news.cn",
-          "status": "ok",
-          "error": null,
-          "title": "Russia seeks explanations from Albania, Libya over alleged role in Benghazi vessel attack-Xinhua",
-          "description": "Russia seeks explanations from Albania, Libya over alleged role in Benghazi vessel attack-",
-          "published": ""
-        },
-        {
-          "url": "https://www.hurriyetdailynews.com/ukraine-hits-russia-with-hundreds-of-drones-230102",
-          "domain": "www.hurriyetdailynews.com",
-          "status": "ok",
-          "error": null,
-          "title": "Ukraine hits Russia with hundreds of drones - World News",
-          "description": "Kyiv launched hundreds of drones towards Russia overnight, a day after Moscow s strikes across Ukraine killed at least two dozen people.",
-          "published": "2026-12-03T15:27:08+03:00"
-        },
-        {
-          "url": "https://morningstaronline.co.uk/article/more-russian-attacks-ukraine-kill-least-kiev",
-          "domain": "morningstaronline.co.uk",
-          "status": "ok",
-          "error": null,
-          "title": "More Russian attacks on Ukraine kill at least 4 in Kiev | Morning Star",
-          "description": "ANOTHER day of daytime Russian aerial attacks on Ukraine killed four people in Kiev today.This follows Russian attacks the previous day that killed two dozen civilians.Russia has stepped up its drone and missile attacks on Ukraine almost five years after invading its neighbour even as Moscow says it remains engaged in United States-led talks on how to end the fighting.Over three days this week, the Russian attacks have killed at least 33 civilians.",
-          "published": ""
-        },
-        {
-          "url": "http://www.bignewsnetwork.com/news/279478329/daily-world-briefing-dec-2",
-          "domain": "www.bignewsnetwork.com",
-          "status": "ok",
-          "error": null,
-          "title": "Daily World Briefing, Dec. 2",
-          "description": "Israel s .....",
-          "published": ""
-        }
-      ],
-      "event_fingerprint": {
-        "representative_title": "At least 1 killed in ballistic missile strikes on Ukrainian capital: mayor",
-        "top_keywords": [
-          "attacks",
-          "kiev",
-          "least",
-          "people",
-          "emergency",
-          "strikes",
-          "dec",
-          "black",
-          "sea",
-          "two"
-        ],
-        "actor_hints": [
-          "israel",
-          "russia",
-          "russian",
-          "ukraine",
-          "ukrainian"
-        ],
-        "conflict_hints": [
-          "missile",
-          "drone",
-          "strike",
-          "attack",
-          "blast",
-          "killed",
-          "injured",
-          "fire"
-        ],
-        "usable_source_count": 9,
-        "confidence": "Medium-High"
-      },
-      "queries": [
-        "\"Kyiv, Ukraine\" \"Ukraine\" \"israel\" \"missile\"",
-        "\"Ukraine\" \"israel\" \"missile\"",
-        "\"Kyiv, Ukraine\" \"missile\"",
-        "\"israel\" \"missile\" 2026-12-05"
-      ],
-      "local_media_findings": [
-        {
-          "query": "\"Kyiv, Ukraine\" \"Ukraine\" \"israel\" \"missile\"",
-          "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
-          "articles": []
-        },
-        {
-          "query": "\"Ukraine\" \"israel\" \"missile\"",
-          "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
-          "articles": []
-        },
-        {
-          "query": "\"Kyiv, Ukraine\" \"missile\"",
-          "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
-          "articles": []
-        },
-        {
-          "query": "\"israel\" \"missile\" 2026-12-05",
-          "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
-          "articles": []
-        }
-      ],
-      "matched_articles": [],
-      "analytical_summary": "The original cluster contains 44 source URLs across 25 domains. 9 original source pages were readable enough to build a fingerprint. Fingerprint confidence: Medium-High. No strong supplementary article match was found. This cluster needs manual verification before it is treated as a confirmed single incident.",
-      "method_note": "Source-first enrichment. The script first inspects the original source URLs, builds an event fingerprint from titles and metadata, then searches supplementary media using the fingerprint. Match scores are heuristic and require analyst review."
-    },
-    {
-      "record_type": "event_cluster",
-      "region": "Közel-Kelet",
-      "rank": 1,
-      "score": 82,
-      "title": "Rajtaütés / fegyveres támadás – Gaza, Israel, Israel",
-      "date": "2026-12-06",
-      "country": "Israel",
-      "location": "Gaza, Israel",
-      "event_type": "Rajtaütés / fegyveres támadás",
-      "event_nature": "Egyéb biztonsági esemény",
-      "feature_count": 1,
-      "source_count": 111,
-      "source_domain_count": 79,
-      "source_domains": [
-        "aa.com.tr",
-        "aninews.in",
         "countercurrents.org",
-        "dominicanrepublicpost.com",
-        "dunyanews.tv",
-        "eaworldview.com",
-        "en.shafaqna.com",
-        "english.news.cn",
-        "english.wafa.ps",
-        "grenadachronicle.com",
-        "japantoday.com",
-        "jowhar.com",
-        "kenya-today.com",
-        "ksevradio.com",
-        "news.az",
+        "dailytimes.com.pk",
+        "english.aawsat.com",
+        "eturbonews.com",
+        "havanatimes.org",
         "nypost.com",
-        "openthemagazine.com",
-        "punchng.com",
-        "tert.am",
-        "thepeninsulaqatar.com"
+        "pajhwok.com",
+        "thepeninsulaqatar.com",
+        "tradearabia.com:443",
+        "www.africanews.com",
+        "www.arabnews.com",
+        "www.channelafrica.co.za",
+        "www.clickondetroit.com",
+        "www.dailyadvance.com",
+        "www.democracynow.org",
+        "www.durangoherald.com",
+        "www.dw.com",
+        "www.idahostatejournal.com",
+        "www.indiablooms.com",
+        "www.israelnationalnews.com"
       ],
       "original_sources": [
-        "https://www.theguardian.com/global-development/2026/dec/06/gaza-israel-missile-airstrike-nasser-hospital-doctors",
-        "https://www.presstv.co.uk/Detail/2026/12/06/782450/at-least-four-killed-in-latest-israeli-ceasefire-violations-in-gaza",
-        "https://dominicanrepublicpost.com/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack/",
-        "https://punchng.com/israel-kills-hamas-military-commander-in-gaza/",
-        "https://www.indiablooms.com/world/who-was-nafid-zibeh-hamas-military-wing-chief-killed-in-israeli-strike/details",
-        "https://aninews.in/news/world/middle-east/hamas-military-commander-killed-in-israeli-strike-in-gaza-idf20261206140628/",
-        "https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life",
-        "https://eaworldview.com/2026/12/us-war-on-iran-trump-administration-split/",
-        "https://www.jpost.com/opinion/article-917009",
-        "https://www.dailymirror.lk/opinion/Israels-conditions-on-ISF-troops-keeps-Gazans-trapped/172-356533",
-        "https://www.dailystar.co.uk/news/latest-news/convicted-paedo-huw-edwards-still-37941860",
-        "https://countercurrents.org/2026/12/palestinian-detainee-dies-in-israeli-prison-amid-mounting-crackdown-on-palestinian-prisoners/",
-        "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-176",
-        "https://www.presstv.co.uk/Detail/2026/12/05/782380/hezbollah-mobilizes-against-us-backed-moves-to-dismantle-the-resistance%20class=column-beyond-headlines-h-p",
-        "https://nypost.com/2026/12/05/us-news/actors-in-broadway-holocaust-hit-here-there-are-blueberries-openly-bash-boycott-israel/",
-        "https://www.ynetnews.com/article/rjyiwyjeml",
-        "https://www.militarytimes.com/news/2026/12/03/us-general-outlines-gaza-peacekeeping-deployment-of-500-troops/",
-        "https://www.i24news.tv/en/news/international/artc-eisenkot-gov-t-taking-shape-bloc-leaders-including-bennett-rebel-ginzburg-agree-on-next-steps-live-blog",
-        "https://www.juancole.com/2026/12/condemns-squatter-churches.html",
-        "https://www.samaa.tv/2087361529-gaza-peacekeeping-force-to-deploy-500-troops-in-60-days"
+        "https://www.dw.com/en/how-strong-is-hamas-in-gaza-after-years-of-war/a-80191879",
+        "https://www.oneindia.com/international/how-strong-is-hamas-in-gaza-after-years-of-war-8286479.html",
+        "https://www.qatar-tribune.com/article/268915/latest-news/cabinet-condemns-attacks-on-lng-carrier-reaffirms-support-for-saudi-arabia",
+        "https://www.khaama.com/richard-bennett-afghan-women-youth-inclusion-talks/",
+        "https://www.arabnews.com/opinion/democratic-world-should-heed-uk-spy-chiefs-warnings-3015741",
+        "http://thepeninsulaqatar.com/article/09/12/2026/qatar-strongly-condemns-houthi-attacks-on-tower-in-riyadh",
+        "https://www.israelnationalnews.com/news/438105",
+        "http://thepeninsulaqatar.com/article/08/12/2026/qatar-strongly-condemns-houthi-attack-targeting-khamis-mushait-gas-station-in-saudi-arabia",
+        "https://www.israelnationalnews.com/news/438008",
+        "https://www.africanews.com/2026/12/07/iran-warns-us-tensions-could-spiral-out-of-control-without-trust/",
+        "https://www.lahainanews.com/wire/?category=5041&ID=403687",
+        "https://www.indiablooms.com/world/incorrect-targeting-us-reveals-what-happened-to-f-16-near-strait-of-hormuz/details",
+        "https://www.khaama.com/un-envoys-doha-talks-afghanistan/",
+        "https://eturbonews.com/us-iran-hostilities-gulf-aviation-qatar-uae-airlines-analysis/",
+        "https://www.democracynow.org/2026/12/7/headlines/iran_says_five_tankers_caught_fire_in_strait_of_hormuz_after_hitting_mines",
+        "https://havanatimes.org/news/international-news-briefs-for-monday-december-7-2026/",
+        "https://www.wcvb.com/article/over-600000-russian-troops-killed-in-ukraine-since-moscow-invaded-uk-spy-agency-chief-says/74620837",
+        "http://www.idahostatejournal.com/news/national/ap-news-in-brief-at-9-04-p-m-est/article_ba252f3c-95e7-5e71-bc2c-4c57929bfcd7.html",
+        "http://www.thegazette.com/news/national/ap-news-in-brief-at-11-04-p-m-est/article_9e1019fe-ec9d-50cd-8397-8faa3aacca8c.html",
+        "https://dailytimes.com.pk/1591937/potentially-catastrophic-risks-uk-mi6-spy-chief-warns-of-ai-peril/"
       ],
       "raw_titles": [
-        "assault – Gaza, Israel (general), Israel"
+        "fight – Doha, Ad Daw?ah, Qatar"
       ],
       "inspected_sources": [
         {
-          "url": "https://www.theguardian.com/global-development/2026/dec/06/gaza-israel-missile-airstrike-nasser-hospital-doctors",
-          "domain": "www.theguardian.com",
+          "url": "https://www.dw.com/en/how-strong-is-hamas-in-gaza-after-years-of-war/a-80191879",
+          "domain": "www.dw.com",
           "status": "ok",
           "error": null,
-          "title": "‘No one feels safe’: doctors at one of Gaza’s last hospitals speak out after deadly attack | Global development | The Guardian",
-          "description": "British surgeon Goher Rahbour was among those working at Nasser hospital, which serves half of the territory s population, when an Israeli airstrike hit in November",
-          "published": "2026-12-06T06:00:47.000Z"
-        },
-        {
-          "url": "https://www.presstv.co.uk/Detail/2026/12/06/782450/at-least-four-killed-in-latest-israeli-ceasefire-violations-in-gaza",
-          "domain": "www.presstv.co.uk",
-          "status": "ok",
-          "error": null,
-          "title": "At least six killed, nine injured in latest Israeli assaults across Gaza",
-          "description": "",
+          "title": "Gaza: How strong is Hamas after years of war?",
+          "description": "width=device-width, initial-scale=1, shrink-to-fit=no\"> Gaza: How strong is Hamas after years of war? <meta data-rh=",
           "published": ""
         },
         {
-          "url": "https://dominicanrepublicpost.com/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack/",
-          "domain": "dominicanrepublicpost.com",
+          "url": "https://www.oneindia.com/international/how-strong-is-hamas-in-gaza-after-years-of-war-8286479.html",
+          "domain": "www.oneindia.com",
           "status": "ok",
           "error": null,
-          "title": "Israel says it killed Hamas commander Nafez Sabih in Gaza attack - Dominican Republic Post – Caribbean News, Business, Travel Culture",
-          "description": "Source at al-Shifa Hospital says at least four people killed in air attack on a residential building in Gaza City.",
-          "published": "2026-12-06T02:11:49-05:00"
+          "title": "How Strong Is Hamas In Gaza After Years of War? - Oneindia News",
+          "description": "More than three years after the October 7 attacks, Hamas has lost much of its military leadership and suffered heavy losses. Yet the group remains armed and controls parts of Gaza.",
+          "published": "2026-12-11T21:38:41+05:30"
         },
         {
-          "url": "https://punchng.com/israel-kills-hamas-military-commander-in-gaza/",
-          "domain": "punchng.com",
+          "url": "https://www.qatar-tribune.com/article/268915/latest-news/cabinet-condemns-attacks-on-lng-carrier-reaffirms-support-for-saudi-arabia",
+          "domain": "www.qatar-tribune.com",
           "status": "ok",
           "error": null,
-          "title": "Israel kills Hamas military commander Nafez Sabih in Gaza",
-          "description": "Israel says an overnight strike in Gaza killed Hamas military commander Nafez Sabih, the Al-Qassam Brigades head, despite the October 2025 ceasefire.",
-          "published": "2026-12-06T07:41:36+00:00"
+          "title": "Cabinet condemns attacks on LNG carrier, reaffirms support for Saudi Arabia - Read Qatar Tribune on the go for unrivalled news coverage",
+          "description": "DOHAPrime Minister and Minister of Foreign Affairs HE Sheikh Mohammed bin Abdulrahman bin Jassim Al Thani chaired the Cabinet #039;s regular meeting at the Amiri Diwan.Following...",
+          "published": "2026-12-09 13:17:00"
         },
         {
-          "url": "https://www.indiablooms.com/world/who-was-nafid-zibeh-hamas-military-wing-chief-killed-in-israeli-strike/details",
-          "domain": "www.indiablooms.com",
-          "status": "error",
-          "error": "<urlopen error timed out>",
-          "title": "",
-          "description": "",
-          "published": ""
+          "url": "https://www.khaama.com/richard-bennett-afghan-women-youth-inclusion-talks/",
+          "domain": "www.khaama.com",
+          "status": "ok",
+          "error": null,
+          "title": "Richard Bennett Urges Inclusion of Afghan Women",
+          "description": "UN Special Rapporteur Richard Bennett urges countries to include Afghan women and youth in discussions about Afghanistan s future.",
+          "published": "2026-12-09T12:03:00+00:00"
         },
         {
-          "url": "https://aninews.in/news/world/middle-east/hamas-military-commander-killed-in-israeli-strike-in-gaza-idf20261206140628/",
-          "domain": "aninews.in",
+          "url": "https://www.arabnews.com/opinion/democratic-world-should-heed-uk-spy-chiefs-warnings-3015741",
+          "domain": "www.arabnews.com",
           "status": "error",
           "error": "HTTP Error 403: Forbidden",
           "title": "",
@@ -343,559 +115,652 @@
           "published": ""
         },
         {
-          "url": "https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life",
-          "domain": "www.aljazeera.com",
+          "url": "http://thepeninsulaqatar.com/article/09/12/2026/qatar-strongly-condemns-houthi-attacks-on-tower-in-riyadh",
+          "domain": "thepeninsulaqatar.com",
           "status": "ok",
           "error": null,
-          "title": "Israeli settlers are targeting West Bank workers to cripple civilian life | Israel-Palestine conflict News | Al Jazeera",
-          "description": "Settler pogroms on utility workers are affecting power and water services in the occupied West Bank.",
-          "published": ""
+          "title": "Qatar strongly condemns Houthi attacks on tower in Riyadh | The Peninsula Qatar",
+          "description": "Doha, Qatar: The State of Qatar strongly condemned the Houthi group s continued attacks on the Kingdom of Saudi Arabia, most recently the targeting of...",
+          "published": "2026-12-09 13:00:48"
         },
         {
-          "url": "https://eaworldview.com/2026/12/us-war-on-iran-trump-administration-split/",
-          "domain": "eaworldview.com",
+          "url": "https://www.israelnationalnews.com/news/438105",
+          "domain": "www.israelnationalnews.com",
           "status": "ok",
           "error": null,
-          "title": "UPDATES: US War on Iran, Day 284 - Trump Administration Split Over Next Move - EA WorldView",
-          "description": "Trump Administration split over next move in War on Iran, as it rejects plan of Israel s Netanyahu that would kill 1000s 1000s of Iranians",
-          "published": "2026-12-07T00:00:50+00:00"
+          "title": "Vance: Downing of F-16 signals escalation, but major combat operations not justified | Israel National News",
+          "description": "US Vice President JD Vance says the downing of an American F-16 near the Strait of Hormuz reflects increased regional activity but does not justify major combat.",
+          "published": "2026-12-15"
         },
         {
-          "url": "https://www.jpost.com/opinion/article-917009",
-          "domain": "www.jpost.com",
+          "url": "http://thepeninsulaqatar.com/article/08/12/2026/qatar-strongly-condemns-houthi-attack-targeting-khamis-mushait-gas-station-in-saudi-arabia",
+          "domain": "thepeninsulaqatar.com",
           "status": "ok",
           "error": null,
-          "title": "Why relying on Arab parties without Arab ministers isn t racism in Israel | The Jerusalem Post",
-          "description": "After a New York Times column cited Gil Hoffman s Post piece as evidence of Israeli racism, he argues that keeping Arab parties out of the cabinet reflects reality, not prejudice.",
-          "published": "2026-12-04T21:53:28"
+          "title": "Qatar strongly condemns Houthi attack targeting Khamis Mushait gas station in Saudi Arabia | The Peninsula Qatar",
+          "description": "Doha: The State of Qatar condemned in the strongest terms the continued attacks by the Houthi group against the sisterly Kingdom of Saudi Arabia, the...",
+          "published": "2026-12-08 21:30:19"
         },
         {
-          "url": "https://www.dailymirror.lk/opinion/Israels-conditions-on-ISF-troops-keeps-Gazans-trapped/172-356533",
-          "domain": "www.dailymirror.lk",
+          "url": "https://www.israelnationalnews.com/news/438008",
+          "domain": "www.israelnationalnews.com",
           "status": "ok",
           "error": null,
-          "title": "Israel’s conditions on ISF troops keeps Gazans trapped - Opinion | Daily Mirror",
-          "description": "Israel’s Netanyahu-led caretaker government on Sunday approved the initial deployment of a multinational force to Gaza. But, as has been usual with Israeli policy in Palestine, at the last moment Israel unilaterally changes the scope and role of approved plans.",
-          "published": ""
+          "title": "US military confirms F-16 was downed by friendly fire near Hormuz | Israel National News",
+          "description": "CENTCOM confirms an American F-16 was downed by another US aircraft near the Strait of Hormuz on Friday. The Pentagon announces a change in terminology.",
+          "published": "2026-12-15"
+        },
+        {
+          "url": "https://www.africanews.com/2026/12/07/iran-warns-us-tensions-could-spiral-out-of-control-without-trust/",
+          "domain": "www.africanews.com",
+          "status": "ok",
+          "error": null,
+          "title": "Iran warns US tensions could 'spiral out of control' without trust | Africanews",
+          "description": "Iranian Foreign Minister Seyed Abbas Araghchi warned Saturday that tensions between Iran and the United States remain dangerous and could spiral out of control at any time until the two sides establish a certain degree of trust.",
+          "published": "2026-12-07CET06:41:56+01:00"
         }
       ],
       "event_fingerprint": {
-        "representative_title": "‘No one feels safe’: doctors at one of Gaza’s last hospitals speak out after deadly attack | Global development | The Guardian",
+        "representative_title": "Gaza: How strong is Hamas after years of war?",
         "top_keywords": [
+          "qatar",
+          "attacks",
           "gaza",
-          "commander",
-          "nafez",
-          "sabih",
-          "post",
-          "arab",
-          "one",
-          "last",
-          "out",
-          "hospital"
+          "years",
+          "saudi",
+          "arabia",
+          "f-16",
+          "how",
+          "strong",
+          "group"
         ],
         "actor_hints": [
           "israel",
-          "israeli",
           "iran",
           "iranian",
           "hamas",
-          "military",
-          "government",
-          "trump"
+          "houthi",
+          "military"
         ],
         "conflict_hints": [
-          "strike",
-          "airstrike",
           "attack",
-          "assault",
-          "killed",
-          "injured",
           "fire",
           "war"
         ],
-        "usable_source_count": 8,
+        "usable_source_count": 9,
         "confidence": "Medium-High"
       },
       "queries": [
-        "\"Gaza, Israel\" \"Israel\" \"israel\" \"strike\"",
-        "\"Israel\" \"israel\" \"strike\"",
-        "\"Gaza, Israel\" \"strike\"",
-        "\"israel\" \"strike\" 2026-12-06"
+        "\"Doha, Ad Daw?ah, Qatar\" \"Qatar\" \"israel\" \"attack\"",
+        "\"Qatar\" \"israel\" \"attack\"",
+        "\"Doha, Ad Daw?ah, Qatar\" \"attack\"",
+        "\"israel\" \"attack\" 2026-12-11"
       ],
       "local_media_findings": [
         {
-          "query": "\"Gaza, Israel\" \"Israel\" \"israel\" \"strike\"",
-          "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
+          "query": "\"Doha, Ad Daw?ah, Qatar\" \"Qatar\" \"israel\" \"attack\"",
+          "error": "HTTP Error 429: Too Many Requests",
           "articles": []
         },
         {
-          "query": "\"Israel\" \"israel\" \"strike\"",
-          "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
+          "query": "\"Qatar\" \"israel\" \"attack\"",
+          "error": "HTTP Error 429: Too Many Requests",
           "articles": []
         },
         {
-          "query": "\"Gaza, Israel\" \"strike\"",
-          "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
+          "query": "\"Doha, Ad Daw?ah, Qatar\" \"attack\"",
+          "error": "HTTP Error 429: Too Many Requests",
           "articles": []
         },
         {
-          "query": "\"israel\" \"strike\" 2026-12-06",
+          "query": "\"israel\" \"attack\" 2026-12-11",
           "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
           "articles": []
         }
       ],
       "matched_articles": [],
-      "analytical_summary": "The original cluster contains 111 source URLs across 79 domains. 8 original source pages were readable enough to build a fingerprint. Fingerprint confidence: Medium-High. No strong supplementary article match was found. This cluster needs manual verification before it is treated as a confirmed single incident.",
+      "analytical_summary": "The original cluster contains 37 source URLs across 31 domains. 9 original source pages were readable enough to build a fingerprint. Fingerprint confidence: Medium-High. No strong supplementary article match was found. This cluster needs manual verification before it is treated as a confirmed single incident.",
       "method_note": "Source-first enrichment. The script first inspects the original source URLs, builds an event fingerprint from titles and metadata, then searches supplementary media using the fingerprint. Match scores are heuristic and require analyst review."
     },
     {
       "record_type": "event_cluster",
       "region": "Közel-Kelet",
       "rank": 2,
-      "score": 75,
-      "title": "Fegyveres összecsapás – Shifa, Ha?afon, Israel",
-      "date": "2026-12-06",
-      "country": "Israel",
-      "location": "Shifa, Ha?afon, Israel",
+      "score": 62,
+      "title": "Fegyveres összecsapás – Jazan, Jizan, Saudi Arabia",
+      "date": "2026-12-11",
+      "country": "Saudi Arabia",
+      "location": "Jazan, Jizan, Saudi Arabia",
       "event_type": "Fegyveres összecsapás",
       "event_nature": "Egyéb biztonsági esemény",
       "feature_count": 1,
-      "source_count": 18,
-      "source_domain_count": 15,
+      "source_count": 31,
+      "source_domain_count": 22,
       "source_domains": [
-        "english.aawsat.com",
-        "english.wafa.ps",
-        "news.az",
+        "aa.com.tr",
+        "aninews.in",
+        "dailytimes.com.pk",
+        "dominicanrepublicpost.com",
+        "english.news.cn",
+        "gulfnews.com",
         "sana.sy",
+        "thearabianpost.com",
         "thepeninsulaqatar.com",
+        "tribune.com.pk",
         "www.aljazeera.com",
-        "www.hngn.com",
-        "www.jpost.com",
-        "www.middleeasteye.net",
-        "www.nbclosangeles.com",
-        "www.nbcphiladelphia.com",
-        "www.nbcsandiego.com",
-        "www.news4jax.com",
-        "www.wiltshiretimes.co.uk",
-        "www.wsls.com"
+        "www.arabnews.com",
+        "www.arabtimesonline.com",
+        "www.bignewsnetwork.com",
+        "www.israelnationalnews.com",
+        "www.presstv.co.uk",
+        "www.prokerala.com",
+        "www.rnz.co.nz",
+        "www.samaa.tv",
+        "www.thedailystar.net"
       ],
       "original_sources": [
-        "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack",
-        "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-177",
-        "https://www.wiltshiretimes.co.uk/news/national/26792474.four-killed-gaza-air-strike-israel-says-targeted-top-hamas-militant/",
-        "https://english.wafa.ps/Pages/Details/177592",
-        "https://www.wsls.com/news/world/2026/12/06/israel-says-it-targeted-top-hamas-militant-in-gaza-strike/",
-        "https://www.nbcphiladelphia.com/news/national-international/israel-says-it-killed-a-top-hamas-militant-in-gaza-strip-strike/4508053/",
-        "https://www.nbclosangeles.com/news/national-international/israel-says-it-killed-a-top-hamas-militant-in-gaza-strip-strike/3979320/",
-        "https://www.nbcsandiego.com/news/national-international/israel-says-it-killed-a-top-hamas-militant-in-gaza-strip-strike/4110606/",
-        "https://www.hngn.com/articles/273995/20261129/israel-approves-pilot-entry-international-force-gaza.htm",
-        "https://www.news4jax.com/news/world/2026/11/29/israel-shoots-and-kills-palestinian-man-in-the-occupied-west-bank-and-other-mideast-news/",
-        "https://www.middleeasteye.net/live-blog/live-blog-update/doctors-without-borders-says-two-staff-killed-israeli-direct-hit-gaza",
-        "http://thepeninsulaqatar.com/article/28/11/2026/msf-calls-for-accountability-after-israeli-occupation-kills-2-staff-members-in-gaza",
-        "https://english.aawsat.com/arab-world/5346508-doctors-without-borders-decries-israeli-strike-killed-2-security-staff",
-        "https://news.az/news/israeli-strikes-on-gaza-kill-5-palestinians-including-deputy-education-minister",
-        "https://www.jpost.com/israel-news/defense-news/article-916238",
-        "https://english.wafa.ps/Pages/Details/177301",
-        "https://www.aljazeera.com/news/2026/11/24/israeli-air-strike-kills-senior-hamas-military-official-in-gaza",
-        "https://sana.sy/en/middle-east/2361322/"
+        "https://thearabianpost.com/saudi-civil-defence-withdraws-southwestern-emergency-alerts/",
+        "https://www.thedailystar.net/news/news/two-bangladeshis-killed-missile-attack-saudi-arabia-families-claim-4358476",
+        "https://tribune.com.pk/story/2644893/saudis-hit-yemen-after-riyadh-tower-attack-houthi-media",
+        "https://www.thehindu.com/news/international/houthi-drone-hits-saudi-gas-facility-as-group-threatens-famous-riyadh-tower/article71793959.ece",
+        "http://thepeninsulaqatar.com/article/08/12/2026/coalition-says-jazan-came-under-houthi-missile-attack",
+        "https://www.thenationalnews.com/news/gulf/2026/12/09/at-least-13-injured-as-houthi-attack-damages-landmark-saudi-tower/",
+        "https://tribune.com.pk/story/2644695/13-injured-in-houthi-attack-on-tower-in-saudi-capital",
+        "https://dominicanrepublicpost.com/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike/",
+        "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike",
+        "https://aninews.in/news/world/middle-east/yemen-govt-claims-8-strikes-on-houthis-in-taiz-accuses-rebels-of-targeting-ambulances20261206120936/",
+        "https://sana.sy/en/international/2365081/",
+        "https://aa.com.tr/en/middle-east/yemeni-army-says-it-bombed-17-houthi-sites-with-rockets-drones/4149641",
+        "https://www.israelnationalnews.com/news/437989",
+        "https://www.thehindu.com/news/international/houthis-threaten-to-target-skyscraper-aramco-headquarters-in-riyadh/article71781769.ece",
+        "https://www.rnz.co.nz/news/world/3037041/houthis-threaten-riyadh-skyscraper-aramco-hq",
+        "https://aa.com.tr/en/middle-east/saudi-led-coalition-says-it-strikes-2-ballistic-missile-launchers-in-yemen/4149202",
+        "https://tribune.com.pk/story/2643862/saudi-led-coalition-intercepts-houthi-cruise-missile-over-riyadh-vows-firm-response",
+        "https://dailytimes.com.pk/1590451/asif-signals-pakistans-soon-response-to-houthis-alongside-saudi-arabia/",
+        "https://www.prokerala.com/news/articles/a1844091.html",
+        "https://www.samaa.tv/2087361455-4-injured-as-houthi-missile-debris-hits-riyadh-office"
       ],
       "raw_titles": [
-        "fight – Shifa, Ha?afon, Israel"
+        "fight – Jazan, Jizan, Saudi Arabia"
       ],
       "inspected_sources": [
         {
-          "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack",
+          "url": "https://thearabianpost.com/saudi-civil-defence-withdraws-southwestern-emergency-alerts/",
+          "domain": "thearabianpost.com",
+          "status": "ok",
+          "error": null,
+          "title": "Saudi Civil Defence withdraws southwestern emergency alerts Arabian Post",
+          "description": "Saudi Arabia s Civil Defence lifted emergency warnings across Jazan Province Abha and Khamis Mushait on Thursday after briefly advising residents to seek",
+          "published": "2026-12-11T09:18:27+00:00"
+        },
+        {
+          "url": "https://www.thedailystar.net/news/news/two-bangladeshis-killed-missile-attack-saudi-arabia-families-claim-4358476",
+          "domain": "www.thedailystar.net",
+          "status": "ok",
+          "error": null,
+          "title": "Two Bangladeshis killed in missile attack in Saudi Arabia, families claim | The Daily Star",
+          "description": "Both men were from Tangail’s Sakhipur; Saudi authorities yet to confirm casualties",
+          "published": "2026-12-15T00:05:00+06:00"
+        },
+        {
+          "url": "https://tribune.com.pk/story/2644893/saudis-hit-yemen-after-riyadh-tower-attack-houthi-media",
+          "domain": "tribune.com.pk",
+          "status": "ok",
+          "error": null,
+          "title": "6 Houthi drones downed in Yemen as fighting toll nears 15,000",
+          "description": "Separately, Yemen’s internationally recognised government said it was fighting Houthis around Taiz city, AFP reports",
+          "published": "2026-12-10T15:24:24+00:00"
+        },
+        {
+          "url": "https://www.thehindu.com/news/international/houthi-drone-hits-saudi-gas-facility-as-group-threatens-famous-riyadh-tower/article71793959.ece",
+          "domain": "www.thehindu.com",
+          "status": "ok",
+          "error": null,
+          "title": "Houthi drone hits Saudi gas facility as group threatens famous Riyadh tower - The Hindu",
+          "description": "Houthi drone targets Saudi gas facility amid threats to Riyadh’s Kingdom Tower, prompting evacuations and ongoing regional attacks.",
+          "published": "2026-12-09T06:30:50+05:30"
+        },
+        {
+          "url": "http://thepeninsulaqatar.com/article/08/12/2026/coalition-says-jazan-came-under-houthi-missile-attack",
+          "domain": "thepeninsulaqatar.com",
+          "status": "ok",
+          "error": null,
+          "title": "Coalition says Jazan came under Houthi missile attack | The Peninsula Qatar",
+          "description": "Riyadh: The Coalition to Support Legitimacy in Yemen said Tuesday that Jazan, in southwestern Saudi Arabia, came under a Houthi missile attack. The...",
+          "published": "2026-12-08 23:13:06"
+        },
+        {
+          "url": "https://www.thenationalnews.com/news/gulf/2026/12/09/at-least-13-injured-as-houthi-attack-damages-landmark-saudi-tower/",
+          "domain": "www.thenationalnews.com",
+          "status": "ok",
+          "error": null,
+          "title": "At least 13 injured as Houthi attack damages Kingdom Tower in Riyadh | The National",
+          "description": "Early morning strike on 99-storey landmark leaves seven Saudis and six foreign residents hurt",
+          "published": ""
+        },
+        {
+          "url": "https://tribune.com.pk/story/2644695/13-injured-in-houthi-attack-on-tower-in-saudi-capital",
+          "domain": "tribune.com.pk",
+          "status": "ok",
+          "error": null,
+          "title": "13 injured in Houthi attack on tower in Saudi capital",
+          "description": "Attack comes after group threatened to strike Riyadh landmark",
+          "published": "2026-12-09T17:34:15+00:00"
+        },
+        {
+          "url": "https://dominicanrepublicpost.com/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike/",
+          "domain": "dominicanrepublicpost.com",
+          "status": "ok",
+          "error": null,
+          "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike - Dominican Republic Post – Caribbean News, Business, Travel Culture",
+          "description": "Air strikes reportedly hit Sanaa, Taiz, Saada as Yemeni government forces intensify attacks on Houthis.",
+          "published": "2026-12-09T13:32:53-05:00"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike",
           "domain": "www.aljazeera.com",
           "status": "ok",
           "error": null,
-          "title": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack | Gaza News | Al Jazeera",
-          "description": "A relative of Sabih confirms to Al Jazeera that he was killed and says a funeral procession will be held.",
+          "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike | Houthis News | Al Jazeera",
+          "description": "Air strikes reportedly hit Sanaa, Taiz, Saada as Yemeni government forces intensify attacks on Houthis.",
           "published": ""
         },
         {
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-177",
-          "domain": "www.middleeasteye.net",
-          "status": "ok",
-          "error": null,
-          "title": "Morning recap | Middle East Eye",
+          "url": "https://aninews.in/news/world/middle-east/yemen-govt-claims-8-strikes-on-houthis-in-taiz-accuses-rebels-of-targeting-ambulances20261206120936/",
+          "domain": "aninews.in",
+          "status": "error",
+          "error": "HTTP Error 403: Forbidden",
+          "title": "",
           "description": "",
           "published": ""
-        },
-        {
-          "url": "https://www.wiltshiretimes.co.uk/news/national/26792474.four-killed-gaza-air-strike-israel-says-targeted-top-hamas-militant/",
-          "domain": "www.wiltshiretimes.co.uk",
-          "status": "ok",
-          "error": null,
-          "title": "Four killed in Gaza air strike Israel says targeted top Hamas militant | Wiltshire Times",
-          "description": "The attack destroyed an apartment building in Gaza City early on Sunday and nine people were also injured.",
-          "published": "2026-12-06 10:41:52"
-        },
-        {
-          "url": "https://english.wafa.ps/Pages/Details/177592",
-          "domain": "english.wafa.ps",
-          "status": "ok",
-          "error": null,
-          "title": "Six Palestinians killed, around 10 injured in Israeli airstrike on Gaza City apartment",
-          "description": "",
-          "published": ""
-        },
-        {
-          "url": "https://www.wsls.com/news/world/2026/12/06/israel-says-it-targeted-top-hamas-militant-in-gaza-strike/",
-          "domain": "www.wsls.com",
-          "status": "ok",
-          "error": null,
-          "title": "Israeli strike kills Hamas military chief and 3 others in Gaza",
-          "description": "An Israeli airstrike has killed Hamas’ military chief and three senior commanders in the Gaza Strip.",
-          "published": "2026-12-06T06:16:52Z"
-        },
-        {
-          "url": "https://www.nbcphiladelphia.com/news/national-international/israel-says-it-killed-a-top-hamas-militant-in-gaza-strip-strike/4508053/",
-          "domain": "www.nbcphiladelphia.com",
-          "status": "ok",
-          "error": null,
-          "title": "Israel says it killed a top Hamas militant in Gaza strike NBC10 Philadelphia",
-          "description": "This is the third Hamas military commander to be killed by Israel since the militant group’s longtime leader, Yahya Sinwar, was struck in October 2024.",
-          "published": "2026-12-06T05:02:15-05:00"
-        },
-        {
-          "url": "https://www.nbclosangeles.com/news/national-international/israel-says-it-killed-a-top-hamas-militant-in-gaza-strip-strike/3979320/",
-          "domain": "www.nbclosangeles.com",
-          "status": "ok",
-          "error": null,
-          "title": "Israel says it killed a top Hamas militant in Gaza strike NBC Los Angeles",
-          "description": "This is the third Hamas military commander to be killed by Israel since the militant group’s longtime leader, Yahya Sinwar, was struck in October 2024.",
-          "published": "2026-12-06T02:02:15-08:00"
-        },
-        {
-          "url": "https://www.nbcsandiego.com/news/national-international/israel-says-it-killed-a-top-hamas-militant-in-gaza-strip-strike/4110606/",
-          "domain": "www.nbcsandiego.com",
-          "status": "ok",
-          "error": null,
-          "title": "Israel says it killed a top Hamas militant in Gaza strike NBC 7 San Diego",
-          "description": "This is the third Hamas military commander to be killed by Israel since the militant group’s longtime leader, Yahya Sinwar, was struck in October 2024.",
-          "published": "2026-12-06T02:02:15-08:00"
-        },
-        {
-          "url": "https://www.hngn.com/articles/273995/20261129/israel-approves-pilot-entry-international-force-gaza.htm",
-          "domain": "www.hngn.com",
-          "status": "ok",
-          "error": null,
-          "title": "Israel Approves Pilot Entry of International Force Into Gaza",
-          "description": "Israel s security cabinet approved a pilot of the International Stabilization Force with one mission, disarming Hamas; Ben-Gvir cast the lone vote against.",
-          "published": "2026-11-29T18:41:42-05:00"
-        },
-        {
-          "url": "https://www.news4jax.com/news/world/2026/11/29/israel-shoots-and-kills-palestinian-man-in-the-occupied-west-bank-and-other-mideast-news/",
-          "domain": "www.news4jax.com",
-          "status": "ok",
-          "error": null,
-          "title": "Iran s currency hits another record low, and other Mideast news",
-          "description": "Iran’s currency has hit a new low as the country continues to feel the economic pain of war and related sanctions.",
-          "published": "2026-11-29T08:52:18Z"
         }
       ],
       "event_fingerprint": {
-        "representative_title": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack | Gaza News | Al Jazeera",
+        "representative_title": "Saudi Civil Defence withdraws southwestern emergency alerts Arabian Post",
         "top_keywords": [
-          "gaza",
-          "militant",
-          "commander",
-          "top",
-          "third",
-          "since",
-          "group",
-          "longtime",
-          "leader",
-          "yahya"
+          "saudi",
+          "riyadh",
+          "houthis",
+          "arabia",
+          "jazan",
+          "tower",
+          "coalition",
+          "yemeni",
+          "yemen",
+          "taiz"
         ],
         "actor_hints": [
-          "israel",
-          "israeli",
-          "iran",
-          "hamas",
-          "military"
+          "houthi",
+          "government"
         ],
         "conflict_hints": [
+          "missile",
+          "drone",
           "strike",
-          "airstrike",
           "attack",
           "killed",
           "injured",
           "war"
         ],
-        "usable_source_count": 10,
+        "usable_source_count": 9,
         "confidence": "Medium-High"
       },
       "queries": [
-        "\"Shifa, Ha?afon, Israel\" \"Israel\" \"israel\" \"strike\"",
-        "\"Israel\" \"israel\" \"strike\"",
-        "\"Shifa, Ha?afon, Israel\" \"strike\"",
-        "\"israel\" \"strike\" 2026-12-06"
+        "\"Jazan, Jizan, Saudi Arabia\" \"Saudi Arabia\" \"houthi\" \"missile\"",
+        "\"Saudi Arabia\" \"houthi\" \"missile\"",
+        "\"Jazan, Jizan, Saudi Arabia\" \"missile\"",
+        "\"houthi\" \"missile\" 2026-12-11"
       ],
       "local_media_findings": [
         {
-          "query": "\"Shifa, Ha?afon, Israel\" \"Israel\" \"israel\" \"strike\"",
+          "query": "\"Jazan, Jizan, Saudi Arabia\" \"Saudi Arabia\" \"houthi\" \"missile\"",
           "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
           "articles": []
         },
         {
-          "query": "\"Israel\" \"israel\" \"strike\"",
+          "query": "\"Saudi Arabia\" \"houthi\" \"missile\"",
           "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
           "articles": []
         },
         {
-          "query": "\"Shifa, Ha?afon, Israel\" \"strike\"",
+          "query": "\"Jazan, Jizan, Saudi Arabia\" \"missile\"",
           "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
           "articles": []
         },
         {
-          "query": "\"israel\" \"strike\" 2026-12-06",
+          "query": "\"houthi\" \"missile\" 2026-12-11",
           "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
           "articles": []
         }
       ],
       "matched_articles": [],
-      "analytical_summary": "The original cluster contains 18 source URLs across 15 domains. 10 original source pages were readable enough to build a fingerprint. Fingerprint confidence: Medium-High. No strong supplementary article match was found. This cluster needs manual verification before it is treated as a confirmed single incident.",
+      "analytical_summary": "The original cluster contains 31 source URLs across 22 domains. 9 original source pages were readable enough to build a fingerprint. Fingerprint confidence: Medium-High. No strong supplementary article match was found. This cluster needs manual verification before it is treated as a confirmed single incident.",
       "method_note": "Source-first enrichment. The script first inspects the original source URLs, builds an event fingerprint from titles and metadata, then searches supplementary media using the fingerprint. Match scores are heuristic and require analyst review."
     },
     {
       "record_type": "event_cluster",
       "region": "Közel-Kelet",
       "rank": 3,
-      "score": 64,
-      "title": "Fegyveres összecsapás – Nablus, West Bank, West Bank",
-      "date": "2026-12-06",
+      "score": 61,
+      "title": "Rajtaütés / fegyveres támadás – Ramallah, West Bank, West Bank",
+      "date": "2026-12-11",
       "country": "West Bank",
-      "location": "Nablus, West Bank",
-      "event_type": "Fegyveres összecsapás",
+      "location": "Ramallah, West Bank",
+      "event_type": "Rajtaütés / fegyveres támadás",
       "event_nature": "Egyéb biztonsági esemény",
       "feature_count": 1,
-      "source_count": 20,
+      "source_count": 24,
       "source_domain_count": 17,
       "source_domains": [
-        "dailypioneer.com",
-        "dominicanrepublicpost.com",
-        "english.aawsat.com",
+        "aa.com.tr",
+        "aninews.in",
+        "countercurrents.org",
+        "english.pnn.ps",
         "english.wafa.ps",
-        "isp.netscape.com:443",
-        "krmg.com",
-        "wrp.org.uk",
-        "www.al-monitor.com",
-        "www.aljazeera.com",
-        "www.durangoherald.com",
-        "www.islamicinvitationturkey.com",
-        "www.jpost.com",
-        "www.middle-east-online.com",
+        "news.az",
+        "nuclear-news.net",
+        "sana.sy",
+        "www.bignewsnetwork.com",
+        "www.dailysabah.com",
+        "www.freemalaysiatoday.com",
+        "www.i24news.tv",
+        "www.israelnationalnews.com",
         "www.middleeasteye.net",
-        "www.naturalnews.com",
-        "www.presstv.co.uk",
-        "www.ynetnews.com"
+        "www.odnako.org",
+        "www.ynetnews.com",
+        "yalibnan.com"
       ],
       "original_sources": [
-        "https://english.wafa.ps/Pages/Details/177599",
-        "https://www.naturalnews.com/2026-12-03-israeli-settlers-attack-desecrate-west-bank-churches.html",
-        "https://wrp.org.uk/features/israels-bulldozers-in-syria-raze-olive-groves-and-protected-forests/",
-        "https://www.aljazeera.com/news/2026/12/1/palestine-weekly-israel-kills-gaza-officials-settlers-run-amok",
-        "https://www.ynetnews.com/article/hk00toqtymx",
-        "https://www.presstv.co.uk/Detail/2026/11/29/781863/israeli-settlers-shoot-3-palestinians-and-seize-homes-during-raids-across-west-bank",
-        "https://krmg.com/2026/11/29/israel-shoots-and-kills-palestinian-man-in-the-occupied-west-bank-and-other-mideast-news/",
-        "https://isp.netscape.com:443/news/world/story/0001/20261129/3c8ad3d80773d80de6ed5968ae912c75",
-        "https://dailypioneer.com/world/israel-palestinian-killed-west-bank-gaza-strike",
-        "https://www.durangoherald.com/articles/associated-press/israel-shoots-and-kills-palestinian-man-in-the-occupied-west-bank-and-other-mideast-news/",
-        "https://english.aawsat.com/arab-world/5346897-israeli-military-kills-palestinian-man-west-bank",
-        "https://dominicanrepublicpost.com/israeli-settlers-assault-spanish-journalist-as-troops-stand-by/",
-        "https://www.jpost.com/israel-news/crime-in-israel/article-916353",
-        "https://www.middleeasteye.net/news/israeli-army-figures-reveal-sharp-rise-jewish-terrorism-across-occupied-west-bank",
-        "https://www.jpost.com/israel-news/article-916394",
-        "https://www.middle-east-online.com/en/settlers-destroy-palestinian-homes-after-blocking-family%E2%80%99s-return",
-        "https://www.jpost.com/israel-news/defense-news/article-916230",
-        "https://www.al-monitor.com/originals/2026/11/settlers-smash-foundations-palestinian-familys-homes-west-bank",
-        "https://www.islamicinvitationturkey.com/zionist-forces-arrest-17-palestinians-across-west-bank-convert-qalqilya-office-into-interrogation-center/",
-        "https://www.jpost.com/middle-east/article-915855"
+        "https://countercurrents.org/2026/12/palestinian-youth-shot-dead-by-israeli-forces-shortly-after-celebrating-his-engagement-in-west-bank/",
+        "https://english.wafa.ps/Pages/Details/177661",
+        "https://news.az/news/israeli-forces-arrest-at-least-14-palestinians-in-renewed-west-bank-raids",
+        "https://www.odnako.org/middle-east-settlers-attack-three-christian-churches-in-the-west-bank/",
+        "https://nuclear-news.net/2026/12/06/3-b1-israel-intensifies-attacks-on-palestinian-christians-ahead-of-christmas/",
+        "https://aa.com.tr/en/world/king-charles-condemns-attacks-by-israeli-occupiers-on-west-bank-churches-texas-mosque-fires/4146025",
+        "https://english.wafa.ps/Pages/Details/177560",
+        "https://www.middleeasteye.net/live-blog/live-blog-update/inside-israeli-settler-siege-palestinian-family-umm-safa",
+        "https://yalibnan.com/2026/12/02/israeli-settlers-attack-churches-and-oldest-christian-monastery-in-west-bank-no-arrests-have-been-made/",
+        "https://english.wafa.ps/Pages/Details/177520",
+        "https://english.wafa.ps/Pages/Details/177522",
+        "https://sana.sy/en/international/2363663/",
+        "https://sana.sy/en/middle-east/2363628/",
+        "https://www.ynetnews.com/article/bjifqwtyqe",
+        "http://www.bignewsnetwork.com/news/279479199/church-leaders-condemn-terrorist-attacks-by-israeli-settlers",
+        "https://sana.sy/en/international/2363867/",
+        "https://www.i24news.tv/en/news/middle-east/palestinian-territories/artc-a-national-problem-idf-condemns-settlers-attempted-arson-at-west-bank-church-as-police-open-investigation",
+        "https://www.i24news.tv/en/news/international/artc-now-is-the-time-to-move-decisively-kushner-briefs-trump-on-gaza-demands-disarmament-live-blog",
+        "https://english.pnn.ps/news/48410",
+        "https://aninews.in/news/world/middle-east/8220deep-moral-stain8221-israeli-president-herzog-condemns-arson-attacks-on-churches-in-west-bank20261201142842/"
       ],
       "raw_titles": [
-        "fight – Nablus, West Bank (general), West Bank"
+        "assault – Ramallah, West Bank (general), West Bank"
       ],
       "inspected_sources": [
         {
-          "url": "https://english.wafa.ps/Pages/Details/177599",
+          "url": "https://countercurrents.org/2026/12/palestinian-youth-shot-dead-by-israeli-forces-shortly-after-celebrating-his-engagement-in-west-bank/",
+          "domain": "countercurrents.org",
+          "status": "ok",
+          "error": null,
+          "title": "Palestinian Youth Shot Dead by Israeli Forces Shortly After Celebrating His Engagement in West Bank | Countercurrents",
+          "description": "Occupied West Bank (QNN)- Israeli forces have shot and killed a 22-year-old Palestinian man in the occupied West Bank village of Shuqba…",
+          "published": "2026-12-11T16:03:22+00:00"
+        },
+        {
+          "url": "https://english.wafa.ps/Pages/Details/177661",
           "domain": "english.wafa.ps",
           "status": "ok",
           "error": null,
-          "title": "Members of Burqa village council suffer suffocation in pepper spray attack by colonists",
+          "title": "Occupation forces detain five citizens and assault them during a raid on the village of Al-Mughayyir",
           "description": "",
           "published": ""
         },
         {
-          "url": "https://www.naturalnews.com/2026-12-03-israeli-settlers-attack-desecrate-west-bank-churches.html",
-          "domain": "www.naturalnews.com",
-          "status": "ok",
-          "error": null,
-          "title": "Israeli Settlers Attack, Desecrate West Bank Churches; Christians Told to Leave – NaturalNews.com",
-          "description": "Israeli settlers attacked two churches and a monastery in the occupied West Bank early Tuesday, setting fires, desecrating religious items and spray-painting graffiti that read Christians, get out of our land, according to local residents and church authorities [1]. The attacks targeted the Christian villages of Taybeh and Aboud near Ramallah, as well as the [ ]",
-          "published": "12/03/2026 14:01:08"
-        },
-        {
-          "url": "https://wrp.org.uk/features/israels-bulldozers-in-syria-raze-olive-groves-and-protected-forests/",
-          "domain": "wrp.org.uk",
-          "status": "ok",
-          "error": null,
-          "title": "Israel’s bulldozers in Syria raze olive groves and protected forests - Workers Revolutionary Party",
-          "description": "ISRAELI bulldozers tore up olive groves in Syria’s Quneitra province in October, at the height of the harvest, to clear the route of Sufa 53, a fortified military road Israel is building inside Syrian territory. The road, about eight metres wide, runs along the ceasefire line between the Israeli-occupied Golan Heights and the rest of [ ]",
-          "published": "2026-12-04T00:00:00+00:00"
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/1/palestine-weekly-israel-kills-gaza-officials-settlers-run-amok",
-          "domain": "www.aljazeera.com",
-          "status": "ok",
-          "error": null,
-          "title": "Palestine weekly: Israel kills Gaza officials; settlers run amok | Israel-Palestine conflict News | Al Jazeera",
-          "description": "Israeli attacks kill senior Gaza officials while settler violence increasingly exposes fissures within Israeli military.",
-          "published": ""
-        },
-        {
-          "url": "https://www.ynetnews.com/article/hk00toqtymx",
-          "domain": "www.ynetnews.com",
-          "status": "ok",
-          "error": null,
-          "title": "From West Bank raids to a possible return to Lebanon: IDF’s Nahal Brigade prepares fo",
-          "description": "After hundreds of counterterrorism operations in the West Bank, Nahal Brigade commanders are preparing for a possible return to Lebanon, confronting Hezbollah’s explosive drones, gaps in readiness and the challenge of maintaining ethical discipline",
-          "published": "2026-11-29T05:23:11.752357Z"
-        },
-        {
-          "url": "https://www.presstv.co.uk/Detail/2026/11/29/781863/israeli-settlers-shoot-3-palestinians-and-seize-homes-during-raids-across-west-bank",
-          "domain": "www.presstv.co.uk",
-          "status": "ok",
-          "error": null,
-          "title": "Israeli forces kill elderly Palestinian, seize homes during raids across West Bank",
+          "url": "https://news.az/news/israeli-forces-arrest-at-least-14-palestinians-in-renewed-west-bank-raids",
+          "domain": "news.az",
+          "status": "error",
+          "error": "HTTP Error 403: Forbidden",
+          "title": "",
           "description": "",
           "published": ""
         },
         {
-          "url": "https://krmg.com/2026/11/29/israel-shoots-and-kills-palestinian-man-in-the-occupied-west-bank-and-other-mideast-news/",
-          "domain": "krmg.com",
+          "url": "https://www.odnako.org/middle-east-settlers-attack-three-christian-churches-in-the-west-bank/",
+          "domain": "www.odnako.org",
           "status": "ok",
           "error": null,
-          "title": "Iran s currency hits another record low, and other Mideast news - 96.5 KRMG",
-          "description": "Iran’s currency has hit a new low as the country continues to feel the economic pain of war and related sanctions. Israeli Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot met Sunday after Netanyahu offered a power-sharing deal. No progress was announced. The Iran-backed Houthi rebels in Yemen accused Saudi Arabia of an airstrike on a key Red Sea port. The Revolutionary Guard in Iran reported two oil tankers hit mines in the Strait of Hormuz. Palestinian health officials said that Israeli strikes in Gaza have killed one Palestinian.",
-          "published": "2026-11-29T08:52:18+00:00"
+          "title": "Middle East, settlers attack three Christian churches in the West Bank",
+          "description": "Choose us on: Google Discover Preferred Sources Israeli settlers attacked three churches in the West Bank overnight: two Catholic and one Orthodox. The Times of ... Read more",
+          "published": "2026-12-07T15:08:55+00:00"
         },
         {
-          "url": "https://isp.netscape.com:443/news/world/story/0001/20261129/3c8ad3d80773d80de6ed5968ae912c75",
-          "domain": "isp.netscape.com:443",
+          "url": "https://nuclear-news.net/2026/12/06/3-b1-israel-intensifies-attacks-on-palestinian-christians-ahead-of-christmas/",
+          "domain": "nuclear-news.net",
           "status": "ok",
           "error": null,
-          "title": "Iran's currency hits another record low, and other Mideast news - Netscape News",
+          "title": "Israel intensifies attacks on Palestinian Christians ahead of Christmas nuclear-news",
+          "description": "Palestinian pastor Munther Isaac argued that the assaults do not merely amount to “settler terrorism,” but rather constitute “state terrorism.” Aseel Saleh, December 2 2026, https://breakthroughnews.org/2026/12/02/israel-intensifies-attacks-on-palestinian-christians-ahead-of-christmas/ Illegal Israeli settlers launched arson attacks on two churches in the central West Bank governorate of Ramallah and Al-Bireh in the early hours of Tuesday, December 1, as Palestinians",
+          "published": "2026-12-06T05:16:00+00:00"
+        },
+        {
+          "url": "https://aa.com.tr/en/world/king-charles-condemns-attacks-by-israeli-occupiers-on-west-bank-churches-texas-mosque-fires/4146025",
+          "domain": "aa.com.tr",
+          "status": "ok",
+          "error": null,
+          "title": "King Charles condemns attacks by Israeli occupiers on West Bank churches, Texas mosque fires",
+          "description": "British monarch calls for protection of religious communities following incidents targeting religious sites | Anadolu",
+          "published": "2026-12-03T01:27:57.64"
+        },
+        {
+          "url": "https://english.wafa.ps/Pages/Details/177560",
+          "domain": "english.wafa.ps",
+          "status": "ok",
+          "error": null,
+          "title": "Aboud lights Christmas tree despite settlers attempt to burn Latin Church",
           "description": "",
           "published": ""
         },
         {
-          "url": "https://dailypioneer.com/world/israel-palestinian-killed-west-bank-gaza-strike",
-          "domain": "dailypioneer.com",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/inside-israeli-settler-siege-palestinian-family-umm-safa",
+          "domain": "www.middleeasteye.net",
           "status": "ok",
           "error": null,
-          "title": "Israeli Forces Kill Palestinian in West Bank, Gaza Strike Claims Another Life",
-          "description": "Israeli forces killed a Palestinian man in the West Bank during a clash, while an airstrike in Gaza claimed another life, marking continued tensions in the region",
-          "published": "2026-11-29T10:01:11.053Z"
+          "title": "Inside the Israeli settler siege of a Palestinian family in Umm Safa | Middle East Eye",
+          "description": "",
+          "published": ""
         },
         {
-          "url": "https://www.durangoherald.com/articles/associated-press/israel-shoots-and-kills-palestinian-man-in-the-occupied-west-bank-and-other-mideast-news/",
-          "domain": "www.durangoherald.com",
+          "url": "https://yalibnan.com/2026/12/02/israeli-settlers-attack-churches-and-oldest-christian-monastery-in-west-bank-no-arrests-have-been-made/",
+          "domain": "yalibnan.com",
           "status": "ok",
           "error": null,
-          "title": "Iran’s currency hits another record low, and other Mideast news",
-          "description": "Iran s currency has hit a new low as the country continues to feel the economic pain of war and related sanctions.",
-          "published": "2026-11-29T09:28:23-07:00"
+          "title": "Israeli settlers attack churches and oldest Christian monastery in West Bank. No arrests have been made Ya Libnan",
+          "description": "",
+          "published": "2026-12-02T02:42:55+02:00"
+        },
+        {
+          "url": "https://english.wafa.ps/Pages/Details/177520",
+          "domain": "english.wafa.ps",
+          "status": "ok",
+          "error": null,
+          "title": "UN Chief denounces Israeli colonist attacks on two churches near Ramallah",
+          "description": "",
+          "published": ""
         }
       ],
       "event_fingerprint": {
-        "representative_title": "Members of Burqa village council suffer suffocation in pepper spray attack by colonists",
+        "representative_title": "Palestinian Youth Shot Dead by Israeli Forces Shortly After Celebrating His Engagement in West Bank | Countercurrents",
         "top_keywords": [
           "west",
           "bank",
-          "gaza",
+          "churches",
           "palestinian",
-          "currency",
-          "another",
-          "low",
           "settlers",
-          "officials",
-          "kill"
+          "attacks",
+          "forces",
+          "two",
+          "ramallah",
+          "shot"
         ],
         "actor_hints": [
           "israel",
-          "israeli",
-          "idf",
-          "iran",
-          "hezbollah",
-          "houthi",
-          "military",
-          "netanyahu"
+          "israeli"
         ],
         "conflict_hints": [
-          "drone",
-          "strike",
-          "airstrike",
           "attack",
-          "clash",
+          "assault",
           "raid",
           "killed",
-          "fire"
+          "fire",
+          "terror"
         ],
-        "usable_source_count": 10,
+        "usable_source_count": 9,
         "confidence": "Medium-High"
       },
       "queries": [
-        "\"Nablus, West Bank\" \"West Bank\" \"israel\" \"drone\"",
-        "\"West Bank\" \"israel\" \"drone\"",
-        "\"Nablus, West Bank\" \"drone\"",
-        "\"israel\" \"drone\" 2026-12-06"
+        "\"Ramallah, West Bank\" \"West Bank\" \"israel\" \"attack\"",
+        "\"West Bank\" \"israel\" \"attack\"",
+        "\"Ramallah, West Bank\" \"attack\"",
+        "\"israel\" \"attack\" 2026-12-11"
       ],
       "local_media_findings": [
         {
-          "query": "\"Nablus, West Bank\" \"West Bank\" \"israel\" \"drone\"",
-          "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
+          "query": "\"Ramallah, West Bank\" \"West Bank\" \"israel\" \"attack\"",
+          "error": "HTTP Error 429: Too Many Requests",
           "articles": []
         },
         {
-          "query": "\"West Bank\" \"israel\" \"drone\"",
-          "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
+          "query": "\"West Bank\" \"israel\" \"attack\"",
+          "error": null,
+          "articles": [
+            {
+              "title": "美国放话 ： 以色列必须全面调查",
+              "url": "https://news.ifeng.com/c/8xJwUFb2KDb",
+              "domain": "news.ifeng.com",
+              "source_country": "China",
+              "language": "Chinese",
+              "seendate": "20261018T044500Z"
+            },
+            {
+              "title": "以色列警方逮捕多名涉嫌袭击欧美人员的犹太定居者",
+              "url": "https://world.qianlong.com/2026/1019/8740346.shtml",
+              "domain": "world.qianlong.com",
+              "source_country": "China",
+              "language": "Chinese",
+              "seendate": "20261019T151500Z"
+            },
+            {
+              "title": "Governo de Israel ordena bloqueio total à Cisjordânia após ataque",
+              "url": "https://sapo.pt/artigo/governo-de-israel-ordena-bloqueio-total-a-cisjordania-apos-ataque-6adb1f48e6b9fd91ec21f665",
+              "domain": "sapo.pt",
+              "source_country": "Portugal",
+              "language": "Portuguese",
+              "seendate": "20261023T093000Z"
+            },
+            {
+              "title": "Israelul pregătește închiderea Cisiordaniei după un atac armat soldat cu cinci răniți , cu patru zile înaintea alegerilor",
+              "url": "https://adevarul.ro/stiri-externe/in-lume/israelul-pregateste-inchiderea-cisiordaniei-dupa-2566110.html",
+              "domain": "adevarul.ro",
+              "source_country": "Romania",
+              "language": "Romanian",
+              "seendate": "20261024T003000Z"
+            },
+            {
+              "title": "Palestinier dödad i bosättarattack på Västbanken",
+              "url": "https://nyheter24.se/nyheter/utrikes/1518144-palestinier-dodad-i-bosattarattack-pa-vastbanken",
+              "domain": "nyheter24.se",
+              "source_country": "Sweden",
+              "language": "Swedish",
+              "seendate": "20261001T161500Z"
+            },
+            {
+              "title": "Israel orders army to fully close West Bank following attempted terror attack",
+              "url": "https://www.lbc.co.uk/article/israel-orders-army-to-fully-close-west-bank-following-attempted-terror-attack-5HjdkM4_2/",
+              "domain": "lbc.co.uk",
+              "source_country": "United Kingdom",
+              "language": "English",
+              "seendate": "20261023T093000Z"
+            }
+          ]
+        },
+        {
+          "query": "\"Ramallah, West Bank\" \"attack\"",
+          "error": "HTTP Error 429: Too Many Requests",
           "articles": []
         },
         {
-          "query": "\"Nablus, West Bank\" \"drone\"",
-          "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
-          "articles": []
-        },
-        {
-          "query": "\"israel\" \"drone\" 2026-12-06",
-          "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
+          "query": "\"israel\" \"attack\" 2026-12-11",
+          "error": "Expecting value: line 1 column 1 (char 0)",
           "articles": []
         }
       ],
-      "matched_articles": [],
-      "analytical_summary": "The original cluster contains 20 source URLs across 17 domains. 10 original source pages were readable enough to build a fingerprint. Fingerprint confidence: Medium-High. No strong supplementary article match was found. This cluster needs manual verification before it is treated as a confirmed single incident.",
+      "matched_articles": [
+        {
+          "title": "Israel orders army to fully close West Bank following attempted terror attack",
+          "url": "https://www.lbc.co.uk/article/israel-orders-army-to-fully-close-west-bank-following-attempted-terror-attack-5HjdkM4_2/",
+          "domain": "lbc.co.uk",
+          "source_country": "United Kingdom",
+          "language": "English",
+          "seendate": "20261023T093000Z",
+          "match_score": 75
+        },
+        {
+          "title": "Palestinier dödad i bosättarattack på Västbanken",
+          "url": "https://nyheter24.se/nyheter/utrikes/1518144-palestinier-dodad-i-bosattarattack-pa-vastbanken",
+          "domain": "nyheter24.se",
+          "source_country": "Sweden",
+          "language": "Swedish",
+          "seendate": "20261001T161500Z",
+          "match_score": 15
+        },
+        {
+          "title": "Governo de Israel ordena bloqueio total à Cisjordânia após ataque",
+          "url": "https://sapo.pt/artigo/governo-de-israel-ordena-bloqueio-total-a-cisjordania-apos-ataque-6adb1f48e6b9fd91ec21f665",
+          "domain": "sapo.pt",
+          "source_country": "Portugal",
+          "language": "Portuguese",
+          "seendate": "20261023T093000Z",
+          "match_score": 10
+        },
+        {
+          "title": "Israelul pregătește închiderea Cisiordaniei după un atac armat soldat cu cinci răniți , cu patru zile înaintea alegerilor",
+          "url": "https://adevarul.ro/stiri-externe/in-lume/israelul-pregateste-inchiderea-cisiordaniei-dupa-2566110.html",
+          "domain": "adevarul.ro",
+          "source_country": "Romania",
+          "language": "Romanian",
+          "seendate": "20261024T003000Z",
+          "match_score": 10
+        }
+      ],
+      "analytical_summary": "The original cluster contains 24 source URLs across 17 domains. 9 original source pages were readable enough to build a fingerprint. Fingerprint confidence: Medium-High. The supplementary search found 4 articles with non-zero match score. These matches help identify the cluster, but actor and motive still require source-level verification.",
       "method_note": "Source-first enrichment. The script first inspects the original source URLs, builds an event fingerprint from titles and metadata, then searches supplementary media using the fingerprint. Match scores are heuristic and require analyst review."
     },
     {
       "record_type": "event_cluster",
       "region": "Közel-Kelet",
       "rank": 4,
-      "score": 62,
+      "score": 60,
       "title": "Fegyveres összecsapás – Farasan, Jizan, Saudi Arabia",
-      "date": "2026-12-06",
+      "date": "2026-12-12",
       "country": "Saudi Arabia",
       "location": "Farasan, Jizan, Saudi Arabia",
       "event_type": "Fegyveres összecsapás",
       "event_nature": "Egyéb biztonsági esemény",
       "feature_count": 1,
-      "source_count": 14,
-      "source_domain_count": 12,
+      "source_count": 28,
+      "source_domain_count": 26,
       "source_domains": [
         "aa.com.tr",
+        "cairoscene.com",
+        "dunyanews.tv",
+        "english.globalarabnetwork.com",
         "english.news.cn",
+        "organiser.org",
+        "sana.sy",
         "theshillongtimes.com",
+        "tribune.com.pk",
         "www.abc.net.au",
+        "www.albawaba.net",
+        "www.arabnews.com",
         "www.clickorlando.com",
         "www.dailyadvance.com",
         "www.geo.tv",
@@ -903,67 +768,297 @@
         "www.israelnationalnews.com",
         "www.jpost.com",
         "www.juneesoutherncross.com.au",
-        "www.winnipegfreepress.com"
+        "www.latintimes.com"
       ],
       "original_sources": [
+        "https://www.presstv.co.uk/Detail/2026/12/12/782934/dozens-killed-wounded-across-yemen-in-latest-round-of-saudi-airstrikes",
+        "https://www.latintimes.com/houthis-claim-128-saudi-strikes-yemen-602422",
+        "https://cairoscene.com/News/At-Least-13-Injured-in-Houthi-Attack-on-Riyadh-s-Kingdom-Tower",
+        "https://dunyanews.tv/en/World/987075-nine-killed-in-coalition-strikes-after-houthis-hit-riyadh-skyscraper",
+        "https://www.thenationalnews.com/news/2026/12/07/greece-and-bahrain-join-forces-at-un-to-defend-strait-of-hormuz-and-red-sea/",
+        "https://www.siasat.com/houthi-drone-attack-injures-4-at-petrol-pump-in-saudi-arabia-3596453/",
+        "https://www.prokerala.com/news/articles/a1846320.html",
+        "https://english.globalarabnetwork.com/2026/12/08/houthi-forces-target-power-station-in-saudi-arabias-farasan-island/",
+        "https://www.albawaba.net/news/saudi-defenses-intercept-houthi-missile-1642951",
+        "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-gain-on-fresh-reports-of-attacks-on-vessels/article71785727.ece",
+        "https://www.arabnews.com/energy/oil-rises-over-1-a-barrel-on-supply-concerns-tanker-attacks-3015509",
+        "https://organiser.org/2026/12/07/431137/international/houthis-strike-al-faisaliah-tower-in-riyadh-targets-energy-economic-lifeline-of-saudi-arabia/",
+        "https://tribune.com.pk/story/2644333/roadblocks-clashes-mark-sixth-day-of-pro-hezbollah-protests-in-lebanon",
+        "https://sana.sy/en/middle-east/2365697/",
         "https://www.juneesoutherncross.com.au/story/9403826/saudis-launch-response-as-houthis-threaten-riyadh-sites/",
         "https://www.illawarramercury.com.au/story/9403826/saudis-launch-response-as-houthis-threaten-riyadh-sites/",
         "https://www.geo.tv/latest/694020-saudi-arabia-steps-up-response-as-houthis-threaten-capital-and-energy-facilities",
         "https://theshillongtimes.com/2026/12/06/us-jet-crashes-near-hormuz-in-possible-iranian-shoot-down/",
         "https://www.israelnationalnews.com/news/437989",
-        "https://aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepted-houthi-drone-targeting-riyadh-region/4149837",
-        "http://www.dailyadvance.com/news/national/saudi-arabia-accuses-houthis-of-port-attack-and-other-mideast-news/article_eed4bfab-9924-557f-90d3-6ad20ed4cd77.html",
-        "https://www.winnipegfreepress.com/world/2026/12/05/saudi-arabia-accuses-houthis-of-port-attack-and-other-mideast-news",
-        "https://aa.com.tr/en/world/saudi-led-coalition-reports-houthi-missile-drone-attacks-in-farasan-southern-region/4148723",
-        "https://english.news.cn/20261205/fab2cc4902ee49f29ac6574c12108347/c.html",
-        "http://www.jpost.com/middle-east/article-917186",
-        "https://www.clickorlando.com/news/world/2026/12/05/saudi-arabia-accuses-houthis-of-port-attack-and-other-mideast-news/",
-        "https://www.abc.net.au/news/2026-12-06/iran-says-friendly-fire-responsible-for-us-jet-downed/107466188",
-        "https://aa.com.tr/en/world/saudi-led-coalition-says-it-thwarted-houthi-attack-on-farasan-power-station-after-strike-on-port-pier/4148723"
+        "https://aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepted-houthi-drone-targeting-riyadh-region/4149837"
       ],
       "raw_titles": [
         "fight – Farasan, Jizan, Saudi Arabia"
       ],
       "inspected_sources": [
         {
-          "url": "https://www.juneesoutherncross.com.au/story/9403826/saudis-launch-response-as-houthis-threaten-riyadh-sites/",
-          "domain": "www.juneesoutherncross.com.au",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/12/782934/dozens-killed-wounded-across-yemen-in-latest-round-of-saudi-airstrikes",
+          "domain": "www.presstv.co.uk",
           "status": "ok",
           "error": null,
-          "title": "Saudis launch response as Houthis threaten Riyadh sites | Southern Cross | Junee, NSW",
-          "description": "As Yemen s Houthis threaten sites in Riyadh, the Saudi-led military coalition says it has launched a military response ...",
-          "published": "2026-12-05T23:06:23+00:00"
-        },
-        {
-          "url": "https://www.illawarramercury.com.au/story/9403826/saudis-launch-response-as-houthis-threaten-riyadh-sites/",
-          "domain": "www.illawarramercury.com.au",
-          "status": "ok",
-          "error": null,
-          "title": "Saudis launch response as Houthis threaten Riyadh sites | Illawarra Mercury | Wollongong, NSW",
-          "description": "As Yemen s Houthis threaten sites in Riyadh, the Saudi-led military coalition says it has launched a military response ...",
-          "published": "2026-12-05T23:06:23+00:00"
-        },
-        {
-          "url": "https://www.geo.tv/latest/694020-saudi-arabia-steps-up-response-as-houthis-threaten-capital-and-energy-facilities",
-          "domain": "www.geo.tv",
-          "status": "ok",
-          "error": null,
-          "title": "Saudi Arabia steps up response as Houthis threaten capital and energy facilities",
-          "description": "Latest interception follows Saturday",
-          "published": "2026-12-06T03:13:44+05:00"
-        },
-        {
-          "url": "https://theshillongtimes.com/2026/12/06/us-jet-crashes-near-hormuz-in-possible-iranian-shoot-down/",
-          "domain": "theshillongtimes.com",
-          "status": "ok",
-          "error": null,
-          "title": "US jet crashes near Hormuz in possible Iranian shoot-down | The Shillong Times",
+          "title": "Dozens killed, wounded across Yemen in latest round of Saudi air raids",
           "description": "",
-          "published": "2026-12-06T07:33:08+05:30"
+          "published": ""
         },
         {
-          "url": "https://www.israelnationalnews.com/news/437989",
-          "domain": "www.israelnationalnews.com",
+          "url": "https://www.latintimes.com/houthis-claim-128-saudi-strikes-yemen-602422",
+          "domain": "www.latintimes.com",
+          "status": "ok",
+          "error": null,
+          "title": "Yemen, Saudi Arabia Trade Heavy Strikes as Houthis Claim 128 Raids in 24 Hours; Ceasefire Collapse Deepens",
+          "description": "Houthi authorities claim Saudi forces carried out 128 strikes across Yemen in one day, while reports of civilian deaths and attacks in Saudi Arabia remain independently unverified.",
+          "published": "2026-12-08T19:41:52-05:00"
+        },
+        {
+          "url": "https://cairoscene.com/News/At-Least-13-Injured-in-Houthi-Attack-on-Riyadh-s-Kingdom-Tower",
+          "domain": "cairoscene.com",
+          "status": "error",
+          "error": "<urlopen error timed out>",
+          "title": "",
+          "description": "",
+          "published": ""
+        },
+        {
+          "url": "https://dunyanews.tv/en/World/987075-nine-killed-in-coalition-strikes-after-houthis-hit-riyadh-skyscraper",
+          "domain": "dunyanews.tv",
+          "status": "ok",
+          "error": null,
+          "title": "Nine killed in coalition strikes after Houthis hit Riyadh skyscraper | Dunya News",
+          "description": "A dawn raid on a market in Yemen’s capital Sanaa killed two restaurant workers, while attacks in Taiz, Dhaleh and Ibb provinces left another seven people dead",
+          "published": "2026-12-08"
+        },
+        {
+          "url": "https://www.thenationalnews.com/news/2026/12/07/greece-and-bahrain-join-forces-at-un-to-defend-strait-of-hormuz-and-red-sea/",
+          "domain": "www.thenationalnews.com",
+          "status": "ok",
+          "error": null,
+          "title": "Greece and Bahrain join forces at UN to defend Strait of Hormuz and Red Sea | The National",
+          "description": "UAE among founding members of the Group of Friends for the Freedom of Navigation",
+          "published": ""
+        },
+        {
+          "url": "https://www.siasat.com/houthi-drone-attack-injures-4-at-petrol-pump-in-saudi-arabia-3596453/",
+          "domain": "www.siasat.com",
+          "status": "ok",
+          "error": null,
+          "title": "Houthi drone attack injures 4 at petrol pump in Saudi Arabia",
+          "description": "Houthi drone attack injured four at a petrol pump in Saudi Arabia s Khamis Mushait, according to a spokesperson of the Saudi-led coalition.",
+          "published": "2026-12-08T13:06:35+00:00"
+        },
+        {
+          "url": "https://www.prokerala.com/news/articles/a1846320.html",
+          "domain": "www.prokerala.com",
+          "status": "ok",
+          "error": null,
+          "title": "Yemen's Houthis report one killed, 10 wounded as Saudi airstrikes intensify",
+          "description": "Yemen s Houthi group said Tuesday that one person was killed and 10 others were wounded in a fresh wave of Saudi airstrikes targeting commercial, industrial and telecommunications facilities across several parts of the country.The casualties ...",
+          "published": ""
+        },
+        {
+          "url": "https://english.globalarabnetwork.com/2026/12/08/houthi-forces-target-power-station-in-saudi-arabias-farasan-island/",
+          "domain": "english.globalarabnetwork.com",
+          "status": "ok",
+          "error": null,
+          "title": "Houthi Forces Target Power Station in Saudi Arabia’s Farasan Island",
+          "description": "Saudi Arabia’s Ministry of Defense confirmed that Houthi militants targeted a power station on Farasan Island in the Red Sea, resulting in no casualties.",
+          "published": "2026-12-08T11:44:12+00:00"
+        },
+        {
+          "url": "https://www.albawaba.net/news/saudi-defenses-intercept-houthi-missile-1642951",
+          "domain": "www.albawaba.net",
+          "status": "ok",
+          "error": null,
+          "title": "Saudi defenses intercept Houthi missile and drone strikes on Riyadh and Western region | Al Bawaba",
+          "description": "ALBAWABA- Saudi Arabia said its air defenses intercepted and destroyed a ballistic missile launched by Yemen’s Houthi movement toward the Riyadh region",
+          "published": ""
+        },
+        {
+          "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-gain-on-fresh-reports-of-attacks-on-vessels/article71785727.ece",
+          "domain": "www.thehindubusinessline.com",
+          "status": "ok",
+          "error": null,
+          "title": "Crude oil price today: Brent futures gain on fresh reports of attacks on vessels - The HinduBusinessLine",
+          "description": "Crude oil prices rise as vessel attacks in West Asia fuel fears, with Brent above $93 and WTI around $84.35.",
+          "published": "2026-12-07T09:50:05+05:30"
+        }
+      ],
+      "event_fingerprint": {
+        "representative_title": "Dozens killed, wounded across Yemen in latest round of Saudi air raids",
+        "top_keywords": [
+          "saudi",
+          "arabia",
+          "yemen",
+          "strikes",
+          "attacks",
+          "across",
+          "houthis",
+          "forces",
+          "one",
+          "riyadh"
+        ],
+        "actor_hints": [
+          "houthi"
+        ],
+        "conflict_hints": [
+          "missile",
+          "drone",
+          "strike",
+          "airstrike",
+          "attack",
+          "raid",
+          "intercept",
+          "killed"
+        ],
+        "usable_source_count": 9,
+        "confidence": "Medium"
+      },
+      "queries": [
+        "\"Farasan, Jizan, Saudi Arabia\" \"Saudi Arabia\" \"houthi\" \"missile\"",
+        "\"Saudi Arabia\" \"houthi\" \"missile\"",
+        "\"Farasan, Jizan, Saudi Arabia\" \"missile\"",
+        "\"houthi\" \"missile\" 2026-12-12"
+      ],
+      "local_media_findings": [
+        {
+          "query": "\"Farasan, Jizan, Saudi Arabia\" \"Saudi Arabia\" \"houthi\" \"missile\"",
+          "error": "HTTP Error 429: Too Many Requests",
+          "articles": []
+        },
+        {
+          "query": "\"Saudi Arabia\" \"houthi\" \"missile\"",
+          "error": "HTTP Error 429: Too Many Requests",
+          "articles": []
+        },
+        {
+          "query": "\"Farasan, Jizan, Saudi Arabia\" \"missile\"",
+          "error": null,
+          "articles": []
+        },
+        {
+          "query": "\"houthi\" \"missile\" 2026-12-12",
+          "error": "HTTP Error 429: Too Many Requests",
+          "articles": []
+        }
+      ],
+      "matched_articles": [],
+      "analytical_summary": "The original cluster contains 28 source URLs across 26 domains. 9 original source pages were readable enough to build a fingerprint. Fingerprint confidence: Medium. No strong supplementary article match was found. This cluster needs manual verification before it is treated as a confirmed single incident.",
+      "method_note": "Source-first enrichment. The script first inspects the original source URLs, builds an event fingerprint from titles and metadata, then searches supplementary media using the fingerprint. Match scores are heuristic and require analyst review."
+    },
+    {
+      "record_type": "event_cluster",
+      "region": "Közel-Kelet",
+      "rank": 5,
+      "score": 58,
+      "title": "Fegyveres összecsapás – Jeddah, Makkah, Saudi Arabia",
+      "date": "2026-12-13",
+      "country": "Saudi Arabia",
+      "location": "Jeddah, Makkah, Saudi Arabia",
+      "event_type": "Fegyveres összecsapás",
+      "event_nature": "Egyéb biztonsági esemény",
+      "feature_count": 1,
+      "source_count": 25,
+      "source_domain_count": 22,
+      "source_domains": [
+        "aa.com.tr",
+        "gulfnews.com",
+        "organiser.org",
+        "slguardian.org",
+        "thearabianpost.com",
+        "tradearabia.com:443",
+        "tribune.com.pk",
+        "www.abc.net.au",
+        "www.arkansasonline.com",
+        "www.asiaone.com:443",
+        "www.dailyexcelsior.com",
+        "www.dawn.com",
+        "www.fox5atlanta.com",
+        "www.gdnonline.com:443",
+        "www.inquisitr.com",
+        "www.islamicinvitationturkey.com",
+        "www.israelnationalnews.com",
+        "www.moneycontrol.com",
+        "www.nvdaily.com",
+        "www.the-star.co.ke"
+      ],
+      "original_sources": [
+        "https://www.dawn.com/news/2050887/dozens-die-as-saudi-led-air-strikes-escalate-across-yemen",
+        "https://www.islamicinvitationturkey.com/saudi-strikes-on-yemen-kill-more-than-680-people-in-past-six-months/",
+        "https://gulfnews.com/world/mena/middle-east-conflict-key-updates-for-uae-residents-this-evening-december-13-1.500782339",
+        "https://thearabianpost.com/houthis-threaten-riyadh-financial-district-as-taiz-battles-rage/",
+        "https://www.moneycontrol.com/world/yemen-violence-escalates-41-killed-dozens-injured-in-yemen-prison-strike-as-houthis-threaten-jeddah-riyadh-article-14102427.html",
+        "https://www.inquisitr.com/yemen-prison-airstrike-houthis-saudi-arabia/",
+        "https://www.israelnationalnews.com/news/438460",
+        "https://www.wokv.com/news/world/saudi-crown-prince/NDYSG5AS3Q6Z3O4MN47J242JQM/",
+        "https://tribune.com.pk/story/2645146/over-100-killed-as-yemen-fighting-intensifies",
+        "https://www.arkansasonline.com/news/2026/dec/10/houthis-strike-saudi-skyscraper/",
+        "https://www.the-star.co.ke/news/2026-12-10-kenya-navy-receives-two-danish-donated-riverine-boats",
+        "https://www.nvdaily.com/associated_press_national/yemens-iran-backed-houthi-rebels-strike-a-second-skyscraper-in-the-saudi-capital/article_b8de2dbb-1685-5761-9145-26a13890ba3b.html",
+        "https://aa.com.tr/en/middle-east/houthis-claim-5-attacks-in-saudi-arabia-targeting-riyadh-s-kingdom-tower-jeddah-port/4153366",
+        "https://www.zerohedge.com/geopolitical/leave-saudi-arabia-immediately-houthis-name-aramco-hq-next-target-after-claiming",
+        "http://www.zerohedge.com/geopolitical/leave-saudi-arabia-immediately-houthis-name-aramco-hq-next-target-after-claiming",
+        "https://www.gdnonline.com:443/Details/1414649",
+        "https://organiser.org/2026/12/04/430643/international/houthis-strike-saudi-naval-base-kills-syrian-navy-chief-oil-pipeline-targeted-amid-soaring-energy-crisis/",
+        "https://slguardian.org/yemens-battle-for-aden-could-redraw-the-security-map-of-the-middle-east/",
+        "https://tradearabia.com:443/News/490760/IHG-signs-236-room-voco-hotel-in-Madinah/TTN",
+        "https://www.dailyexcelsior.com/pakistan-deploys-unknown-number-of-military-personnel-to-saudi-arabia-amid-increasing-houthi-attacks/"
+      ],
+      "raw_titles": [
+        "fight – Jeddah, Makkah, Saudi Arabia"
+      ],
+      "inspected_sources": [
+        {
+          "url": "https://www.dawn.com/news/2050887/dozens-die-as-saudi-led-air-strikes-escalate-across-yemen",
+          "domain": "www.dawn.com",
+          "status": "ok",
+          "error": null,
+          "title": "Dozens die as ‘Saudi-led air strikes’ escalate across Yemen - World - DAWN.COM",
+          "description": "Rebels claim five children among 72 killed in coalition strikes in 24 hours; drone attack on coast guard leaves 4 dead.",
+          "published": "2026-12-13T04:40:24+05:00"
+        },
+        {
+          "url": "https://www.islamicinvitationturkey.com/saudi-strikes-on-yemen-kill-more-than-680-people-in-past-six-months/",
+          "domain": "www.islamicinvitationturkey.com",
+          "status": "ok",
+          "error": null,
+          "title": "Saudi Strikes on Yemen Kill More Than 680 People in Past Six Months - Islamic Invitation Turkey",
+          "description": "Earlier Sunday, Yemen’s Armed Forces conducted five military operations targeting Saudi facilities and positions in response to attacks on civilian areas.",
+          "published": "2026-12-13T15:29:31+03:00"
+        },
+        {
+          "url": "https://gulfnews.com/world/mena/middle-east-conflict-key-updates-for-uae-residents-this-evening-december-13-1.500782339",
+          "domain": "gulfnews.com",
+          "status": "ok",
+          "error": null,
+          "title": "Middle East Conflict: Key Updates for UAE Residents on December 13",
+          "description": "Iran issues a Hormuz warning as fresh attacks are reported in Saudi Arabia and Yemen",
+          "published": "December 13, 2026 | 19:34"
+        },
+        {
+          "url": "https://thearabianpost.com/houthis-threaten-riyadh-financial-district-as-taiz-battles-rage/",
+          "domain": "thearabianpost.com",
+          "status": "ok",
+          "error": null,
+          "title": "Houthis threaten Riyadh financial district as Taiz battles rage Arabian Post",
+          "description": "Arabian Post Staff -Dubai Yemen s Houthis ordered people to leave towers in Riyadh s financial district on Friday as fierce fighting cut off the Yemeni",
+          "published": "2026-12-12T10:04:34+00:00"
+        },
+        {
+          "url": "https://www.moneycontrol.com/world/yemen-violence-escalates-41-killed-dozens-injured-in-yemen-prison-strike-as-houthis-threaten-jeddah-riyadh-article-14102427.html",
+          "domain": "www.moneycontrol.com",
+          "status": "ok",
+          "error": null,
+          "title": "Yemen violence escalates: 41 killed, dozens injured in Yemen prison strike as Houthis threaten Jeddah, Riyadh",
+          "description": "An airstrike on a prison run by Yemen",
+          "published": ""
+        },
+        {
+          "url": "https://www.inquisitr.com/yemen-prison-airstrike-houthis-saudi-arabia/",
+          "domain": "www.inquisitr.com",
           "status": "error",
           "error": "HTTP Error 403: Forbidden",
           "title": "",
@@ -971,113 +1066,105 @@
           "published": ""
         },
         {
-          "url": "https://aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepted-houthi-drone-targeting-riyadh-region/4149837",
-          "domain": "aa.com.tr",
+          "url": "https://www.israelnationalnews.com/news/438460",
+          "domain": "www.israelnationalnews.com",
           "status": "ok",
           "error": null,
-          "title": "Saudi-led coalition says it intercepted Houthi drone targeting Riyadh region",
-          "description": "Attack comes shortly after Houthi drone hit office tower in capital | Anadolu",
-          "published": "2026-12-06T22:28:29.173"
+          "title": "Saudi coalition downs Houthi drones | Israel National News",
+          "description": "Saudi coalition says it intercepts two drones headed toward the Riyadh region and western Saudi Arabia, Houthis blame Saudi airstrikes for at least 55 deaths at detention facility.",
+          "published": "2026-12-14"
         },
         {
-          "url": "http://www.dailyadvance.com/news/national/saudi-arabia-accuses-houthis-of-port-attack-and-other-mideast-news/article_eed4bfab-9924-557f-90d3-6ad20ed4cd77.html",
-          "domain": "www.dailyadvance.com",
+          "url": "https://www.wokv.com/news/world/saudi-crown-prince/NDYSG5AS3Q6Z3O4MN47J242JQM/",
+          "domain": "www.wokv.com",
           "status": "ok",
           "error": null,
-          "title": "Iran claims 5 oil tankers have exploded, and other Mideast news | National World | dailyadvance.com",
-          "description": "Iran claims that five oil tankers have exploded and caught fire while trying to transit the Strait of Hormuz. Meanwhile, the U.S. military is investigating why a fighter jet crashed",
-          "published": "2026-12-05T15:41:23-05:00"
+          "title": "Saudi crown prince will skip G20 summit in Florida - 104.5 WOKV",
+          "description": "Saudi Crown Prince Mohammed bin Salman will skip next week’s Group of 20 summit in Florida as Houthi attacks on the kingdom have escalated",
+          "published": "2026-12-10T23:07:20Z"
         },
         {
-          "url": "https://www.winnipegfreepress.com/world/2026/12/05/saudi-arabia-accuses-houthis-of-port-attack-and-other-mideast-news",
-          "domain": "www.winnipegfreepress.com",
+          "url": "https://tribune.com.pk/story/2645146/over-100-killed-as-yemen-fighting-intensifies",
+          "domain": "tribune.com.pk",
           "status": "ok",
           "error": null,
-          "title": "Iran claims 5 oil tankers have exploded, and other Mideast news Winnipeg Free Press",
-          "description": "Iran claimed that five oil tankers exploded and caught fire while trying to transit the Strait of Hormuz.",
-          "published": "2026-12-05 07:05:33"
+          "title": "Over 100 killed as Yemen fighting intensifies",
+          "description": "Over 100 killed as Yemen fighting intensifies",
+          "published": "2026-12-11T21:56:47+00:00"
         },
         {
-          "url": "https://aa.com.tr/en/world/saudi-led-coalition-reports-houthi-missile-drone-attacks-in-farasan-southern-region/4148723",
-          "domain": "aa.com.tr",
+          "url": "https://www.arkansasonline.com/news/2026/dec/10/houthis-strike-saudi-skyscraper/",
+          "domain": "www.arkansasonline.com",
           "status": "ok",
           "error": null,
-          "title": "Saudi-led coalition says it thwarted Houthi attack on Farasan power station after strike on port pier",
-          "description": "Houthi attacks targeting civilians, civilian infrastructure would not go unanswered, according to coalition spokesman | Anadolu",
-          "published": "2026-12-05T12:03:38.647"
-        },
-        {
-          "url": "https://english.news.cn/20261205/fab2cc4902ee49f29ac6574c12108347/c.html",
-          "domain": "english.news.cn",
-          "status": "ok",
-          "error": null,
-          "title": "Saudi-led coalition reports Houthi attack on Farasan port, intercepts missile, drones-Xinhua",
-          "description": "Saudi-led coalition reports Houthi attack on Farasan port, intercepts missile, drones-",
-          "published": ""
+          "title": "Houthis strike Saudi skyscraper | The Arkansas Democrat-Gazette - Arkansas' Best News Source",
+          "description": "An aerial attack struck one of the Saudi capital s most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building s owner.",
+          "published": "2026-12-10T03:32:00-0600"
         }
       ],
       "event_fingerprint": {
-        "representative_title": "Saudis launch response as Houthis threaten Riyadh sites | Southern Cross | Junee, NSW",
+        "representative_title": "Dozens die as ‘Saudi-led air strikes’ escalate across Yemen - World - DAWN.COM",
         "top_keywords": [
-          "coalition",
-          "saudi-led",
-          "response",
+          "saudi",
+          "yemen",
           "houthis",
-          "threaten",
           "riyadh",
-          "sites",
-          "oil",
-          "tankers",
-          "exploded"
+          "strikes",
+          "coalition",
+          "people",
+          "attacks",
+          "arabia",
+          "fighting"
         ],
         "actor_hints": [
+          "israel",
           "iran",
-          "iranian",
           "houthi",
           "military"
         ],
         "conflict_hints": [
-          "missile",
           "drone",
           "strike",
+          "airstrike",
           "attack",
           "intercept",
-          "fire",
+          "killed",
+          "injured",
           "war"
         ],
         "usable_source_count": 9,
         "confidence": "Medium-High"
       },
       "queries": [
-        "\"Farasan, Jizan, Saudi Arabia\" \"Saudi Arabia\" \"iran\" \"missile\"",
-        "\"Saudi Arabia\" \"iran\" \"missile\"",
-        "\"Farasan, Jizan, Saudi Arabia\" \"missile\"",
-        "\"iran\" \"missile\" 2026-12-06"
+        "\"Jeddah, Makkah, Saudi Arabia\" \"Saudi Arabia\" \"israel\" \"drone\"",
+        "\"Saudi Arabia\" \"israel\" \"drone\"",
+        "\"Jeddah, Makkah, Saudi Arabia\" \"drone\"",
+        "\"israel\" \"drone\" 2026-12-13"
       ],
       "local_media_findings": [
         {
-          "query": "\"Farasan, Jizan, Saudi Arabia\" \"Saudi Arabia\" \"iran\" \"missile\"",
+          "query": "\"Jeddah, Makkah, Saudi Arabia\" \"Saudi Arabia\" \"israel\" \"drone\"",
           "error": "HTTP Error 429: Too Many Requests",
           "articles": []
         },
         {
-          "query": "\"Saudi Arabia\" \"iran\" \"missile\"",
-          "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
+          "query": "\"Saudi Arabia\" \"israel\" \"drone\"",
+          "error": "HTTP Error 429: Too Many Requests",
           "articles": []
         },
         {
-          "query": "\"Farasan, Jizan, Saudi Arabia\" \"missile\"",
-          "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
+          "query": "\"Jeddah, Makkah, Saudi Arabia\" \"drone\"",
+          "error": "HTTP Error 429: Too Many Requests",
           "articles": []
         },
         {
-          "query": "\"iran\" \"missile\" 2026-12-06",
-          "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
+          "query": "\"israel\" \"drone\" 2026-12-13",
+          "error": "HTTP Error 429: Too Many Requests",
           "articles": []
         }
       ],
       "matched_articles": [],
-      "analytical_summary": "The original cluster contains 14 source URLs across 12 domains. 9 original source pages were readable enough to build a fingerprint. Fingerprint confidence: Medium-High. No strong supplementary article match was found. This cluster needs manual verification before it is treated as a confirmed single incident.",
+      "analytical_summary": "The original cluster contains 25 source URLs across 22 domains. 9 original source pages were readable enough to build a fingerprint. Fingerprint confidence: Medium-High. No strong supplementary article match was found. This cluster needs manual verification before it is treated as a confirmed single incident.",
       "method_note": "Source-first enrichment. The script first inspects the original source URLs, builds an event fingerprint from titles and metadata, then searches supplementary media using the fingerprint. Match scores are heuristic and require analyst review."
     }
   ]
