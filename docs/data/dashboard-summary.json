@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T10:55:43.813499+00:00",
+  "generated_at": "2026-12-20T11:00:02.282542+00:00",
   "monitor": "Global Armed Incidents Monitor",
   "source": {
     "reports": "docs/reports/",
@@ -9,36 +9,39 @@
   "methodology": "A napi jelentésekben szereplő deduplikált incidensszámok összesítése. Nem függetlenül igazolt támadásszámok. A hiányzó jelentések nem nulla eseményt jelentenek.",
   "history": {
     "first_date": "2026-05-11",
-    "latest_date": "2026-12-18",
-    "report_count": 219,
-    "days_with_region_data": 219,
+    "latest_date": "2026-12-19",
+    "report_count": 220,
+    "days_with_region_data": 220,
     "days_with_attack_type_data": 207
   },
   "latest_day": {
-    "date": "2026-12-18",
-    "total": 1651,
+    "date": "2026-12-19",
+    "total": 1243,
     "regions": {
-      "Európai Unió": 85,
-      "Ukrajna": 38,
-      "Balkán": 20,
-      "Közel-Kelet": 162,
-      "Kelet-Európa / orosz–ukrán térség": 41,
-      "Európa – egyéb": 84,
-      "Egyéb térségek": 1221
+      "Európai Unió": 67,
+      "Ukrajna": 33,
+      "Balkán": 10,
+      "Közel-Kelet": 139,
+      "Kelet-Európa / orosz–ukrán térség": 27,
+      "Európa – egyéb": 55,
+      "Egyéb térségek": 912
     },
     "attack_types": {
-      "Fegyveres összecsapás": 1137,
-      "Rajtaütés / fegyveres támadás": 437,
-      "Robbantás / IED": 48,
-      "Tömeges erőszak": 21,
-      "Rendészeti / belbiztonsági incidens": 4,
-      "Határincidens": 3,
-      "Tüntetés / zavargás": 1
+      "Fegyveres összecsapás": 873,
+      "Rajtaütés / fegyveres támadás": 316,
+      "Robbantás / IED": 37,
+      "Rendészeti / belbiztonsági incidens": 6,
+      "Tömeges erőszak": 5,
+      "Tüntetés / zavargás": 2,
+      "Határincidens": 2,
+      "Rakéta- vagy ballisztikus támadás": 1
     },
     "regions_valid": true,
-    "attack_types_valid": true,
-    "warnings": [],
-    "source": "reports/2026-12-18.html"
+    "attack_types_valid": false,
+    "warnings": [
+      "Hiányos vagy eltérő támadástípus-összesítés"
+    ],
+    "source": "reports/2026-12-19.html"
   },
   "latest_week": {
     "start": "2026-12-07",
@@ -80,17 +83,17 @@
   },
   "current_week": {
     "start": "2026-12-14",
-    "end": "2026-12-18",
-    "total": 6789,
+    "end": "2026-12-19",
+    "total": 8032,
     "complete_total": null,
     "regions": {
-      "Európai Unió": 371,
-      "Ukrajna": 135,
-      "Balkán": 76,
-      "Közel-Kelet": 749,
-      "Kelet-Európa / orosz–ukrán térség": 132,
-      "Európa – egyéb": 395,
-      "Egyéb térségek": 4931
+      "Európai Unió": 438,
+      "Ukrajna": 168,
+      "Balkán": 86,
+      "Közel-Kelet": 888,
+      "Kelet-Európa / orosz–ukrán térség": 159,
+      "Európa – egyéb": 450,
+      "Egyéb térségek": 5843
     },
     "attack_types": {
       "Fegyveres összecsapás": 4622,
@@ -103,47 +106,47 @@
       "Dróntámadás": 2,
       "Tüntetés / zavargás": 6
     },
-    "days_expected": 5,
-    "days_available": 4,
-    "region_days_available": 4,
+    "days_expected": 6,
+    "days_available": 5,
+    "region_days_available": 5,
     "attack_type_days_available": 4,
     "complete": false,
     "regions_complete": false,
     "attack_types_complete": false,
-    "coverage_pct": 80.0,
+    "coverage_pct": 83.3,
     "missing_dates": [
       "2026-12-14"
     ]
   },
   "last_7_days": {
-    "start": "2026-12-12",
-    "end": "2026-12-18",
-    "total": 9169,
+    "start": "2026-12-13",
+    "end": "2026-12-19",
+    "total": 9151,
     "complete_total": null,
     "regions": {
-      "Európai Unió": 512,
-      "Ukrajna": 189,
-      "Balkán": 114,
-      "Közel-Kelet": 1068,
-      "Kelet-Európa / orosz–ukrán térség": 170,
-      "Európa – egyéb": 509,
-      "Egyéb térségek": 6607
+      "Európai Unió": 496,
+      "Ukrajna": 197,
+      "Balkán": 100,
+      "Közel-Kelet": 1038,
+      "Kelet-Európa / orosz–ukrán térség": 175,
+      "Európa – egyéb": 510,
+      "Egyéb térségek": 6635
     },
     "attack_types": {
-      "Fegyveres összecsapás": 6206,
-      "Rajtaütés / fegyveres támadás": 2596,
-      "Robbantás / IED": 213,
-      "Tömeges erőszak": 87,
-      "Rendészeti / belbiztonsági incidens": 22,
-      "Határincidens": 32,
-      "Dróntámadás": 3,
-      "Tüntetés / zavargás": 9,
-      "Rakéta- vagy ballisztikus támadás": 1
+      "Fegyveres összecsapás": 5380,
+      "Rajtaütés / fegyveres támadás": 2207,
+      "Robbantás / IED": 188,
+      "Tömeges erőszak": 75,
+      "Határincidens": 29,
+      "Rendészeti / belbiztonsági incidens": 18,
+      "Tüntetés / zavargás": 8,
+      "Rakéta- vagy ballisztikus támadás": 1,
+      "Dróntámadás": 2
     },
     "days_expected": 7,
     "days_available": 6,
     "region_days_available": 6,
-    "attack_type_days_available": 6,
+    "attack_type_days_available": 5,
     "complete": false,
     "regions_complete": false,
     "attack_types_complete": false,
@@ -153,34 +156,34 @@
     ]
   },
   "last_30_days": {
-    "start": "2026-11-19",
-    "end": "2026-12-18",
-    "total": 41427,
+    "start": "2026-11-20",
+    "end": "2026-12-19",
+    "total": 40882,
     "complete_total": null,
     "regions": {
-      "Európai Unió": 2566,
-      "Ukrajna": 941,
-      "Balkán": 382,
-      "Közel-Kelet": 4990,
-      "Kelet-Európa / orosz–ukrán térség": 903,
-      "Európa – egyéb": 2386,
-      "Egyéb térségek": 29259
+      "Európai Unió": 2535,
+      "Ukrajna": 940,
+      "Balkán": 375,
+      "Közel-Kelet": 4909,
+      "Kelet-Európa / orosz–ukrán térség": 897,
+      "Európa – egyéb": 2337,
+      "Egyéb térségek": 28889
     },
     "attack_types": {
-      "Fegyveres összecsapás": 28002,
-      "Rajtaütés / fegyveres támadás": 11609,
-      "Robbantás / IED": 1111,
-      "Tömeges erőszak": 370,
-      "Határincidens": 152,
-      "Rendészeti / belbiztonsági incidens": 126,
-      "Tüntetés / zavargás": 27,
-      "Dróntámadás": 29,
+      "Fegyveres összecsapás": 26788,
+      "Rajtaütés / fegyveres támadás": 11113,
+      "Robbantás / IED": 1075,
+      "Tömeges erőszak": 346,
+      "Rendészeti / belbiztonsági incidens": 120,
+      "Határincidens": 144,
+      "Tüntetés / zavargás": 25,
+      "Dróntámadás": 27,
       "Rakéta- vagy ballisztikus támadás": 1
     },
     "days_expected": 30,
     "days_available": 27,
     "region_days_available": 27,
-    "attack_type_days_available": 27,
+    "attack_type_days_available": 26,
     "complete": false,
     "regions_complete": false,
     "attack_types_complete": false,
@@ -6804,6 +6807,35 @@
       "attack_types_valid": true,
       "warnings": [],
       "source": "reports/2026-12-18.html"
+    },
+    {
+      "date": "2026-12-19",
+      "total": 1243,
+      "regions": {
+        "Európai Unió": 67,
+        "Ukrajna": 33,
+        "Balkán": 10,
+        "Közel-Kelet": 139,
+        "Kelet-Európa / orosz–ukrán térség": 27,
+        "Európa – egyéb": 55,
+        "Egyéb térségek": 912
+      },
+      "attack_types": {
+        "Fegyveres összecsapás": 873,
+        "Rajtaütés / fegyveres támadás": 316,
+        "Robbantás / IED": 37,
+        "Rendészeti / belbiztonsági incidens": 6,
+        "Tömeges erőszak": 5,
+        "Tüntetés / zavargás": 2,
+        "Határincidens": 2,
+        "Rakéta- vagy ballisztikus támadás": 1
+      },
+      "regions_valid": true,
+      "attack_types_valid": false,
+      "warnings": [
+        "Hiányos vagy eltérő támadástípus-összesítés"
+      ],
+      "source": "reports/2026-12-19.html"
     }
   ]
 }
