@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:39:05.948536Z",
+  "generated_at": "2026-12-21T12:58:48.630828Z",
   "input_file": "docs/reports/biweekly/selected-events/latest-selected-events.json",
   "output_file": "docs/reports/biweekly/selected-events/latest-selected-events-refined.json",
   "method": "Fast parallel check of source URLs for selected biweekly Top events only. It does not scan the full live database.",
@@ -10,12 +10,12 @@
   "max_workers": 8,
   "items": [
     {
-      "region": "Ukrajna",
+      "region": "Közel-Kelet",
       "rank": 1,
-      "title": "Fegyveres összecsapás – Kyiv, Ukraine, Ukraine",
-      "date": "2026-12-05",
-      "country": "Ukraine",
-      "location": "Kyiv, Ukraine, Ukraine",
+      "title": "Fegyveres összecsapás – Doha, Ad Daw?ah, Qatar",
+      "date": "2026-12-11",
+      "country": "Qatar",
+      "location": "Doha, Ad Daw?ah, Qatar",
       "event_type": "Fegyveres összecsapás",
       "original_sources_count": 20,
       "checked_sources_count": 4,
@@ -23,162 +23,74 @@
       "confidence": "Medium",
       "inspected_sources": [
         {
-          "url": "http://www.bignewsnetwork.com/news/279484468/at-least-1-killed-in-ballistic-missile-strikes-on-ukrainian-capital-mayor",
-          "domain": "www.bignewsnetwork.com",
+          "url": "https://www.dw.com/en/how-strong-is-hamas-in-gaza-after-years-of-war/a-80191879",
+          "domain": "www.dw.com",
           "status": "ok",
           "error": null,
-          "title": "At least 1 killed in ballistic missile strikes on Ukrainian capital: mayor",
-          "description": "KIEV, Dec. 4 (Xinhua) -- At least one person was killed and 12 others injured late Friday in Russian ballistic missile strikes on Kiev, Mayor Vitali K.....",
+          "title": "Gaza: How strong is Hamas after years of war?",
+          "description": "width=device-width, initial-scale=1, shrink-to-fit=no\"> Gaza: How strong is Hamas after years of war? <meta data-rh=",
           "accepted": true,
-          "reason": "contains multiple concrete security-incident terms",
+          "reason": "high-value source with concrete security-incident term",
           "security_hits": [
-            "strike",
-            "strikes",
-            "missile",
-            "killed",
-            "kill",
-            "injured"
+            "hamas"
           ],
-          "weak_hits": [],
+          "weak_hits": [
+            "war"
+          ],
           "noise_hits": []
         },
         {
-          "url": "https://www.novinite.com/view_news.php?id=241922",
-          "domain": "www.novinite.com",
+          "url": "https://www.oneindia.com/international/how-strong-is-hamas-in-gaza-after-years-of-war-8286479.html",
+          "domain": "www.oneindia.com",
           "status": "ok",
           "error": null,
-          "title": "Black Sea Drone Attacks Cost Varna Shipyards €15 Million in Canceled Contracts - Novinite.com - Sofia News Agency",
-          "description": "Drone attacks on commercial shipping in the Black Sea have driven up war-risk insurance costs and led to the cancellation of 20 contracts worth about €15 million at shipyards in Varna over the past two months, Politico reported from the Bulgarian port city. Insurance for vessels using the Black Sea",
+          "title": "How Strong Is Hamas In Gaza After Years of War? - Oneindia News",
+          "description": "More than three years after the October 7 attacks, Hamas has lost much of its military leadership and suffered heavy losses. Yet the group remains armed and controls parts of Gaza.",
           "accepted": true,
           "reason": "contains multiple concrete security-incident terms",
           "security_hits": [
             "attack",
             "attacks",
-            "drone"
+            "hamas",
+            "armed"
           ],
           "weak_hits": [
-            "war"
+            "war",
+            "military"
           ],
-          "noise_hits": []
-        },
-        {
-          "url": "https://sputnikglobe.com/20261205/russian-forces-strike-industrial-facility-in-kiev---defense-ministry-1125191966.html",
-          "domain": "sputnikglobe.com",
-          "status": "ok",
-          "error": null,
-          "title": "Russian Forces Hammer Ukraine's Drone & Robotic Weapons Production - Defense Ministry",
-          "description": "Russian forces hit an industrial facility manufacturing components for drones and ground-based robotic systems in Kiev, the Russian Defense Ministry said on Saturday.",
-          "accepted": true,
-          "reason": "contains multiple concrete security-incident terms",
-          "security_hits": [
-            "drone",
-            "drones"
-          ],
-          "weak_hits": [],
-          "noise_hits": []
-        },
-        {
-          "url": "https://www.hurriyetdailynews.com/russia-attacks-kiev-as-diplomatic-hostilities-intensify-230139",
-          "domain": "www.hurriyetdailynews.com",
-          "status": "ok",
-          "error": null,
-          "title": "European, US officials hold talks on Ukraine - World News",
-          "description": "National security advisers from France, Britain and Germany held “productive” discussions with U.S. representatives on ending the Russia-Ukraine war, Washington’s envoys Steve Witkoff and Jared Kushner said on Dec. 3.",
-          "accepted": false,
-          "reason": "no concrete security incident detected",
-          "security_hits": [],
-          "weak_hits": [
-            "war"
-          ],
-          "noise_hits": []
-        }
-      ]
-    },
-    {
-      "region": "Közel-Kelet",
-      "rank": 1,
-      "title": "Rajtaütés / fegyveres támadás – Gaza, Israel, Israel",
-      "date": "2026-12-06",
-      "country": "Israel",
-      "location": "Gaza, Israel, Israel",
-      "event_type": "Rajtaütés / fegyveres támadás",
-      "original_sources_count": 20,
-      "checked_sources_count": 4,
-      "valid_sources_count": 4,
-      "confidence": "High",
-      "inspected_sources": [
-        {
-          "url": "https://www.theguardian.com/global-development/2026/dec/06/gaza-israel-missile-airstrike-nasser-hospital-doctors",
-          "domain": "www.theguardian.com",
-          "status": "ok",
-          "error": null,
-          "title": "‘No one feels safe’: doctors at one of Gaza’s last hospitals speak out after deadly attack | Global development | The Guardian",
-          "description": "British surgeon Goher Rahbour was among those working at Nasser hospital, which serves half of the territory’s population, when an Israeli airstrike hit in November",
-          "accepted": true,
-          "reason": "contains multiple concrete security-incident terms",
-          "security_hits": [
-            "attack",
-            "strike",
-            "airstrike"
-          ],
-          "weak_hits": [],
-          "noise_hits": []
-        },
-        {
-          "url": "https://www.presstv.co.uk/Detail/2026/12/06/782450/at-least-four-killed-in-latest-israeli-ceasefire-violations-in-gaza",
-          "domain": "www.presstv.co.uk",
-          "status": "ok",
-          "error": null,
-          "title": "At least six killed, nine injured in latest Israeli assaults across Gaza",
-          "description": "",
-          "accepted": true,
-          "reason": "contains multiple concrete security-incident terms",
-          "security_hits": [
-            "killed",
-            "kill",
-            "injured"
-          ],
-          "weak_hits": [],
-          "noise_hits": []
-        },
-        {
-          "url": "https://dominicanrepublicpost.com/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack/",
-          "domain": "dominicanrepublicpost.com",
-          "status": "ok",
-          "error": null,
-          "title": "Israel says it killed Hamas commander Nafez Sabih in Gaza attack - Dominican Republic Post – Caribbean News, Business, Travel & Culture",
-          "description": "Source at al-Shifa Hospital says at least four people killed in air attack on a residential building in Gaza City.",
-          "accepted": true,
-          "reason": "contains multiple concrete security-incident terms",
-          "security_hits": [
-            "attack",
-            "killed",
-            "kill",
-            "hamas"
-          ],
-          "weak_hits": [],
           "noise_hits": [
-            "travel"
+            "art"
           ]
         },
         {
-          "url": "https://punchng.com/israel-kills-hamas-military-commander-in-gaza/",
-          "domain": "punchng.com",
+          "url": "https://www.qatar-tribune.com/article/268915/latest-news/cabinet-condemns-attacks-on-lng-carrier-reaffirms-support-for-saudi-arabia",
+          "domain": "www.qatar-tribune.com",
           "status": "ok",
           "error": null,
-          "title": "Israel kills Hamas military commander Nafez Sabih in Gaza",
-          "description": "Israel says an overnight strike in Gaza killed Hamas military commander Nafez Sabih, the Al-Qassam Brigades head, despite the October 2025 ceasefire.",
+          "title": "Cabinet condemns attacks on LNG carrier, reaffirms support for Saudi Arabia - Read Qatar Tribune on the go for unrivalled news coverage",
+          "description": "DOHAPrime Minister and Minister of Foreign Affairs HE Sheikh Mohammed bin Abdulrahman bin Jassim Al Thani chaired the Cabinet&#039;s regular meeting at the Amiri Diwan.Following...",
           "accepted": true,
           "reason": "contains multiple concrete security-incident terms",
           "security_hits": [
-            "strike",
-            "killed",
-            "kill",
-            "hamas"
+            "attack",
+            "attacks"
           ],
           "weak_hits": [
-            "military"
+            "minister"
           ],
+          "noise_hits": []
+        },
+        {
+          "url": "https://www.khaama.com/richard-bennett-afghan-women-youth-inclusion-talks/",
+          "domain": "www.khaama.com",
+          "status": "ok",
+          "error": null,
+          "title": "Richard Bennett Urges Inclusion of Afghan Women",
+          "description": "UN Special Rapporteur Richard Bennett urges countries to include Afghan women and youth in discussions about Afghanistan's future.",
+          "accepted": false,
+          "reason": "no concrete security incident detected",
+          "security_hits": [],
+          "weak_hits": [],
           "noise_hits": []
         }
       ]
@@ -186,101 +98,10 @@
     {
       "region": "Közel-Kelet",
       "rank": 2,
-      "title": "Fegyveres összecsapás – Shifa, Ha?afon, Israel",
-      "date": "2026-12-06",
-      "country": "Israel",
-      "location": "Shifa, Ha?afon, Israel",
-      "event_type": "Fegyveres összecsapás",
-      "original_sources_count": 18,
-      "checked_sources_count": 4,
-      "valid_sources_count": 3,
-      "confidence": "Medium",
-      "inspected_sources": [
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack",
-          "domain": "www.aljazeera.com",
-          "status": "ok",
-          "error": null,
-          "title": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack | Gaza News | Al Jazeera",
-          "description": "A relative of Sabih confirms to Al Jazeera that he was killed and says a funeral procession will be held.",
-          "accepted": true,
-          "reason": "contains multiple concrete security-incident terms",
-          "security_hits": [
-            "attack",
-            "killed",
-            "kill",
-            "hamas"
-          ],
-          "weak_hits": [],
-          "noise_hits": []
-        },
-        {
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-177",
-          "domain": "www.middleeasteye.net",
-          "status": "ok",
-          "error": null,
-          "title": "Morning recap | Middle East Eye",
-          "description": "",
-          "accepted": false,
-          "reason": "no concrete security incident detected",
-          "security_hits": [],
-          "weak_hits": [],
-          "noise_hits": []
-        },
-        {
-          "url": "https://www.wiltshiretimes.co.uk/news/national/26792474.four-killed-gaza-air-strike-israel-says-targeted-top-hamas-militant/",
-          "domain": "www.wiltshiretimes.co.uk",
-          "status": "ok",
-          "error": null,
-          "title": "Four killed in Gaza air strike Israel says targeted top Hamas militant | Wiltshire Times",
-          "description": "The attack destroyed an apartment building in Gaza City early on Sunday and nine people were also injured.",
-          "accepted": true,
-          "reason": "contains multiple concrete security-incident terms",
-          "security_hits": [
-            "attack",
-            "strike",
-            "air strike",
-            "killed",
-            "kill",
-            "injured",
-            "hamas",
-            "militant"
-          ],
-          "weak_hits": [],
-          "noise_hits": [
-            "art"
-          ]
-        },
-        {
-          "url": "https://english.wafa.ps/Pages/Details/177592",
-          "domain": "english.wafa.ps",
-          "status": "ok",
-          "error": null,
-          "title": "Six Palestinians killed, around 10 injured in Israeli airstrike on Gaza City apartment",
-          "description": "",
-          "accepted": true,
-          "reason": "contains multiple concrete security-incident terms",
-          "security_hits": [
-            "strike",
-            "airstrike",
-            "killed",
-            "kill",
-            "injured"
-          ],
-          "weak_hits": [],
-          "noise_hits": [
-            "art"
-          ]
-        }
-      ]
-    },
-    {
-      "region": "Közel-Kelet",
-      "rank": 3,
-      "title": "Fegyveres összecsapás – Nablus, West Bank, West Bank",
-      "date": "2026-12-06",
-      "country": "West Bank",
-      "location": "Nablus, West Bank, West Bank",
+      "title": "Fegyveres összecsapás – Jazan, Jizan, Saudi Arabia",
+      "date": "2026-12-11",
+      "country": "Saudi Arabia",
+      "location": "Jazan, Jizan, Saudi Arabia",
       "event_type": "Fegyveres összecsapás",
       "original_sources_count": 20,
       "checked_sources_count": 4,
@@ -288,76 +109,146 @@
       "confidence": "Medium",
       "inspected_sources": [
         {
-          "url": "https://english.wafa.ps/Pages/Details/177599",
+          "url": "https://thearabianpost.com/saudi-civil-defence-withdraws-southwestern-emergency-alerts/",
+          "domain": "thearabianpost.com",
+          "status": "error",
+          "error": "HTTP Error 403: Forbidden",
+          "title": "",
+          "description": "",
+          "accepted": false,
+          "reason": "source not readable",
+          "security_hits": [],
+          "weak_hits": [],
+          "noise_hits": []
+        },
+        {
+          "url": "https://www.thedailystar.net/news/news/two-bangladeshis-killed-missile-attack-saudi-arabia-families-claim-4358476",
+          "domain": "www.thedailystar.net",
+          "status": "ok",
+          "error": null,
+          "title": "Two Bangladeshis killed in missile attack in Saudi Arabia, families claim | The Daily Star",
+          "description": "Both men were from Tangail’s Sakhipur; Saudi authorities yet to confirm casualties",
+          "accepted": true,
+          "reason": "contains multiple concrete security-incident terms",
+          "security_hits": [
+            "attack",
+            "missile",
+            "killed",
+            "kill",
+            "casualties"
+          ],
+          "weak_hits": [],
+          "noise_hits": []
+        },
+        {
+          "url": "https://tribune.com.pk/story/2644893/saudis-hit-yemen-after-riyadh-tower-attack-houthi-media",
+          "domain": "tribune.com.pk",
+          "status": "ok",
+          "error": null,
+          "title": "6 Houthi drones downed in Yemen as fighting toll nears 15,000",
+          "description": "Separately, Yemen’s internationally recognised government said it was fighting Houthis around Taiz city, AFP reports",
+          "accepted": true,
+          "reason": "contains multiple concrete security-incident terms",
+          "security_hits": [
+            "drone",
+            "drones",
+            "downed"
+          ],
+          "weak_hits": [
+            "government"
+          ],
+          "noise_hits": []
+        },
+        {
+          "url": "https://www.thehindu.com/news/international/houthi-drone-hits-saudi-gas-facility-as-group-threatens-famous-riyadh-tower/article71793959.ece",
+          "domain": "www.thehindu.com",
+          "status": "ok",
+          "error": null,
+          "title": "Houthi drone hits Saudi gas facility as group threatens famous Riyadh tower - The Hindu",
+          "description": "Houthi drone targets Saudi gas facility amid threats to Riyadh’s Kingdom Tower, prompting evacuations and ongoing regional attacks.",
+          "accepted": true,
+          "reason": "contains multiple concrete security-incident terms",
+          "security_hits": [
+            "attack",
+            "attacks",
+            "drone"
+          ],
+          "weak_hits": [],
+          "noise_hits": []
+        }
+      ]
+    },
+    {
+      "region": "Közel-Kelet",
+      "rank": 3,
+      "title": "Rajtaütés / fegyveres támadás – Ramallah, West Bank, West Bank",
+      "date": "2026-12-11",
+      "country": "West Bank",
+      "location": "Ramallah, West Bank, West Bank",
+      "event_type": "Rajtaütés / fegyveres támadás",
+      "original_sources_count": 20,
+      "checked_sources_count": 4,
+      "valid_sources_count": 3,
+      "confidence": "Medium",
+      "inspected_sources": [
+        {
+          "url": "https://countercurrents.org/2026/12/palestinian-youth-shot-dead-by-israeli-forces-shortly-after-celebrating-his-engagement-in-west-bank/",
+          "domain": "countercurrents.org",
+          "status": "ok",
+          "error": null,
+          "title": "Palestinian Youth Shot Dead by Israeli Forces Shortly After Celebrating His Engagement in West Bank | Countercurrents",
+          "description": "Occupied West Bank (QNN)- Israeli forces have shot and killed a 22-year-old Palestinian man in the occupied West Bank village of Shuqba…",
+          "accepted": true,
+          "reason": "contains multiple concrete security-incident terms",
+          "security_hits": [
+            "ied",
+            "killed",
+            "kill"
+          ],
+          "weak_hits": [],
+          "noise_hits": []
+        },
+        {
+          "url": "https://english.wafa.ps/Pages/Details/177661",
           "domain": "english.wafa.ps",
           "status": "ok",
           "error": null,
-          "title": "Members of Burqa village council suffer suffocation in pepper spray attack by colonists",
+          "title": "Occupation forces detain five citizens and assault them during a raid on the village of Al-Mughayyir",
           "description": "",
+          "accepted": true,
+          "reason": "contains concrete security-incident term and no obvious topic noise",
+          "security_hits": [
+            "raid"
+          ],
+          "weak_hits": [],
+          "noise_hits": []
+        },
+        {
+          "url": "https://news.az/news/israeli-forces-arrest-at-least-14-palestinians-in-renewed-west-bank-raids",
+          "domain": "news.az",
+          "status": "error",
+          "error": "HTTP Error 403: Forbidden",
+          "title": "",
+          "description": "",
+          "accepted": false,
+          "reason": "source not readable",
+          "security_hits": [],
+          "weak_hits": [],
+          "noise_hits": []
+        },
+        {
+          "url": "https://www.odnako.org/middle-east-settlers-attack-three-christian-churches-in-the-west-bank/",
+          "domain": "www.odnako.org",
+          "status": "ok",
+          "error": null,
+          "title": "Middle East, settlers attack three Christian churches in the West Bank",
+          "description": "Choose us on: Google Discover Preferred Sources Israeli settlers attacked three churches in the West Bank overnight: two Catholic and one Orthodox. The Times of ... Read more",
           "accepted": true,
           "reason": "contains concrete security-incident term and no obvious topic noise",
           "security_hits": [
             "attack"
           ],
           "weak_hits": [],
-          "noise_hits": []
-        },
-        {
-          "url": "https://www.naturalnews.com/2026-12-03-israeli-settlers-attack-desecrate-west-bank-churches.html",
-          "domain": "www.naturalnews.com",
-          "status": "ok",
-          "error": null,
-          "title": "Israeli Settlers Attack, Desecrate West Bank Churches; Christians Told to Leave – NaturalNews.com",
-          "description": "Israeli settlers attacked two churches and a monastery in the occupied West Bank early Tuesday, setting fires, desecrating religious items and spray-painting graffiti that read “Christians, get out of our land,” according to local residents and church authorities [1]. The attacks targeted the Christian villages of Taybeh and Aboud near Ramallah, as well as the […]",
-          "accepted": true,
-          "reason": "contains multiple concrete security-incident terms",
-          "security_hits": [
-            "attack",
-            "attacks",
-            "ied"
-          ],
-          "weak_hits": [],
-          "noise_hits": [
-            "painting"
-          ]
-        },
-        {
-          "url": "https://wrp.org.uk/features/israels-bulldozers-in-syria-raze-olive-groves-and-protected-forests/",
-          "domain": "wrp.org.uk",
-          "status": "ok",
-          "error": null,
-          "title": "Israel’s bulldozers in Syria raze olive groves and protected forests - Workers Revolutionary Party",
-          "description": "ISRAELI bulldozers tore up olive groves in Syria’s Quneitra province in October, at the height of the harvest, to clear the route of Sufa 53, a fortified military road Israel is building inside Syrian territory. The road, about eight metres wide, runs along the ceasefire line between the Israeli-occupied Golan Heights and the rest of […]",
-          "accepted": false,
-          "reason": "no concrete security incident detected",
-          "security_hits": [
-            "ied"
-          ],
-          "weak_hits": [
-            "military"
-          ],
-          "noise_hits": [
-            "art"
-          ]
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/1/palestine-weekly-israel-kills-gaza-officials-settlers-run-amok",
-          "domain": "www.aljazeera.com",
-          "status": "ok",
-          "error": null,
-          "title": "Palestine weekly: Israel kills Gaza officials; settlers run amok | Israel-Palestine conflict News | Al Jazeera",
-          "description": "Israeli attacks kill senior Gaza officials while settler violence increasingly exposes fissures within Israeli military.",
-          "accepted": true,
-          "reason": "contains multiple concrete security-incident terms",
-          "security_hits": [
-            "attack",
-            "attacks",
-            "kill"
-          ],
-          "weak_hits": [
-            "military",
-            "conflict"
-          ],
           "noise_hits": []
         }
       ]
@@ -366,68 +257,178 @@
       "region": "Közel-Kelet",
       "rank": 4,
       "title": "Fegyveres összecsapás – Farasan, Jizan, Saudi Arabia",
-      "date": "2026-12-06",
+      "date": "2026-12-12",
       "country": "Saudi Arabia",
       "location": "Farasan, Jizan, Saudi Arabia",
       "event_type": "Fegyveres összecsapás",
-      "original_sources_count": 14,
+      "original_sources_count": 20,
       "checked_sources_count": 4,
-      "valid_sources_count": 0,
-      "confidence": "Rejected",
+      "valid_sources_count": 4,
+      "confidence": "High",
       "inspected_sources": [
         {
-          "url": "https://www.juneesoutherncross.com.au/story/9403826/saudis-launch-response-as-houthis-threaten-riyadh-sites/",
-          "domain": "www.juneesoutherncross.com.au",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/12/782934/dozens-killed-wounded-across-yemen-in-latest-round-of-saudi-airstrikes",
+          "domain": "www.presstv.co.uk",
           "status": "ok",
           "error": null,
-          "title": "Saudis launch response as Houthis threaten Riyadh sites | Southern Cross | Junee, NSW",
-          "description": "As Yemen's Houthis threaten sites in Riyadh, the Saudi-led military coalition says it has launched a \"military response\"...",
-          "accepted": false,
-          "reason": "no concrete security incident detected",
-          "security_hits": [],
-          "weak_hits": [
-            "military"
+          "title": "Dozens killed, wounded across Yemen in latest round of Saudi air raids",
+          "description": "",
+          "accepted": true,
+          "reason": "contains multiple concrete security-incident terms",
+          "security_hits": [
+            "raid",
+            "raids",
+            "killed",
+            "kill",
+            "wounded"
           ],
-          "noise_hits": []
-        },
-        {
-          "url": "https://www.illawarramercury.com.au/story/9403826/saudis-launch-response-as-houthis-threaten-riyadh-sites/",
-          "domain": "www.illawarramercury.com.au",
-          "status": "ok",
-          "error": null,
-          "title": "Saudis launch response as Houthis threaten Riyadh sites | Illawarra Mercury | Wollongong, NSW",
-          "description": "As Yemen's Houthis threaten sites in Riyadh, the Saudi-led military coalition says it has launched a \"military response\"...",
-          "accepted": false,
-          "reason": "only broad security context, no concrete incident",
-          "security_hits": [],
-          "weak_hits": [
-            "war",
-            "military"
-          ],
-          "noise_hits": []
-        },
-        {
-          "url": "https://www.geo.tv/latest/694020-saudi-arabia-steps-up-response-as-houthis-threaten-capital-and-energy-facilities",
-          "domain": "www.geo.tv",
-          "status": "ok",
-          "error": null,
-          "title": "Saudi Arabia steps up response as Houthis threaten capital and energy facilities",
-          "description": "Latest interception follows Saturday",
-          "accepted": false,
-          "reason": "no concrete security incident detected",
-          "security_hits": [],
           "weak_hits": [],
           "noise_hits": []
         },
         {
-          "url": "https://theshillongtimes.com/2026/12/06/us-jet-crashes-near-hormuz-in-possible-iranian-shoot-down/",
-          "domain": "theshillongtimes.com",
+          "url": "https://www.latintimes.com/houthis-claim-128-saudi-strikes-yemen-602422",
+          "domain": "www.latintimes.com",
           "status": "ok",
           "error": null,
-          "title": "US jet crashes near Hormuz in possible Iranian shoot-down | The Shillong Times",
+          "title": "Yemen, Saudi Arabia Trade Heavy Strikes as Houthis Claim 128 Raids in 24 Hours; Ceasefire Collapse Deepens",
+          "description": "Houthi authorities claim Saudi forces carried out 128 strikes across Yemen in one day, while reports of civilian deaths and attacks in Saudi Arabia remain independently unverified.",
+          "accepted": true,
+          "reason": "contains multiple concrete security-incident terms",
+          "security_hits": [
+            "attack",
+            "attacks",
+            "strike",
+            "strikes",
+            "ied",
+            "raid",
+            "raids"
+          ],
+          "weak_hits": [],
+          "noise_hits": []
+        },
+        {
+          "url": "https://cairoscene.com/News/At-Least-13-Injured-in-Houthi-Attack-on-Riyadh-s-Kingdom-Tower",
+          "domain": "cairoscene.com",
+          "status": "ok",
+          "error": null,
+          "title": "At Least 13 Injured in Houthi Attack on Riyadh’s Kingdom Tower",
+          "description": "Saudi authorities confirmed damage to the landmark following a Houthi attack, with seven Saudi citizens and six foreign nationals injured.",
+          "accepted": true,
+          "reason": "contains multiple concrete security-incident terms",
+          "security_hits": [
+            "attack",
+            "injured"
+          ],
+          "weak_hits": [],
+          "noise_hits": []
+        },
+        {
+          "url": "https://dunyanews.tv/en/World/987075-nine-killed-in-coalition-strikes-after-houthis-hit-riyadh-skyscraper",
+          "domain": "dunyanews.tv",
+          "status": "ok",
+          "error": null,
+          "title": "Nine killed in coalition strikes after Houthis hit Riyadh skyscraper | Dunya News",
+          "description": "A dawn raid on a market in Yemen’s capital Sanaa killed two restaurant workers, while attacks in Taiz, Dhaleh and Ibb provinces left another seven people dead",
+          "accepted": true,
+          "reason": "contains multiple concrete security-incident terms",
+          "security_hits": [
+            "attack",
+            "attacks",
+            "strike",
+            "strikes",
+            "raid",
+            "killed",
+            "kill"
+          ],
+          "weak_hits": [],
+          "noise_hits": []
+        }
+      ]
+    },
+    {
+      "region": "Közel-Kelet",
+      "rank": 5,
+      "title": "Fegyveres összecsapás – Jeddah, Makkah, Saudi Arabia",
+      "date": "2026-12-13",
+      "country": "Saudi Arabia",
+      "location": "Jeddah, Makkah, Saudi Arabia",
+      "event_type": "Fegyveres összecsapás",
+      "original_sources_count": 20,
+      "checked_sources_count": 4,
+      "valid_sources_count": 3,
+      "confidence": "Medium",
+      "inspected_sources": [
+        {
+          "url": "https://www.dawn.com/news/2050887/dozens-die-as-saudi-led-air-strikes-escalate-across-yemen",
+          "domain": "www.dawn.com",
+          "status": "ok",
+          "error": null,
+          "title": "Dozens die as ‘Saudi-led air strikes’ escalate across Yemen - World - DAWN.COM",
+          "description": "Rebels claim five children among 72 killed in coalition strikes in 24 hours; drone attack on coast guard leaves 4 dead.",
+          "accepted": true,
+          "reason": "contains multiple concrete security-incident terms",
+          "security_hits": [
+            "attack",
+            "strike",
+            "strikes",
+            "drone",
+            "air strike",
+            "killed",
+            "kill"
+          ],
+          "weak_hits": [],
+          "noise_hits": []
+        },
+        {
+          "url": "https://www.islamicinvitationturkey.com/saudi-strikes-on-yemen-kill-more-than-680-people-in-past-six-months/",
+          "domain": "www.islamicinvitationturkey.com",
+          "status": "ok",
+          "error": null,
+          "title": "Saudi Strikes on Yemen Kill More Than 680 People in Past Six Months - Islamic Invitation Turkey",
+          "description": "Earlier Sunday, Yemen’s Armed Forces conducted five military operations targeting Saudi facilities and positions in response to attacks on civilian areas.",
+          "accepted": true,
+          "reason": "contains multiple concrete security-incident terms",
+          "security_hits": [
+            "attack",
+            "attacks",
+            "strike",
+            "strikes",
+            "kill",
+            "armed"
+          ],
+          "weak_hits": [
+            "military"
+          ],
+          "noise_hits": []
+        },
+        {
+          "url": "https://gulfnews.com/world/mena/middle-east-conflict-key-updates-for-uae-residents-this-evening-december-13-1.500782339",
+          "domain": "gulfnews.com",
+          "status": "ok",
+          "error": null,
+          "title": "Middle East Conflict: Key Updates for UAE Residents on December 13",
+          "description": "Iran issues a Hormuz warning as fresh attacks are reported in Saudi Arabia and Yemen",
+          "accepted": true,
+          "reason": "contains multiple concrete security-incident terms",
+          "security_hits": [
+            "attack",
+            "attacks"
+          ],
+          "weak_hits": [
+            "war",
+            "conflict"
+          ],
+          "noise_hits": []
+        },
+        {
+          "url": "https://thearabianpost.com/houthis-threaten-riyadh-financial-district-as-taiz-battles-rage/",
+          "domain": "thearabianpost.com",
+          "status": "error",
+          "error": "HTTP Error 403: Forbidden",
+          "title": "",
           "description": "",
           "accepted": false,
-          "reason": "no concrete security incident detected",
+          "reason": "source not readable",
           "security_hits": [],
           "weak_hits": [],
           "noise_hits": []
